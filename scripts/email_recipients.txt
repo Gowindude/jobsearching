@@ -1,0 +1,5 @@
+# One email address per line. The scanner cron reads this file each run
+# and sends the new-roles digest to everyone listed here.
+# To stop sending to someone, just delete their line and save.
+govindutaran@gmail.com
+kiarasaldanha23@gmail.com

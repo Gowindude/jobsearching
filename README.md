@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-11-26
-Open verified 2027 roles: 977
+Last updated: 2026-11-30
+Open verified 2027 roles: 984
 
 ---
 
@@ -476,6 +476,10 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Intern Engineer - Product Support | Oklahoma City, OK | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075258349) |
 | Northrop Grumman 🔥 🆕 | 2027 Electromechanical Engineer Intern - Rolling Meadows IL | Rolling Meadows, IL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075258437) |
 | Northrop Grumman 🔥 | 2027 Intern Product Support – Data Scientist | San Diego, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075077218) |
+| Northrop Grumman 🔥 🆕 | 2027 Electronics Engineer Intern - Manhattan Beach CA | Manhattan Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534582) |
+| Northrop Grumman 🔥 🆕 | 2027 Electronics Engineer Intern - Manhattan Beach CA | Manhattan Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534323) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Digital Engineer Intern - Manhattan Beach CA | Manhattan Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534418) |
+| Northrop Grumman 🔥 🆕 | 2027 Electromechanical Engineer Intern - Manhattan Beach CA | Manhattan Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534635) |
 | GDIT 🔥 🎯 | Summer 2027 Software Development Internship | Falls Church, VA | 🇺🇸 | 2026-09-15 | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228404) |
 | Northrop Grumman 🔥 | 2027 Industrial Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | 2026-09-15 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074304420) |
 | Northrop Grumman 🔥 | 2027 Electrical Engineering Intern - Chandler AZ | Chandler, AZ | 🇺🇸 | 2026-09-15 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074302382) |
@@ -812,6 +816,9 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🆕 | 2027 Explosives Systems Undergraduate Intern | El Segundo, CA | 🇺🇸 | Posted Yesterday | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Undergraduate-Intern_R017304) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Explosives Systems Graduate Intern | El Segundo, CA | 🇺🇸 | Posted Yesterday | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Graduate-Intern_R017303) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Mechanical Systems Graduate Intern | El Segundo, CA | 🇺🇸 | Posted Yesterday | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Mechanical-Systems-Graduate-Intern_R017301) |
+| The Aerospace Corporation 🔥 🎯 | 2027 Software Tools and Assurance Grad Intern | El Segundo, CA | 🇺🇸 | 2026-11-18 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
+| The Aerospace Corporation 🔥 | 2027 Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288) |
+| The Aerospace Corporation 🔥 | 2027 Battery Test Lab Undergraduate Research Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Battery-Test-Lab-Undergraduate-Research-Intern_R017300) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern | McLean, VA (11 locations) | 🇺🇸 | 2026-09-04 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Systems-Engineer-Intern---McLean--VA_R0248361) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA (10 locations) | 🇺🇸 | 2026-09-15 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern (Lexington, MA req R0252273) 🆕 | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Systems-Engineer-Intern---Lexington--MA_R0252273) |
@@ -1071,6 +1078,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-25, scanner cron, 7 roles added. PARTIAL COVERAGE (7 boards errored: Sierra Space, Boeing, BAH, Teledyne FLIR, SNC, AeroVironment, Amentum).** 🎯 Draper Simulation Engineering Intern + 🎯 HWIL & Real Time Simulation Intern + Cyber Effects Engineering Intern (Cambridge MA, Summer 2027); The Aerospace Corporation 2027 RF/Antenna Undergrad, Explosives Systems Undergrad + Grad, Mechanical Systems Grad Interns (El Segundo CA). Excluded: GDIT Business Strategy Associate Internship (non-technical).
 > **2026-11-26, scanner cron, 1 role added. Full coverage (0 board errors).** AeroVironment Cyber Internship (Sunrise FL, no term stated, posted 2026-11-25). No exclusions.
 > **2026-11-25 (second run), scanner cron, 1 role added. PARTIAL COVERAGE (13 boards errored: Leidos, Boeing, BAH, Nvidia, Sierra Space, AeroVironment, GE Aerospace, Blue Origin, Draper, GDIT, Amentum, SNC, Aerospace Corp).** 🎯 Xona Space Systems Software Engineering (Engineering Productivity) Intern (Burlingame CA, no term stated, posted same day). No exclusions.
+> **2026-11-30, scanner cron, 7 roles added. Full coverage (0 board errors).** Northrop Grumman 2027 Electronics Engineer Intern x2, Digital Engineer Intern, Electromechanical Engineer Intern (all Manhattan Beach CA); Aerospace Corp 2027 Software Tools and Assurance Grad Intern, Power and Analog Circuit Engineering Undergrad Intern, Battery Test Lab Undergrad Research Intern (El Segundo CA). Excluded: GE Aerospace Pomigliano/Istanbul/SuZhou, Boeing Gdansk, Nvidia Wuerselen (non-US); Leidos IT COOP/Disaster Recovery Specialist (IT/non-intern).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
