@@ -3076,3 +3076,15 @@ The scan found no new postings, but 11 boards failed to fetch, so I'm not treati
 - **Git:** Nothing was committed or pushed. `scripts/cron_run.log` was already modified before this run, and I left it alone.
 [2026-11-30 11:07:02] finished with exit code 0
 [2026-11-30 13:07:03] starting scan run
+The scan found 5 new postings and I added 1 to the README. The scan had no board errors, so coverage was full.
+
+- **Added:** Draper Laboratory, Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027), St. Petersburg, FL. The open-roles count is now 985, and I added a changelog bullet.
+- **Excluded:**
+  - Anduril Business Systems Engineer Intern: non-technical (business/IT systems).
+  - GE Aerospace US Communications Intern: non-technical.
+  - GE Aerospace High School Manufacturing Co-op: not college-level.
+  - Nvidia Developer Technology Intern ΓÇô Video: non-US (Wuerselen, Germany).
+- **Commit:** `03d25be`, pushed to origin/main.
+- **Email:** sent to both addresses in `scripts/email_recipients.txt`, as plain text under "Manufacturing / Test / Other Technical". The subject reads "New internships found ΓÇö 1 roles", as the template gives it.
+[2026-11-30 13:07:03] finished with exit code 0
+[2026-11-30 15:07:02] starting scan run
