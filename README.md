@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-11-30
-Open verified 2027 roles: 984
+Open verified 2027 roles: 985
 
 ---
 
@@ -698,6 +698,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Draper Laboratory 🔥 🎯 🆕 | Simulation Engineering Intern (Summer 2027) | Cambridge, MA | | Posted Yesterday | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | Draper Laboratory 🔥 🎯 🆕 | HWIL & Real Time Simulation Intern (Summer 2027) | Cambridge, MA | | Posted Yesterday | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/HWIL---Real-Time-Simulation-Intern--Summer-2027-_JR003188) |
 | Draper Laboratory 🔥 🆕 | Cyber Effects Engineering Intern (Summer 2027) | Cambridge, MA | | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189) |
+| Draper Laboratory 🔥 🆕 | Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027) | St. Petersburg, FL | | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563) |
 | Leidos 🔥 | Manufacturing/Quality Intern | Huntsville, AL | 🇺🇸 | 2026-08-31 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Quality-Intern_R-00190547) |
 | Leidos 🔥 | Electronics Technician Co-Op | Huntsville, AL | 🇺🇸 | 2026-09-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electronics-Technician-Co-Op_R-00191451) |
 | Leidos 🔥 | Civil Engineer Intern | Chicago, IL | 🇺🇸 | 2026-09-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Civil-Engineer-Intern_R-00191578) |
@@ -1079,6 +1080,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-26, scanner cron, 1 role added. Full coverage (0 board errors).** AeroVironment Cyber Internship (Sunrise FL, no term stated, posted 2026-11-25). No exclusions.
 > **2026-11-25 (second run), scanner cron, 1 role added. PARTIAL COVERAGE (13 boards errored: Leidos, Boeing, BAH, Nvidia, Sierra Space, AeroVironment, GE Aerospace, Blue Origin, Draper, GDIT, Amentum, SNC, Aerospace Corp).** 🎯 Xona Space Systems Software Engineering (Engineering Productivity) Intern (Burlingame CA, no term stated, posted same day). No exclusions.
 > **2026-11-30, scanner cron, 7 roles added. Full coverage (0 board errors).** Northrop Grumman 2027 Electronics Engineer Intern x2, Digital Engineer Intern, Electromechanical Engineer Intern (all Manhattan Beach CA); Aerospace Corp 2027 Software Tools and Assurance Grad Intern, Power and Analog Circuit Engineering Undergrad Intern, Battery Test Lab Undergrad Research Intern (El Segundo CA). Excluded: GE Aerospace Pomigliano/Istanbul/SuZhou, Boeing Gdansk, Nvidia Wuerselen (non-US); Leidos IT COOP/Disaster Recovery Specialist (IT/non-intern).
+> **2026-11-30 (second run), scanner cron, 1 role added. Full coverage (0 board errors).** Draper Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027, St. Petersburg FL). Excluded: Anduril 2027 Business Systems Engineer Intern - AES (business/IT systems, non-technical), GE Aerospace US Communications Intern (non-technical) and High School Manufacturing Co-op (not college-level), Nvidia Developer Technology Intern - Video (Wuerselen, Germany; non-US).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
