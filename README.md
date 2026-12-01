@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-11-30
-Open verified 2027 roles: 987
+Open verified 2027 roles: 991
 
 ---
 
@@ -649,6 +649,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 | Performance Engineering Intern | Houston, TX | 🇺🇸 | 2026-10-05 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Performance-Engineering-Intern_R0172180-1) |
 | Amentum 🔥 🆕 | Mechanical Engineering Intern | Oak Ridge, TN | 🇺🇸 | 2026-10-28 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TN-Oak-Ridge/Mechanical-Engineering-Intern_R0174161) |
 | Amentum 🔥 | Intern - Propulsion Dynamics Graduate Intern | Huntsville, AL | 🇺🇸 | 2026-11-23 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Propulsion-Dynamics-Graduate-Intern_R0175816) |
+| Amentum 🔥 🆕 | Intern – HLS Visualization | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---HLS-Visualization_R0176440) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Deep Learning | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) |
@@ -819,6 +820,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🆕 | 2027 Explosives Systems Graduate Intern | El Segundo, CA | 🇺🇸 | Posted Yesterday | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Graduate-Intern_R017303) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Mechanical Systems Graduate Intern | El Segundo, CA | 🇺🇸 | Posted Yesterday | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Mechanical-Systems-Graduate-Intern_R017301) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Mechanical Systems Undergraduate Intern | El Segundo, CA | 🇺🇸 | Posted Today | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Mechanical-Systems-Undergraduate-Intern_R017302) |
+| The Aerospace Corporation 🔥 🎯 🆕 | 2027 Enterprise Resiliency Modeling and Simulation Graduate Intern | Chantilly, VA | 🇺🇸 | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Enterprise-REsiliency-Modeling-and-Simulation-Graduate-Intern_R017077) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Data Engineer Grad Intern | Colorado Springs, CO | 🇺🇸 | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
 | The Aerospace Corporation 🔥 🎯 | 2027 Software Tools and Assurance Grad Intern | El Segundo, CA | 🇺🇸 | 2026-11-18 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
 | The Aerospace Corporation 🔥 | 2027 Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288) |
 | The Aerospace Corporation 🔥 | 2027 Battery Test Lab Undergraduate Research Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Battery-Test-Lab-Undergraduate-Research-Intern_R017300) |
@@ -1084,6 +1087,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-30, scanner cron, 7 roles added. Full coverage (0 board errors).** Northrop Grumman 2027 Electronics Engineer Intern x2, Digital Engineer Intern, Electromechanical Engineer Intern (all Manhattan Beach CA); Aerospace Corp 2027 Software Tools and Assurance Grad Intern, Power and Analog Circuit Engineering Undergrad Intern, Battery Test Lab Undergrad Research Intern (El Segundo CA). Excluded: GE Aerospace Pomigliano/Istanbul/SuZhou, Boeing Gdansk, Nvidia Wuerselen (non-US); Leidos IT COOP/Disaster Recovery Specialist (IT/non-intern).
 > **2026-11-30 (second run), scanner cron, 1 role added. Full coverage (0 board errors).** Draper Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027, St. Petersburg FL). Excluded: Anduril 2027 Business Systems Engineer Intern - AES (business/IT systems, non-technical), GE Aerospace US Communications Intern (non-technical) and High School Manufacturing Co-op (not college-level), Nvidia Developer Technology Intern - Video (Wuerselen, Germany; non-US).
 > **2026-11-30 (third run), scanner cron, 2 roles added. PARTIAL COVERAGE (5 boards errored: Boeing, Booz Allen Hamilton, Sierra Space, Amentum, Sierra Nevada Corporation).** The Aerospace Corporation 2027 Mechanical Systems Undergraduate Intern (El Segundo CA); Leidos Signal Processing Intern (Arlington VA). No exclusions.
+> **2026-11-30 (fourth run), scanner cron, 4 roles added. PARTIAL COVERAGE (3 boards errored: Sierra Space, Teledyne FLIR, AeroVironment).** The Aerospace Corporation: 🎯 2027 Enterprise Resiliency Modeling and Simulation Graduate Intern (Chantilly VA), 2027 Data Engineer Grad Intern (Colorado Springs CO); Amentum: Blast and Debris Spring Intern, Intern – HLS Visualization (both Huntsville AL). Excluded non-technical: Anduril 2027 Division Operations Intern (Costa Mesa CA).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1263,6 +1267,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🎯 | Intern - GN&C Spring Intern | Huntsville, AL | 🇺🇸 | 2026-09-11 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---GN-C-Spring-Intern_R0170497) |
 | Amentum 🔥 🎯 🆕 | Intern - GN&C Graduate Spring Intern | Huntsville, AL | 🇺🇸 | 2026-10-28 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---GN-C-Graduate-Spring-Intern_R0174245) |
 | Amentum 🔥 🎯 🆕 | Spring 2027 Intern - Structural Dynamics Engineer | Houston, TX | 🇺🇸 | 2026-10-28 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Intern---Structural-Dynamics-Engineer_R0174115) |
+| Amentum 🔥 🆕 | Blast and Debris Spring Intern | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Blast-and-Debris-Spring-Intern_R0176475) |
 | Northrop Grumman 🔥 🎯 | 2027 Spring Co-op Cyber Software Engineer Intern - Cincinnati OH | Cincinnati, OH | 🇺🇸 | 2026-09-13 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074236827) |
 | GE Aerospace 🔥 | Technical Coop – 2 Year Technical Associates Degree programs – Spring 2027 | Evendale, OH (+1 other site) | 🇺🇸 | 2026-09-11 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Technical-Coop---2-Year-Technical-Associates-Degree-programs---Spring-2027_R5036325-2) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer (Spring 2027) | Greenville, TX | 🇺🇸 | Unknown | [Apply](https://careers.l3harris.com/en/job/greenville/intern-software-engineer-spring-2027/4832/99372978528) |

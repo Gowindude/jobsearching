@@ -3088,3 +3088,16 @@ The scan found 5 new postings and I added 1 to the README. The scan had no board
 - **Email:** sent to both addresses in `scripts/email_recipients.txt`, as plain text under "Manufacturing / Test / Other Technical". The subject reads "New internships found ΓÇö 1 roles", as the template gives it.
 [2026-11-30 13:07:03] finished with exit code 0
 [2026-11-30 15:07:02] starting scan run
+The scan found 2 new roles and I added both to the README tables, but 5 boards failed to fetch, so the scan was only partial.
+
+- **Added:**
+  - The Aerospace Corporation: 2027 Mechanical Systems Undergraduate Intern, El Segundo, CA.
+  - Leidos: Signal Processing Intern, Arlington, VA.
+- **Excluded:** nothing.
+- **Errored boards:** Boeing, Booz Allen Hamilton, Sierra Space, Amentum and Sierra Nevada Corporation. An empty result for those five isn't a real "nothing new".
+- **README and push:** the open-roles count is now 987 and a changelog bullet is added. Committed as f69fea5 and pushed to origin/main. The commit message notes the partial coverage.
+- **Emails:** the digest of the 2 roles went to both addresses in `scripts/email_recipients.txt`. A separate partial-coverage warning went to govindutaran@gmail.com only.
+[2026-11-30 15:07:02] finished with exit code 0
+[2026-11-30 17:40:00] starting scan run
+[2026-11-30 17:40:00] ERROR: The term 'C:\Users\quack\AppData\Roaming\npm/node_modules/@anthropic-ai/claude-code/bin/claude.exe' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[2026-11-30 19:07:02] starting scan run
