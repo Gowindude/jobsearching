@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-11-30
-Open verified 2027 roles: 991
+Open verified 2027 roles: 994
 
 ---
 
@@ -435,6 +435,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Software Test Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075453615) |
 | Northrop Grumman 🔥 🆕 | 2027 Cyber Systems Engineer Intern - Roy UT | Roy, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074169547) |
 | Northrop Grumman 🔥 🆕 | 2027 Computer Systems Intern - Linthicum MD | Linthicum Heights, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075531373) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Computer Systems Intern | Falls Church, VA (+2 other sites) | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075548407) |
 | Northrop Grumman 🔥 🆕 | 2027 Cybersecurity Intern - Linthicum MD | Linthicum Heights, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075531399) |
 | Northrop Grumman 🔥 🆕 | 2027 Electronics Engineer Intern - Azusa CA | Azusa, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534307) |
 | Northrop Grumman 🔥 🆕 | 2027 Electrical Engineer Intern - Gilbert AZ | Gilbert, AZ | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534360) |
@@ -746,6 +747,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 | 2027 Flight Loads Structural Dynamics Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-10-02 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Graduate-Intern_R016755) |
 | The Aerospace Corporation 🔥 🎯 | 2027 Aerospace Software Engineer Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-09-16 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Aerospace-Software-Engineer-Undergraduate-Intern_R016605) |
 | The Aerospace Corporation 🔥 🎯 | 2027 Enterprise Resiliency Modeling and Simulation Undergraduate Intern | Chantilly, VA | 🇺🇸 | 2026-11-20 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Enterprise-Resiliency-Modeling-and-Simulation-Undergraduate-Intern_R017274) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Thermostructures Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Graduate-Intern_R017322) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Thermostructures Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
 | The Aerospace Corporation 🔥 | 2027 Reliability and Statistics Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-09-20 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Reliability-and-Statistics-Undergraduate-Intern_R016594) |
 | The Aerospace Corporation 🔥 🎯 | 2027 RF Characterization Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-09-16 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-RF-Characterization-Undergraduate-Intern_R016612) |
 | The Aerospace Corporation 🔥 | 2027 Space Object Risk Graduate Intern | Chantilly, VA (+2 other sites) | 🇺🇸 | 2026-09-07 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Space-Object-Risk-Graduate-Intern_R016458) |
@@ -1088,6 +1091,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-30 (second run), scanner cron, 1 role added. Full coverage (0 board errors).** Draper Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027, St. Petersburg FL). Excluded: Anduril 2027 Business Systems Engineer Intern - AES (business/IT systems, non-technical), GE Aerospace US Communications Intern (non-technical) and High School Manufacturing Co-op (not college-level), Nvidia Developer Technology Intern - Video (Wuerselen, Germany; non-US).
 > **2026-11-30 (third run), scanner cron, 2 roles added. PARTIAL COVERAGE (5 boards errored: Boeing, Booz Allen Hamilton, Sierra Space, Amentum, Sierra Nevada Corporation).** The Aerospace Corporation 2027 Mechanical Systems Undergraduate Intern (El Segundo CA); Leidos Signal Processing Intern (Arlington VA). No exclusions.
 > **2026-11-30 (fourth run), scanner cron, 4 roles added. PARTIAL COVERAGE (3 boards errored: Sierra Space, Teledyne FLIR, AeroVironment).** The Aerospace Corporation: 🎯 2027 Enterprise Resiliency Modeling and Simulation Graduate Intern (Chantilly VA), 2027 Data Engineer Grad Intern (Colorado Springs CO); Amentum: Blast and Debris Spring Intern, Intern – HLS Visualization (both Huntsville AL). Excluded non-technical: Anduril 2027 Division Operations Intern (Costa Mesa CA).
+> **2026-11-30 (fifth run), scanner cron, 3 roles added. Full coverage (0 board errors).** Added Aerospace Corp 2027 Thermostructures Graduate + Undergraduate Interns (El Segundo, posted same day) and Northrop Grumman 2027 Computer Systems Intern (Falls Church VA/Melbourne FL/Huntsville AL). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
