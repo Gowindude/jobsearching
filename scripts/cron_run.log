@@ -3148,3 +3148,22 @@ I emailed the partial-coverage warning to govindutaran@gmail.com and listed the 
 Every board failed at once, which points to a network problem on the machine running the scan rather than 13 separate outages. The next scheduled run should show whether it has cleared.
 [2026-12-01 01:07:02] finished with exit code 0
 [2026-12-01 15:26:01] starting scan run
+The scan found 9 new postings and I added 4 to the tracker. It was a partial scan: 6 boards errored, so the "nothing new" result for those is not trustworthy.
+
+**Added (README updated to 998 roles, committed and pushed as 47b69d5):**
+- Anduril: 2027 Optical Engineer Intern (Boulder, CO / Waltham, MA)
+- Amentum: Spring 2027 Intern - Thermal Protection Systems (TPS) (Houston, TX)
+- Amentum: Spring 2027 Internship - Cybersecurity (Houston, TX)
+- Northrop Grumman: 2027 Manufacturing Engineer Intern - Goleta CA
+
+**Excluded:**
+- **Booz Allen Hamilton, Defense Strategy Intern:** non-technical.
+- **Amentum, DOD SkillBridge Software Engineering Intern:** a military-transition program, not a student internship. This was my judgment call.
+- **Boeing, Engineering Intern:** listed with Ottawa, Canada first among 5 locations, so I treated it as non-US without confirming the other four.
+- **Northrop Grumman, Environmental Health and Safety Engineer Intern (Charlottesville VA) and Industrial Safety Engineering Intern (Magna UT):** safety/compliance work, which I treated as non-technical. This was my judgment call.
+
+**Errored boards:** GDIT, Leidos, AeroVironment, Draper, The Aerospace Corporation and Sierra Nevada. I sent the warning email to govindutaran@gmail.com only. The commit message notes the partial coverage.
+
+**Findings email:** sent to everyone in `scripts/email_recipients.txt`, plain text. One slip: I left an empty "Systems Engineering / Simulation" section in it with "(none this run)", when empty sections were supposed to be omitted.
+[2026-12-01 15:26:01] finished with exit code 0
+[2026-12-01 17:07:02] starting scan run

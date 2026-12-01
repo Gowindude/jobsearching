@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-01
-Open verified 2027 roles: 998
+Open verified 2027 roles: 1001
 
 ---
 
@@ -428,6 +428,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineering Intern - Colorado Springs CO | Colorado Springs, CO | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075526485) |
 | Northrop Grumman 🔥 🆕 | 2027 Intern - Human Factors Engineering | Melbourne, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075371195) |
 | Northrop Grumman 🔥 🆕 | 2027 Engineering Intern - Warner Robins GA | Warner Robins, GA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075354773) |
+| Northrop Grumman 🔥 🆕 | 2027 Engineering Intern - Radford VA | Radford, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075651422) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Salt Lake City UT | Salt Lake City, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075352744) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Baltimore MD | Baltimore, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367729) |
 | Northrop Grumman 🔥 🆕 | 2027 Industrial Engineer Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367951) |
@@ -635,6 +636,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | GE Aerospace 🔥 🆕 | Propulsion Performance Engineering Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | 🇺🇸 | 2026-11-05 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Propulsion-Performance-Engineering-Intern---Bohemia--NY---Summer-2027_R5042754-2) |
 | GE Aerospace 🔥 🎯 🆕 | Digital Systems Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Digital-Systems-Intern---Bohemia--NY---Summer-2027_R5042864-1) |
 | GE Aerospace 🔥 🎯 🆕 | GE Aerospace Research - Controls & Optimization Internship, 2027 | Niskayuna, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Controls---Optimization-Internship--2027_R5043004-1) |
+| GE Aerospace 🔥 🆕 | GE Aerospace Research - 2027 Internship: Enterprise Optimization | Niskayuna, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1) |
 | GE Aerospace 🔥 🆕 | Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Test-and-Manufacturing-Operations-Intern---Bohemia--NY---Summer-2027_R5042960-1) |
 | GE Aerospace 🔥 🎯 🆕 | Digital Systems Engineering Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1) |
 | Amentum 🔥 🎯 | Software Engineering Intern (Space Force Range Contract) | Cocoa Beach, FL | 🇺🇸 | 2026-08-31 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-FL-Cocoa-Beach/Software-Engineering-Intern_R0169322) |
@@ -655,6 +657,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🆕 | Intern – HLS Visualization | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---HLS-Visualization_R0176440) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
+| Nvidia 🔥 🎯 🆕 | Software Engineering Intern, Simulation Technology - Summer 2027 | Santa Clara, CA | | Posted 6 Days Ago | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Deep Learning | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Ignite Internships: Software Engineering | Santa Clara, CA | 🇺🇸 | 2026-10-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958) |
 | Nvidia 🔥 | NVIDIA 2027 Ignite Internships: Hardware Engineering | Santa Clara, CA | 🇺🇸 | 2026-10-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Hardware-Engineering_JR2027047) |
@@ -1095,6 +1098,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-30 (fourth run), scanner cron, 4 roles added. PARTIAL COVERAGE (3 boards errored: Sierra Space, Teledyne FLIR, AeroVironment).** The Aerospace Corporation: 🎯 2027 Enterprise Resiliency Modeling and Simulation Graduate Intern (Chantilly VA), 2027 Data Engineer Grad Intern (Colorado Springs CO); Amentum: Blast and Debris Spring Intern, Intern – HLS Visualization (both Huntsville AL). Excluded non-technical: Anduril 2027 Division Operations Intern (Costa Mesa CA).
 > **2026-11-30 (fifth run), scanner cron, 3 roles added. Full coverage (0 board errors).** Added Aerospace Corp 2027 Thermostructures Graduate + Undergraduate Interns (El Segundo, posted same day) and Northrop Grumman 2027 Computer Systems Intern (Falls Church VA/Melbourne FL/Huntsville AL). No exclusions.
 > **2026-12-01, scanner cron, 4 roles added. PARTIAL COVERAGE (6 boards errored: GDIT, Leidos, AeroVironment, Draper, Aerospace Corp, Sierra Nevada).** Added Anduril 2027 Optical Engineer Intern (Boulder/Waltham); Amentum Spring 2027 TPS Intern and Cybersecurity Intern (Houston); Northrop Grumman 2027 Manufacturing Engineer Intern (Goleta CA). Excluded: BAH Defense Strategy Intern (non-technical), Amentum DOD SkillBridge SWE Intern (military-transition program, not a student internship), Boeing Engineering Intern (Ottawa-led, non-US), NG EHS Engineer Intern (Charlottesville) and Industrial Safety Engineering Intern (Magna UT) (safety/compliance, non-technical).
+> **2026-12-01 (second run), scanner cron, 3 roles added. PARTIAL COVERAGE (3 boards errored: Draper, GDIT, Aerospace Corp).** 🎯 Nvidia Software Engineering Intern, Simulation Technology (Summer 2027, Santa Clara CA); GE Aerospace Research 2027 Internship: Enterprise Optimization (Niskayuna NY, posted same day); Northrop Grumman 2027 Engineering Intern (Radford VA). Excluded: Nvidia Physical Design Intern VLSI (Shanghai, non-US), Nvidia Business Operations Innovation Intern (non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
