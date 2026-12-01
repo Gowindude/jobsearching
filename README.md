@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-11-30
-Open verified 2027 roles: 994
+Last updated: 2026-12-01
+Open verified 2027 roles: 998
 
 ---
 
@@ -280,6 +280,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Anduril ⭐ 🔥 | 2027 Field Test Engineer Intern | Costa Mesa, CA / Quincy, MA | 🇺🇸 | 2026-10-19 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) |
 | Anduril ⭐ 🔥 | 2027 Low Observables Engineer Intern | Costa Mesa, CA | 🇺🇸 | 2026-10-19 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007) |
 | Anduril ⭐ 🔥 🆕 | 2027 Optical Payload Engineer Intern | Costa Mesa, CA | 🇺🇸 | 2026-11-10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
+| Anduril ⭐ 🔥 🆕 | 2027 Optical Engineer Intern | Boulder, CO / Waltham, MA | 🇺🇸 | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 | Palantir ⭐ | Deployment Strategist, Internship – US Government | Honolulu, HI | 🇺🇸 | 2025-12-11 | [Apply](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) |
 | Zipline 🔥 | Quality & Manufacturing Intern (Summer 2027) | South San Francisco, CA | | 2026-08-03 | [Apply](https://www.zipline.com/open-roles?gh_jid=7824316003) |
 | Zipline 🔥 🎯 | Computational Physics Intern (Summer 2027) | South San Francisco, CA | | 2026-08-19 | [Apply](https://www.zipline.com/open-roles?gh_jid=7904720003) |
@@ -560,6 +561,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Industrial Engineering Intern - Elkridge MD | Elkridge, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075277184) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineering Intern - Charlottesville VA (3rd req) | Charlottesville, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075276061) |
 | Northrop Grumman 🔥 🆕 | 2027 Propulsion Engineering Intern - Promontory UT | Corinne / Clearfield / Magna, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075274426) |
+| Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Goleta CA | Goleta, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075632640) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -1092,6 +1094,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-30 (third run), scanner cron, 2 roles added. PARTIAL COVERAGE (5 boards errored: Boeing, Booz Allen Hamilton, Sierra Space, Amentum, Sierra Nevada Corporation).** The Aerospace Corporation 2027 Mechanical Systems Undergraduate Intern (El Segundo CA); Leidos Signal Processing Intern (Arlington VA). No exclusions.
 > **2026-11-30 (fourth run), scanner cron, 4 roles added. PARTIAL COVERAGE (3 boards errored: Sierra Space, Teledyne FLIR, AeroVironment).** The Aerospace Corporation: 🎯 2027 Enterprise Resiliency Modeling and Simulation Graduate Intern (Chantilly VA), 2027 Data Engineer Grad Intern (Colorado Springs CO); Amentum: Blast and Debris Spring Intern, Intern – HLS Visualization (both Huntsville AL). Excluded non-technical: Anduril 2027 Division Operations Intern (Costa Mesa CA).
 > **2026-11-30 (fifth run), scanner cron, 3 roles added. Full coverage (0 board errors).** Added Aerospace Corp 2027 Thermostructures Graduate + Undergraduate Interns (El Segundo, posted same day) and Northrop Grumman 2027 Computer Systems Intern (Falls Church VA/Melbourne FL/Huntsville AL). No exclusions.
+> **2026-12-01, scanner cron, 4 roles added. PARTIAL COVERAGE (6 boards errored: GDIT, Leidos, AeroVironment, Draper, Aerospace Corp, Sierra Nevada).** Added Anduril 2027 Optical Engineer Intern (Boulder/Waltham); Amentum Spring 2027 TPS Intern and Cybersecurity Intern (Houston); Northrop Grumman 2027 Manufacturing Engineer Intern (Goleta CA). Excluded: BAH Defense Strategy Intern (non-technical), Amentum DOD SkillBridge SWE Intern (military-transition program, not a student internship), Boeing Engineering Intern (Ottawa-led, non-US), NG EHS Engineer Intern (Charlottesville) and Industrial Safety Engineering Intern (Magna UT) (safety/compliance, non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1272,6 +1275,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🎯 🆕 | Intern - GN&C Graduate Spring Intern | Huntsville, AL | 🇺🇸 | 2026-10-28 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---GN-C-Graduate-Spring-Intern_R0174245) |
 | Amentum 🔥 🎯 🆕 | Spring 2027 Intern - Structural Dynamics Engineer | Houston, TX | 🇺🇸 | 2026-10-28 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Intern---Structural-Dynamics-Engineer_R0174115) |
 | Amentum 🔥 🆕 | Blast and Debris Spring Intern | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Blast-and-Debris-Spring-Intern_R0176475) |
+| Amentum 🔥 🆕 | Spring 2027 Intern - Thermal Protection Systems (TPS) | Houston, TX | 🇺🇸 | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Intern---Thermal-Protection-Systems--TPS-_R0176159) |
+| Amentum 🔥 🆕 | Spring 2027 Internship - Cybersecurity | Houston, TX | 🇺🇸 | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150) |
 | Northrop Grumman 🔥 🎯 | 2027 Spring Co-op Cyber Software Engineer Intern - Cincinnati OH | Cincinnati, OH | 🇺🇸 | 2026-09-13 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074236827) |
 | GE Aerospace 🔥 | Technical Coop – 2 Year Technical Associates Degree programs – Spring 2027 | Evendale, OH (+1 other site) | 🇺🇸 | 2026-09-11 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Technical-Coop---2-Year-Technical-Associates-Degree-programs---Spring-2027_R5036325-2) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer (Spring 2027) | Greenville, TX | 🇺🇸 | Unknown | [Apply](https://careers.l3harris.com/en/job/greenville/intern-software-engineer-spring-2027/4832/99372978528) |

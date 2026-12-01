@@ -3127,3 +3127,24 @@ The scan found no new postings, but 6 boards failed to fetch, so I can't treat t
 - **No commit or push:** Nothing was committed or pushed, because an incomplete scan isn't a valid "no new findings" result.
 [2026-11-30 21:07:02] finished with exit code 0
 [2026-11-30 23:07:01] starting scan run
+The scan found 3 new roles. I added all three to the README, pushed the commit to origin main, and emailed the digest.
+
+- **Added:**
+  - Aerospace Corp 2027 Thermostructures Graduate Intern, El Segundo, CA.
+  - Aerospace Corp 2027 Thermostructures Undergraduate Intern, El Segundo, CA.
+  - Northrop Grumman 2027 Computer Systems Intern, Falls Church VA / Melbourne FL / Huntsville AL.
+- **Excluded:** none.
+- **Coverage:** full, with no board errors.
+- **README:** the open-roles count is now 994, and I added one changelog bullet.
+- **Email:** sent as plain text to both addresses in `scripts/email_recipients.txt`, with subject "New internships found ΓÇö 3 roles". Gmail returned a message ID.
+
+The commit is `de51d7c`.
+[2026-11-30 23:07:01] finished with exit code 0
+[2026-12-01 01:07:02] starting scan run
+The scan returned no new findings, but all 13 boards errored with "HTTP all queries failed", so I didn't treat that as a real "nothing new" result.
+
+I emailed the partial-coverage warning to govindutaran@gmail.com and listed the 13 boards in it. I made no commit or push.
+
+Every board failed at once, which points to a network problem on the machine running the scan rather than 13 separate outages. The next scheduled run should show whether it has cleared.
+[2026-12-01 01:07:02] finished with exit code 0
+[2026-12-01 15:26:01] starting scan run
