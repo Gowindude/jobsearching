@@ -3196,3 +3196,43 @@ The scan found 3 new postings, and I added one to the README. I committed the ch
 I sent two emails. The new-role digest went to both addresses in `scripts/email_recipients.txt`, with the partial-coverage note added. The partial-coverage warning went to govindutaran@gmail.com only. The digest subject came out as "New internships found ΓÇö 1 roles".
 [2026-12-01 19:07:03] finished with exit code 0
 [2026-12-01 21:34:34] starting scan run
+The Leidos role is in the tracker and pushed, but I couldn't send the email. No Gmail send tool is available in this session, and two ToolSearch queries found nothing.
+
+- **Scan:** one new posting, Leidos Aviation Software Engineer Intern in Huntsville, AL, posted 2026-12-01. The `errors` array was empty, so coverage was full.
+- **Tracker:** I added it to the Leidos subsection of `README.md` with the ≡ƒöÑ, ≡ƒÄ» and ≡ƒåò tags. It has no term listed but was posted the same day, so it fits the relaxed term rule. The open-roles count is now 1003, and I added a changelog bullet. I left the "Last updated" date at 2026-12-01 since it already matched.
+- **Commit:** `cf4bbcb`, pushed to origin/main. Nothing was excluded this run.
+- **Email not sent:** the digest for govindutaran@gmail.com and kiarasaldanha23@gmail.com is still owed. The role is Software Engineering, and its apply link is https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1. Either reconnect the Gmail connector for these cron runs or send it by hand. I skipped `PushNotification` because it isn't reliable on unattended runs.
+[2026-12-01 21:34:34] finished with exit code 0
+[2026-12-01 23:20:36] starting scan run
+The scan returned an empty `newFindings` and an empty `errors` array, so there was nothing to add. I made no commit, sent no email, and sent no notification.
+[2026-12-01 23:20:36] finished with exit code 0
+[2026-12-02 01:53:40] starting scan run
+The scan found nothing new: `newFindings` is empty and `errors` is empty, so all boards were fetched. I didn't commit, push or send any email.
+[2026-12-02 01:53:40] finished with exit code 0
+[2026-12-02 03:07:02] starting scan run
+The scan found no new postings, but 7 boards failed to fetch, so I can't treat that as a real "nothing new." I emailed a partial-coverage warning to govindutaran@gmail.com only, and I made no commit or push.
+
+The boards that errored (all with "HTTP all queries failed") were Nvidia, GE Aerospace, Draper Laboratory, Blue Origin, Leidos, GDIT and The Aerospace Corporation.
+[2026-12-02 03:07:02] finished with exit code 0
+[2026-12-02 05:07:02] starting scan run
+The scan returned no new findings, but 7 boards errored, so I treated that as incomplete rather than "nothing new". The boards were Blue Origin, GE Aerospace, Nvidia, Draper Laboratory, GDIT, Leidos and The Aerospace Corporation.
+
+I sent the partial-coverage warning to govindutaran@gmail.com only. I made no commit or push, and sent no findings digest.
+[2026-12-02 05:07:02] finished with exit code 0
+[2026-12-02 07:07:01] starting scan run
+The scan returned no new findings, but 14 boards failed to fetch, so I don't trust that as a real "nothing new". I made no commit or push. I sent a partial-coverage warning email to govindutaran@gmail.com only, as the instructions say.
+
+The failing boards were Boeing, GE Aerospace, Nvidia, Booz Allen Hamilton, AeroVironment, Leidos, Sierra Space, Blue Origin, Draper, Teledyne FLIR, Sierra Nevada Corporation, GDIT, The Aerospace Corporation and Amentum. Every one reported "HTTP all queries failed", which looks like a network or rate-limit problem on this machine.
+[2026-12-02 07:07:01] finished with exit code 0
+[2026-12-02 09:07:01] starting scan run
+The scan found no new postings, but 6 boards errored, so that result is incomplete. The errored boards were Booz Allen Hamilton, Teledyne FLIR, Sierra Space, AeroVironment, Amentum and Boeing.
+
+I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't commit or push anything.
+[2026-12-02 09:07:01] finished with exit code 0
+[2026-12-02 11:07:02] starting scan run
+The scan was only partly successful: 11 boards failed to fetch, so I treated the result as untrustworthy. I emailed a partial-coverage warning to govindutaran@gmail.com and did not commit or push.
+
+- **Failed boards:** Sierra Space, Draper, Leidos, Boeing, GE Aerospace, SNC, Teledyne FLIR, Nvidia, Booz Allen Hamilton, AeroVironment and Amentum.
+- **New finding:** The boards that did load returned one new posting, Northrop Grumman 2027 Information Systems Analyst Intern in Huntsville, AL. I excluded it as IT/information-systems support, as with the earlier Network Engineer exclusions. So no roles were added and no findings email went out.
+[2026-12-02 11:07:02] finished with exit code 0
+[2026-12-02 13:07:02] starting scan run

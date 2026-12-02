@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-01
-Open verified 2027 roles: 1003
+Last updated: 2026-12-02
+Open verified 2027 roles: 1004
 
 ---
 
@@ -640,6 +640,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | GE Aerospace 🔥 🆕 | GE Aerospace Research - 2027 Internship: Enterprise Optimization | Niskayuna, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1) |
 | GE Aerospace 🔥 🆕 | Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Test-and-Manufacturing-Operations-Intern---Bohemia--NY---Summer-2027_R5042960-1) |
 | GE Aerospace 🔥 🎯 🆕 | Digital Systems Engineering Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1) |
+| GE Aerospace 🔥 🆕 | GE Aerospace Research - 2027 Internship: Electric Machines and Systems | Niskayuna, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1) |
 | Amentum 🔥 🎯 | Software Engineering Intern (Space Force Range Contract) | Cocoa Beach, FL | 🇺🇸 | 2026-08-31 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-FL-Cocoa-Beach/Software-Engineering-Intern_R0169322) |
 | Amentum 🔥 🎯 | Summer 2027 Intern - Structural Dynamics Engineer | Houston, TX | 🇺🇸 | 2026-08-24 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Summer-2027-Intern---Structural-Dynamics-Engineer_R0168655) |
 | Amentum 🔥 🎯 | Controls & Instrumentation Engineer Intern | Detroit, MI | 🇺🇸 | 2026-09-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-MI-Detroit/Controls---Instrumentation-Engineer-Intern_R0169793) |
@@ -1102,6 +1103,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-01 (second run), scanner cron, 3 roles added. PARTIAL COVERAGE (3 boards errored: Draper, GDIT, Aerospace Corp).** 🎯 Nvidia Software Engineering Intern, Simulation Technology (Summer 2027, Santa Clara CA); GE Aerospace Research 2027 Internship: Enterprise Optimization (Niskayuna NY, posted same day); Northrop Grumman 2027 Engineering Intern (Radford VA). Excluded: Nvidia Physical Design Intern VLSI (Shanghai, non-US), Nvidia Business Operations Innovation Intern (non-technical).
 > **2026-12-01 (third run), scanner cron, 1 role added. PARTIAL COVERAGE (8 boards errored: Booz Allen, SNC, Teledyne FLIR, Blue Origin, Amentum, Boeing, AeroVironment, Sierra Space).** Rocket Lab RF Design Intern (Long Beach CA, year-round/no term, posted same day). Excluded: Northrop Grumman 2027 Network Engineer Intern (x2, incl. Melbourne FL) (network ops/IT-flavored).
 > **2026-12-01 (fourth run), scanner cron, 1 role added. Full coverage, no errors.** 🎯 Leidos Aviation Software Engineer Intern (Huntsville AL, no term listed, posted same day).
+> **2026-12-02, scanner cron, 1 role added. PARTIAL COVERAGE (2 boards errored: Blue Origin, GDIT).** GE Aerospace Research 2027 Internship: Electric Machines and Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Software Engineering Intern Summer 2027 (Toronto-led, non-US), SNC Financial Planning Analyst Intern (non-technical), Northrop Grumman 2027 Supply Chain Intern (non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
