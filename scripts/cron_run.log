@@ -3187,3 +3187,12 @@ The scan found 5 new postings. I added 3 to the README, committed, pushed to `or
 I left `scripts/.intern_seen.json` and `scripts/cron_run.log` in the commit, since they are the scanner's own state and log.
 [2026-12-01 17:07:02] finished with exit code 0
 [2026-12-01 19:07:03] starting scan run
+The scan found 3 new postings, and I added one to the README. I committed the change (`b89c437`) and pushed it to origin/main. The push wasn't checked; I saw no output from it.
+
+- **Added:** Rocket Lab RF Design Intern in Long Beach, CA. It has no listed term and was posted today. It's in the Summer 2027 Space & Launch table after the other Rocket Lab rows. I raised the open-roles count from 1001 to 1002 and added a changelog bullet.
+- **Excluded:** two Northrop Grumman 2027 Network Engineer Interns (one in Melbourne FL), as network-ops/IT roles.
+- **Partial coverage:** 8 boards errored: Booz Allen, SNC, Teledyne FLIR, Blue Origin, Amentum, Boeing, AeroVironment and Sierra Space. The commit message and changelog both say so. Because those boards failed, this isn't a clean "nothing new" result for them.
+
+I sent two emails. The new-role digest went to both addresses in `scripts/email_recipients.txt`, with the partial-coverage note added. The partial-coverage warning went to govindutaran@gmail.com only. The digest subject came out as "New internships found ΓÇö 1 roles".
+[2026-12-01 19:07:03] finished with exit code 0
+[2026-12-01 21:34:34] starting scan run
