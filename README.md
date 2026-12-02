@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-02
-Open verified 2027 roles: 1004
+Open verified 2027 roles: 1008
 
 ---
 
@@ -367,6 +367,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | AeroVironment 🔥 | Quality Engineer Intern | Petaluma, CA | 🇺🇸 | 2026-10-08 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Petaluma-CA/Quality-Engineer-Intern_9073) |
 | AeroVironment 🔥 | Manufacturing Engineering Intern | Pottstown, PA | 🇺🇸 | 2026-10-15 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Manufacturing-Engineering-Intern_9104) |
 | AeroVironment 🔥 | Electrical Engineer Intern | Pottstown, PA | 🇺🇸 | 2026-10-15 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Electrical-Engineer-Intern_9103) |
+| AeroVironment 🔥 🆕 | Mechanical Engineering Intern - Titan | San Diego, CA | 🇺🇸 | 2026-12-02 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201) |
 | AeroVironment 🔥 🎯 🆕 | Software Engineering Intern | Moorpark, CA | 🇺🇸 | 2026-10-16 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_9094) |
 | AeroVironment 🔥 🎯 🆕 | Software Engineering Intern | Minneapolis, MN | 🇺🇸 | 2026-10-20 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Minneapolis-MN/Software-Engineering-Intern_8940) |
 | AeroVironment 🔥 🎯 🆕 | GNC / Autonomy Engineering Intern | Simi Valley, CA | 🇺🇸 | 2026-10-29 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222) |
@@ -545,6 +546,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🎯 | 2027 Systems Engineering Intern - Aurora CO | Aurora, CO | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074792500) |
 | Northrop Grumman 🔥 | 2027 Engineering Intern (Manufacturing and Operations) - Chandler AZ | Chandler, AZ | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074834354) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Engineering Intern (Software/Mission Assurance/Quality) - Chandler AZ | Chandler, AZ | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075111456) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineering Intern - Chandler AZ | Chandler, AZ | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075670274) |
 | Northrop Grumman 🔥 | 2027 Engineering Intern (ME/EE) - Wallops VA | Wallops Island, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074832201) |
 | Northrop Grumman 🔥 | 2027 Mechanical Engineering Intern - Clearfield UT | Clearfield, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074950454) |
 | Northrop Grumman 🔥 🎯 | 2027 Software Engineering Intern - Colorado Springs | Colorado Springs, CO | 🇺🇸 | 2026-11-04 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074993344) |
@@ -657,6 +659,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🆕 | Mechanical Engineering Intern | Oak Ridge, TN | 🇺🇸 | 2026-10-28 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TN-Oak-Ridge/Mechanical-Engineering-Intern_R0174161) |
 | Amentum 🔥 | Intern - Propulsion Dynamics Graduate Intern | Huntsville, AL | 🇺🇸 | 2026-11-23 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Propulsion-Dynamics-Graduate-Intern_R0175816) |
 | Amentum 🔥 🆕 | Intern – HLS Visualization | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---HLS-Visualization_R0176440) |
+| Amentum 🔥 🆕 | Mechanical Engineering Summer Intern | Tullahoma, TN | 🇺🇸 | 2026-12-02 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TN-Tullahoma/Mechanical-Engineering-Summer-Intern_R0176231) |
+| Amentum 🔥 🆕 | Mechanical Engineering Summer Intern | Detroit, MI | 🇺🇸 | 2026-12-02 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-MI-Detroit/Mechanical-Engineering-Summer-Intern_R0176558) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
 | Nvidia 🔥 🎯 🆕 | Software Engineering Intern, Simulation Technology - Summer 2027 | Santa Clara, CA | | Posted 6 Days Ago | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) |
@@ -1104,6 +1108,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-01 (third run), scanner cron, 1 role added. PARTIAL COVERAGE (8 boards errored: Booz Allen, SNC, Teledyne FLIR, Blue Origin, Amentum, Boeing, AeroVironment, Sierra Space).** Rocket Lab RF Design Intern (Long Beach CA, year-round/no term, posted same day). Excluded: Northrop Grumman 2027 Network Engineer Intern (x2, incl. Melbourne FL) (network ops/IT-flavored).
 > **2026-12-01 (fourth run), scanner cron, 1 role added. Full coverage, no errors.** 🎯 Leidos Aviation Software Engineer Intern (Huntsville AL, no term listed, posted same day).
 > **2026-12-02, scanner cron, 1 role added. PARTIAL COVERAGE (2 boards errored: Blue Origin, GDIT).** GE Aerospace Research 2027 Internship: Electric Machines and Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Software Engineering Intern Summer 2027 (Toronto-led, non-US), SNC Financial Planning Analyst Intern (non-technical), Northrop Grumman 2027 Supply Chain Intern (non-technical).
+> **2026-12-02 (second run), scanner cron, 4 roles added. Full coverage, no errors.** 🎯 Northrop Grumman 2027 Software Engineering Intern (Chandler AZ); Amentum Mechanical Engineering Summer Intern (Tullahoma TN + Detroit MI, posted same day); AeroVironment Mechanical Engineering Intern - Titan (San Diego CA). Excluded: Nvidia Research Scientist Intern 2027 Zurich (non-US), Amentum Spring 2027 PGS Project Support & Digital Records Management Intern (non-technical admin).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

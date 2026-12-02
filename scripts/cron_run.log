@@ -3236,3 +3236,14 @@ The scan was only partly successful: 11 boards failed to fetch, so I treated the
 - **New finding:** The boards that did load returned one new posting, Northrop Grumman 2027 Information Systems Analyst Intern in Huntsville, AL. I excluded it as IT/information-systems support, as with the earlier Network Engineer exclusions. So no roles were added and no findings email went out.
 [2026-12-02 11:07:02] finished with exit code 0
 [2026-12-02 13:07:02] starting scan run
+The scan is finished. It found 1 new role, which I added, committed and pushed, and I sent both emails.
+
+- **Added:** GE Aerospace Research 2027 Internship: Electric Machines and Systems (Niskayuna, NY). I put it in the Summer 2027 Primes & OEMs table, raised the open-role count to 1004 and updated the date. I also added a changelog bullet. The commit is `61649a2`.
+- **Excluded:**
+  - Nvidia Deep Learning Software Engineering Intern: the posting is Toronto-led, so I treated it as non-US. The scan listed "2 Locations", and I didn't check the second one.
+  - SNC Financial Planning Analyst Intern: non-technical.
+  - Northrop Grumman 2027 Supply Chain Intern: non-technical.
+- **Partial coverage:** the Blue Origin and GDIT boards failed to fetch. I committed the one role from the boards that did succeed and noted the partial coverage in the commit message and changelog.
+- **Emails:** the new-roles digest went to both addresses in `scripts/email_recipients.txt`. The partial-coverage warning went to govindutaran@gmail.com only.
+[2026-12-02 13:07:02] finished with exit code 0
+[2026-12-02 15:07:02] starting scan run
