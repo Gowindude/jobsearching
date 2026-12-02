@@ -3167,3 +3167,23 @@ The scan found 9 new postings and I added 4 to the tracker. It was a partial sca
 **Findings email:** sent to everyone in `scripts/email_recipients.txt`, plain text. One slip: I left an empty "Systems Engineering / Simulation" section in it with "(none this run)", when empty sections were supposed to be omitted.
 [2026-12-01 15:26:01] finished with exit code 0
 [2026-12-01 17:07:02] starting scan run
+The scan found 5 new postings. I added 3 to the README, committed, pushed to `origin/main` (617b9dd), and sent the emails.
+
+**Added (open roles count now 1001):**
+- Nvidia Software Engineering Intern, Simulation Technology, Summer 2027 (Santa Clara, CA), with the ≡ƒÄ» tag.
+- GE Aerospace Research 2027 Internship: Enterprise Optimization (Niskayuna, NY).
+- Northrop Grumman 2027 Engineering Intern (Radford, VA).
+
+**Excluded:**
+- Nvidia Physical Design Intern, VLSI: Shanghai, non-US.
+- Nvidia Business Operations Innovation Intern: non-technical.
+
+**Partial coverage:** three boards failed to fetch: Draper, GDIT and The Aerospace Corporation. I committed the findings from the boards that did succeed, and the commit message and changelog note the gap.
+
+**Emails sent:**
+- The digest, "New internships found ΓÇö 3 roles", went to both addresses in `scripts/email_recipients.txt`.
+- The partial-coverage warning went to govindutaran@gmail.com only.
+
+I left `scripts/.intern_seen.json` and `scripts/cron_run.log` in the commit, since they are the scanner's own state and log.
+[2026-12-01 17:07:02] finished with exit code 0
+[2026-12-01 19:07:03] starting scan run

@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-01
-Open verified 2027 roles: 1001
+Open verified 2027 roles: 1002
 
 ---
 
@@ -208,6 +208,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Rocket Lab 🔥 | Test Engineering Intern Summer 2027 | Wallops Island, VA | 🇺🇸 | 2026-09-24 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8003529003) |
 | Rocket Lab 🔥 | Ground Systems Engineering Intern Summer 2027 | Stennis Space Center, MS | 🇺🇸 | 2026-10-19 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
 | Rocket Lab 🔥 🆕 | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | 🇺🇸 | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
+| Rocket Lab 🔥 🆕 | RF Design Intern (year-round, no term listed) | Long Beach, CA | 🇺🇸 | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) |
 | Muon Space 🔥 🎯 | GNC Hardware Engineering Intern (Summer 2027) | Mountain View, CA | 🇺🇸 | 2026-09-29 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5252677007) |
 | Muon Space 🔥 🎯 | GNC Software Engineering Intern (Summer 2027) | Mountain View, CA | 🇺🇸 | 2026-09-29 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5252680007) |
 | Muon Space 🔥 🎯 | Mission Architecture Intern (Summer 2027) | Woodbridge, VA | 🇺🇸 | 2026-09-29 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5252672007) |
@@ -1099,6 +1100,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-11-30 (fifth run), scanner cron, 3 roles added. Full coverage (0 board errors).** Added Aerospace Corp 2027 Thermostructures Graduate + Undergraduate Interns (El Segundo, posted same day) and Northrop Grumman 2027 Computer Systems Intern (Falls Church VA/Melbourne FL/Huntsville AL). No exclusions.
 > **2026-12-01, scanner cron, 4 roles added. PARTIAL COVERAGE (6 boards errored: GDIT, Leidos, AeroVironment, Draper, Aerospace Corp, Sierra Nevada).** Added Anduril 2027 Optical Engineer Intern (Boulder/Waltham); Amentum Spring 2027 TPS Intern and Cybersecurity Intern (Houston); Northrop Grumman 2027 Manufacturing Engineer Intern (Goleta CA). Excluded: BAH Defense Strategy Intern (non-technical), Amentum DOD SkillBridge SWE Intern (military-transition program, not a student internship), Boeing Engineering Intern (Ottawa-led, non-US), NG EHS Engineer Intern (Charlottesville) and Industrial Safety Engineering Intern (Magna UT) (safety/compliance, non-technical).
 > **2026-12-01 (second run), scanner cron, 3 roles added. PARTIAL COVERAGE (3 boards errored: Draper, GDIT, Aerospace Corp).** 🎯 Nvidia Software Engineering Intern, Simulation Technology (Summer 2027, Santa Clara CA); GE Aerospace Research 2027 Internship: Enterprise Optimization (Niskayuna NY, posted same day); Northrop Grumman 2027 Engineering Intern (Radford VA). Excluded: Nvidia Physical Design Intern VLSI (Shanghai, non-US), Nvidia Business Operations Innovation Intern (non-technical).
+> **2026-12-01 (third run), scanner cron, 1 role added. PARTIAL COVERAGE (8 boards errored: Booz Allen, SNC, Teledyne FLIR, Blue Origin, Amentum, Boeing, AeroVironment, Sierra Space).** Rocket Lab RF Design Intern (Long Beach CA, year-round/no term, posted same day). Excluded: Northrop Grumman 2027 Network Engineer Intern (x2, incl. Melbourne FL) (network ops/IT-flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
