@@ -3310,3 +3310,26 @@ The scan had partial coverage, so I sent the warning email to govindutaran@gmail
 - **New finding:** one, GE Aerospace's Additive Manufacturing Production Engineering Intern (6 Months) in Gebze, Turkey. I excluded it as non-US, so the README is unchanged and no findings email went out.
 [2026-12-03 08:08:15] finished with exit code 0
 [2026-12-03 09:19:53] starting scan run
+The scan found four new postings and I added one to the README. I committed and pushed it as `3ea13b1`.
+
+- **Added:** Nvidia Hardware Applications Engineering Intern, Physical AI ΓÇô Summer 2027, Santa Clara CA. I put it in the Summer 2027 table without the ≡ƒÄ» tag, since it's a hardware role.
+- **Excluded:**
+  - Nvidia Sales Operations Intern: Warsaw-primary and non-technical.
+  - Nvidia Retail Intelligence Marketing Intern: marketing.
+  - Northrop Grumman Global Supply Chain Intern: supply chain.
+- **README:** The open-roles count is now 1021, the last-updated date is 2026-12-03, and there's a new changelog bullet.
+- **Partial coverage:** The Leidos board failed to fetch, so any new Leidos postings may have been missed this run. I noted this in the commit message and changelog.
+- **Emails sent:**
+  - A new-roles email, "New internships found ΓÇô 1 roles", went to both addresses in `scripts/email_recipients.txt`.
+  - A partial-coverage warning went to govindutaran@gmail.com only.
+
+I classified the added role under "Electrical / Avionics" in the digest. That was a judgment call, since it's a hardware-applications role.
+[2026-12-03 09:19:53] finished with exit code 0
+[2026-12-03 13:07:01] starting scan run
+The scan found nothing new, but 11 boards failed with "HTTP all queries failed", so I can't treat that as a real "nothing new". I sent the partial-coverage warning email to govindutaran@gmail.com only, and I did not commit or push.
+
+The failed boards were Boeing, Nvidia, Blue Origin, Draper Laboratory, GDIT, GE Aerospace, AeroVironment, The Aerospace Corporation, Leidos, Amentum and Sierra Nevada Corporation.
+
+So many failing at once points to a network problem on the machine running the scan rather than 11 separate outages. The scan needs a re-run once connectivity is back.
+[2026-12-03 13:07:01] finished with exit code 0
+[2026-12-03 18:55:05] starting scan run

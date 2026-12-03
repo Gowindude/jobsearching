@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-03
-Open verified 2027 roles: 1021
+Open verified 2027 roles: 1026
 
 ---
 
@@ -725,6 +725,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Draper Laboratory 🔥 🎯 🆕 | HWIL & Real Time Simulation Intern (Summer 2027) | Cambridge, MA | | Posted Yesterday | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/HWIL---Real-Time-Simulation-Intern--Summer-2027-_JR003188) |
 | Draper Laboratory 🔥 🆕 | Cyber Effects Engineering Intern (Summer 2027) | Cambridge, MA | | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189) |
 | Draper Laboratory 🔥 🆕 | Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027) | St. Petersburg, FL | | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563) |
+| Draper Laboratory 🔥 🎯 🆕 | Systems Engineering Intern (Summer 2027) | Cambridge, MA | 🇺🇸 | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
+| Draper Laboratory 🔥 🎯 🆕 | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | 🇺🇸 | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) |
 | Leidos 🔥 | Manufacturing/Quality Intern | Huntsville, AL | 🇺🇸 | 2026-08-31 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Quality-Intern_R-00190547) |
 | Leidos 🔥 | Electronics Technician Co-Op | Huntsville, AL | 🇺🇸 | 2026-09-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electronics-Technician-Co-Op_R-00191451) |
 | Leidos 🔥 | Civil Engineer Intern | Chicago, IL | 🇺🇸 | 2026-09-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Civil-Engineer-Intern_R-00191578) |
@@ -895,6 +897,9 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🎯 | Software Engineering Intern | Arlington, VA | 🇺🇸 | 2026-11-02 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineering-Intern_R-00195980) |
 | Leidos 🔥 🎯 | Data Science Intern | Arlington, VA | 🇺🇸 | 2026-11-02 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Data-Science-Intern_R-00196049) |
 | Leidos 🔥 | Power Delivery Engineering Intern | Greenville, SC | 🇺🇸 | 2026-11-10 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Greenville-SC/Power-Delivery-Engineering-Intern_R-00196601) |
+| Leidos 🔥 🆕 | Technical Intern | Remote (US) | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247) |
+| Leidos 🔥 🆕 | Power Generation Intern | Wilmington, NC (+2 other sites) | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wilmington-NC/Power-Generation-Intern_R-00198355) |
+| Leidos 🔥 🆕 | Power Delivery Engineering Intern | Durham, NC | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282) |
 | L3Harris 🔥 🎯 | Intern, Systems Engineer | Waco, TX | | Unknown | [Apply](https://careers.l3harris.com/en/job/waco/intern-systems-engineer/4832/99403546960) |
 | L3Harris 🔥 🎯 | Intern, Systems Engineer | Greenville, TX | | Unknown | [Apply](https://careers.l3harris.com/en/search-jobs/intern) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer | Palm Bay, FL | | Unknown | [Apply](https://careers.l3harris.com/en/search-jobs/intern) |
@@ -1125,6 +1130,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-02 (third run), scanner cron, 9 roles added. PARTIAL COVERAGE (5 boards errored: Nvidia, Blue Origin, Draper, Leidos, GDIT).** Sierra Space 2027 Summer wave (9): Human Spaceflight, Test Engineering, Manufacturing Engineering (Solar/Subsystems/Ops), Quality Engineering, Industrial Engineering, Flight Support Equipment, Cybersecurity, Solar Operations, Manufacturing (Madison WI). Excluded: Sierra Space Program Finance, Program Management (Power & Precision), Real Estate, Real Estate/Facilities, Supply Chain (non-technical), EHS (safety/compliance), IT (Infrastructure, Analytics, AI) (IT-flavored).
 > **2026-12-03, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Leidos).** Nvidia Hardware Applications Engineering Intern, Physical AI - Summer 2027 (Santa Clara CA, posted 3 days ago). Excluded: Nvidia Sales Operations Intern (Warsaw-primary non-US, non-technical), Nvidia Retail Intelligence Marketing Intern (marketing, non-technical), Northrop 2027 Global Supply Chain Intern (Redondo Beach, non-technical).
 > **2026-12-02 (fourth run), scanner cron, 3 roles added. Full coverage, no errors.** The Aerospace Corporation 2027 Structural Technologies Graduate Intern (El Segundo CA, posted same day); Northrop Grumman 2027 Process Engineering Intern (San Diego CA) and 2027 Test Engineer Intern (Sykesville MD). No exclusions.
+> **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
