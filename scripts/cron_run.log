@@ -3247,3 +3247,27 @@ The scan is finished. It found 1 new role, which I added, committed and pushed, 
 - **Emails:** the new-roles digest went to both addresses in `scripts/email_recipients.txt`. The partial-coverage warning went to govindutaran@gmail.com only.
 [2026-12-02 13:07:02] finished with exit code 0
 [2026-12-02 15:07:02] starting scan run
+The scan found 6 new postings. I added 4 to the README, committed, pushed to origin/main, and emailed the digest to both addresses in `email_recipients.txt`. The scan had full coverage, with no board errors.
+
+**Added (the README count goes from 1004 to 1008):**
+- Northrop Grumman 2027 Software Engineering Intern, Chandler AZ (tagged ≡ƒÄ»)
+- Amentum Mechanical Engineering Summer Intern, Tullahoma TN
+- Amentum Mechanical Engineering Summer Intern, Detroit MI
+- AeroVironment Mechanical Engineering Intern - Titan, San Diego CA
+
+**Excluded:**
+- Nvidia Research Scientist Intern 2027 in Zurich, because it is non-US.
+- Amentum Spring 2027 PGS Project Support & Digital Records Management Intern, because it is non-technical admin work.
+
+The two Amentum Mechanical Engineering Summer Intern rows are new requisitions with different IDs from the existing Tullahoma row, so I did not treat them as duplicates.
+
+I also updated the changelog.
+[2026-12-02 15:07:02] finished with exit code 0
+[2026-12-02 17:07:02] starting scan run
+The scan found no new postings, but 12 of the boards errored, so that result can't be trusted as "nothing new." I emailed the partial-coverage warning to govindutaran@gmail.com and did not commit or push.
+
+The 12 boards that failed (HTTP all queries failed): Boeing, Sierra Space, Blue Origin, Leidos, GE Aerospace, GDIT, Teledyne FLIR, Booz Allen Hamilton, Nvidia, AeroVironment, The Aerospace Corporation and Sierra Nevada Corporation.
+
+The failures look like a network or connectivity problem, though I didn't investigate. The next scheduled run should retry them.
+[2026-12-02 17:07:02] finished with exit code 0
+[2026-12-02 19:07:02] starting scan run
