@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-02
-Open verified 2027 roles: 1017
+Open verified 2027 roles: 1020
 
 ---
 
@@ -575,6 +575,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineering Intern - Charlottesville VA (3rd req) | Charlottesville, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075276061) |
 | Northrop Grumman 🔥 🆕 | 2027 Propulsion Engineering Intern - Promontory UT | Corinne / Clearfield / Magna, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075274426) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Goleta CA | Goleta, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075632640) |
+| Northrop Grumman 🔥 🆕 | 2027 Process Engineering Intern - San Diego CA | San Diego, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673985) |
+| Northrop Grumman 🔥 🆕 | 2027 Test Engineer Intern - Sykesville MD | Sykesville, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673798) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -848,6 +850,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🎯 | 2027 Software Tools and Assurance Grad Intern | El Segundo, CA | 🇺🇸 | 2026-11-18 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
 | The Aerospace Corporation 🔥 | 2027 Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288) |
 | The Aerospace Corporation 🔥 | 2027 Battery Test Lab Undergraduate Research Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Battery-Test-Lab-Undergraduate-Research-Intern_R017300) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Structural Technologies Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-12-02 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Structural-Technologies-Graduate-Intern_R017362) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern | McLean, VA (11 locations) | 🇺🇸 | 2026-09-04 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Systems-Engineer-Intern---McLean--VA_R0248361) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA (10 locations) | 🇺🇸 | 2026-09-15 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern (Lexington, MA req R0252273) 🆕 | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Systems-Engineer-Intern---Lexington--MA_R0252273) |
@@ -1119,6 +1122,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-02, scanner cron, 1 role added. PARTIAL COVERAGE (2 boards errored: Blue Origin, GDIT).** GE Aerospace Research 2027 Internship: Electric Machines and Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Software Engineering Intern Summer 2027 (Toronto-led, non-US), SNC Financial Planning Analyst Intern (non-technical), Northrop Grumman 2027 Supply Chain Intern (non-technical).
 > **2026-12-02 (second run), scanner cron, 4 roles added. Full coverage, no errors.** 🎯 Northrop Grumman 2027 Software Engineering Intern (Chandler AZ); Amentum Mechanical Engineering Summer Intern (Tullahoma TN + Detroit MI, posted same day); AeroVironment Mechanical Engineering Intern - Titan (San Diego CA). Excluded: Nvidia Research Scientist Intern 2027 Zurich (non-US), Amentum Spring 2027 PGS Project Support & Digital Records Management Intern (non-technical admin).
 > **2026-12-02 (third run), scanner cron, 9 roles added. PARTIAL COVERAGE (5 boards errored: Nvidia, Blue Origin, Draper, Leidos, GDIT).** Sierra Space 2027 Summer wave (9): Human Spaceflight, Test Engineering, Manufacturing Engineering (Solar/Subsystems/Ops), Quality Engineering, Industrial Engineering, Flight Support Equipment, Cybersecurity, Solar Operations, Manufacturing (Madison WI). Excluded: Sierra Space Program Finance, Program Management (Power & Precision), Real Estate, Real Estate/Facilities, Supply Chain (non-technical), EHS (safety/compliance), IT (Infrastructure, Analytics, AI) (IT-flavored).
+> **2026-12-02 (fourth run), scanner cron, 3 roles added. Full coverage, no errors.** The Aerospace Corporation 2027 Structural Technologies Graduate Intern (El Segundo CA, posted same day); Northrop Grumman 2027 Process Engineering Intern (San Diego CA) and 2027 Test Engineer Intern (Sykesville MD). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

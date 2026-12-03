@@ -3271,3 +3271,14 @@ The 12 boards that failed (HTTP all queries failed): Boeing, Sierra Space, Blue 
 The failures look like a network or connectivity problem, though I didn't investigate. The next scheduled run should retry them.
 [2026-12-02 17:07:02] finished with exit code 0
 [2026-12-02 19:07:02] starting scan run
+The scan found 16 new Sierra Space 2027 Summer postings. I added 9 to the README tables, committed, pushed to main and emailed the digest.
+
+**Added (9):** Human Spaceflight, Test Engineering, Manufacturing Engineering (Solar/Subsystems/Ops), Quality Engineering, Industrial Engineering, Flight Support Equipment, Cybersecurity, Solar Operations and Manufacturing (Madison WI). The open-roles count is now 1017.
+
+**Excluded (7):** Program Finance, Program Management, Real Estate, Real Estate/Facilities and Supply Chain as non-technical, EHS as safety/compliance, and the IT (Infrastructure, Analytics, AI) role as IT-flavored. I used my own judgement on the borderline calls, so Solar Operations and Cybersecurity went in and the IT role stayed out.
+
+**Partial coverage:** 5 boards errored (Nvidia, Blue Origin, Draper, Leidos, GDIT). Because of that, I sent the warning email to govindutaran@gmail.com only, and the commit message and changelog note the caveat. The findings digest went to both addresses in `scripts/email_recipients.txt`.
+
+I dated the new rows 2026-12-02. Both emails were plain text.
+[2026-12-02 19:07:02] finished with exit code 0
+[2026-12-02 21:07:02] starting scan run
