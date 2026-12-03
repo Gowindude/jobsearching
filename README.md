@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-02
-Open verified 2027 roles: 1020
+Last updated: 2026-12-03
+Open verified 2027 roles: 1021
 
 ---
 
@@ -698,6 +698,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Nvidia 🔥 🎯 🆕 | AI Compiler and Kernel Intern – Summer 2027 | Austin, TX | 🇺🇸 | 2026-11-02 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1) |
 | Nvidia 🔥 🆕 | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | 🇺🇸 | 2026-10-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799) |
 | Nvidia 🔥 🆕 | VLSI Timing Methodology Intern - Summer 2027 | Santa Clara, CA | 🇺🇸 | 2026-11-04 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) |
+| Nvidia 🔥 🆕 | Hardware Applications Engineering Intern, Physical AI – Summer 2027 | Santa Clara, CA | | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
 | Gulfstream (General Dynamics) 🔥 | Summer 2027 IEF - Advanced Structures & Materials (ASMI) College Associate Intern | Savannah, GA | | Unknown | [Apply](https://careers.gulfstream.com/job/Savannah-Summer-2027-IEF-Advanced-Structures-and-Materials-%28ASMI%29-College-Associate-Intern-GA-31401/1417869000/) |
 | Draper Laboratory 🔥 | Mechanical Engineering & System Packaging Intern | Cambridge, MA | | 2026-08-12 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mechanical-Engineering---System-Packaging-Intern_JR002797) |
 | Draper Laboratory 🔥 🎯 | Embedded Quality & Fielded Systems Intern | Cambridge, MA | | 2026-08-05 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Embedded-Quality---Fielded-Systems-Intern_JR002718) |
@@ -1122,6 +1123,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-02, scanner cron, 1 role added. PARTIAL COVERAGE (2 boards errored: Blue Origin, GDIT).** GE Aerospace Research 2027 Internship: Electric Machines and Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Software Engineering Intern Summer 2027 (Toronto-led, non-US), SNC Financial Planning Analyst Intern (non-technical), Northrop Grumman 2027 Supply Chain Intern (non-technical).
 > **2026-12-02 (second run), scanner cron, 4 roles added. Full coverage, no errors.** 🎯 Northrop Grumman 2027 Software Engineering Intern (Chandler AZ); Amentum Mechanical Engineering Summer Intern (Tullahoma TN + Detroit MI, posted same day); AeroVironment Mechanical Engineering Intern - Titan (San Diego CA). Excluded: Nvidia Research Scientist Intern 2027 Zurich (non-US), Amentum Spring 2027 PGS Project Support & Digital Records Management Intern (non-technical admin).
 > **2026-12-02 (third run), scanner cron, 9 roles added. PARTIAL COVERAGE (5 boards errored: Nvidia, Blue Origin, Draper, Leidos, GDIT).** Sierra Space 2027 Summer wave (9): Human Spaceflight, Test Engineering, Manufacturing Engineering (Solar/Subsystems/Ops), Quality Engineering, Industrial Engineering, Flight Support Equipment, Cybersecurity, Solar Operations, Manufacturing (Madison WI). Excluded: Sierra Space Program Finance, Program Management (Power & Precision), Real Estate, Real Estate/Facilities, Supply Chain (non-technical), EHS (safety/compliance), IT (Infrastructure, Analytics, AI) (IT-flavored).
+> **2026-12-03, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Leidos).** Nvidia Hardware Applications Engineering Intern, Physical AI - Summer 2027 (Santa Clara CA, posted 3 days ago). Excluded: Nvidia Sales Operations Intern (Warsaw-primary non-US, non-technical), Nvidia Retail Intelligence Marketing Intern (marketing, non-technical), Northrop 2027 Global Supply Chain Intern (Redondo Beach, non-technical).
 > **2026-12-02 (fourth run), scanner cron, 3 roles added. Full coverage, no errors.** The Aerospace Corporation 2027 Structural Technologies Graduate Intern (El Segundo CA, posted same day); Northrop Grumman 2027 Process Engineering Intern (San Diego CA) and 2027 Test Engineer Intern (Sykesville MD). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)

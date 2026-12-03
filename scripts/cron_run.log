@@ -3282,3 +3282,31 @@ The scan found 16 new Sierra Space 2027 Summer postings. I added 9 to the README
 I dated the new rows 2026-12-02. Both emails were plain text.
 [2026-12-02 19:07:02] finished with exit code 0
 [2026-12-02 21:07:02] starting scan run
+The scan found 3 new roles. I added all three to the README, pushed to origin main, and emailed the digest to both addresses in `scripts/email_recipients.txt`. All boards were checked, with no errors and no exclusions.
+
+- **The Aerospace Corporation:** 2027 Structural Technologies Graduate Intern, El Segundo CA, posted today. It sits at the end of Aerospace's block in Summer Primes & OEMs.
+- **Northrop Grumman:** 2027 Process Engineering Intern, San Diego CA, and 2027 Test Engineer Intern, Sykesville MD. Both are at the end of Northrop's block, dated "Unknown" like its other recent rows.
+
+None of the three got a ≡ƒÄ» tag, since they're structures, process and test roles rather than GNC or software fits.
+
+I updated the open-roles count (1017 to 1020) and added one changelog bullet. The commit is `15fbe6b`. I left "Last updated" at 2026-12-02, since that's today's date and it was already set.
+
+The email was plain text, split into two sections: Mechanical / Structures and Manufacturing / Test / Other Technical.
+[2026-12-02 21:07:02] finished with exit code 0
+[2026-12-02 23:07:02] starting scan run
+The scan found no new postings and had no board errors, so I made no changes, commits or notifications.
+[2026-12-02 23:07:02] finished with exit code 0
+[2026-12-03 01:07:02] starting scan run
+The scan found no new postings, but 12 boards failed to fetch, so I can't treat that as a real "nothing new."
+
+The boards that errored were Boeing, Blue Origin, Nvidia, Draper, Amentum, Leidos, Booz Allen Hamilton, The Aerospace Corporation, Sierra Space, Sierra Nevada Corporation, Teledyne FLIR and GDIT. Each reported "HTTP all queries failed". That many failures at once may be a network or rate-limit problem on this machine, or an ATS-side change. I didn't investigate which.
+
+I sent the partial-coverage warning to govindutaran@gmail.com, listing the boards. I made no commit or push, and no findings digest went out.
+[2026-12-03 01:07:02] finished with exit code 0
+[2026-12-03 08:08:15] starting scan run
+The scan had partial coverage, so I sent the warning email to govindutaran@gmail.com and did not commit or push.
+
+- **Errors:** 7 boards failed with "HTTP all queries failed": Sierra Nevada Corporation, Amentum, Sierra Space, Teledyne FLIR, Boeing, AeroVironment and Booz Allen Hamilton.
+- **New finding:** one, GE Aerospace's Additive Manufacturing Production Engineering Intern (6 Months) in Gebze, Turkey. I excluded it as non-US, so the README is unchanged and no findings email went out.
+[2026-12-03 08:08:15] finished with exit code 0
+[2026-12-03 09:19:53] starting scan run
