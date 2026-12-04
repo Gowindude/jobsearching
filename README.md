@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-03
-Open verified 2027 roles: 1027
+Last updated: 2026-12-04
+Open verified 2027 roles: 1028
 
 ---
 
@@ -854,7 +854,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🎯 | 2027 Software Tools and Assurance Grad Intern | El Segundo, CA | 🇺🇸 | 2026-11-18 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
 | The Aerospace Corporation 🔥 | 2027 Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288) |
 | The Aerospace Corporation 🔥 | 2027 Battery Test Lab Undergraduate Research Intern | El Segundo, CA | 🇺🇸 | 2026-11-24 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Battery-Test-Lab-Undergraduate-Research-Intern_R017300) |
-| The Aerospace Corporation 🔥 🆕 | 2027 Structural Technologies Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-12-02 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Structural-Technologies-Graduate-Intern_R017362) |
+| The Aerospace Corporation 🔥 | 2027 Structural Technologies Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-12-02 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Structural-Technologies-Graduate-Intern_R017362) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Radio Frequency (RF) Spectrum Engineering Grad Intern | El Segundo, CA | 🇺🇸 | 2026-12-03 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Radio-Frequency--RF--Spectrum-Engineering-Grad-Intern_R017389) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern | McLean, VA (11 locations) | 🇺🇸 | 2026-09-04 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Systems-Engineer-Intern---McLean--VA_R0248361) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA (10 locations) | 🇺🇸 | 2026-09-15 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern (Lexington, MA req R0252273) 🆕 | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Systems-Engineer-Intern---Lexington--MA_R0252273) |
@@ -1132,6 +1133,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-03, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Leidos).** Nvidia Hardware Applications Engineering Intern, Physical AI - Summer 2027 (Santa Clara CA, posted 3 days ago). Excluded: Nvidia Sales Operations Intern (Warsaw-primary non-US, non-technical), Nvidia Retail Intelligence Marketing Intern (marketing, non-technical), Northrop 2027 Global Supply Chain Intern (Redondo Beach, non-technical).
 > **2026-12-02 (fourth run), scanner cron, 3 roles added. Full coverage, no errors.** The Aerospace Corporation 2027 Structural Technologies Graduate Intern (El Segundo CA, posted same day); Northrop Grumman 2027 Process Engineering Intern (San Diego CA) and 2027 Test Engineer Intern (Sykesville MD). No exclusions.
 > **2026-12-03 (third run), scanner cron, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineering Intern (Promontory/Corinne UT). Excluded: Booz Allen Summer 27 Enterprise Cybersecurity Data Loss Prevention Intern (McLean VA, enterprise IT-security flavored, posted 30+ days ago).
+> **2026-12-04, scanner cron, 1 role added. Full coverage, no errors.** The Aerospace Corporation 2027 Radio Frequency (RF) Spectrum Engineering Grad Intern (El Segundo CA, posted yesterday). Excluded: Amentum Spring 2027 Intern - Safety Environment and Health (Houston TX, EHS non-technical).
 > **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)

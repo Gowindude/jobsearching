@@ -3333,3 +3333,68 @@ The failed boards were Boeing, Nvidia, Blue Origin, Draper Laboratory, GDIT, GE 
 So many failing at once points to a network problem on the machine running the scan rather than 11 separate outages. The scan needs a re-run once connectivity is back.
 [2026-12-03 13:07:01] finished with exit code 0
 [2026-12-03 18:55:05] starting scan run
+I added 5 roles to the README and pushed the commit (`2a47cea`), but the new-roles email was not sent. No Gmail send tool is available in this session. I searched for one twice and found nothing.
+
+The scan had full coverage, with no board errors, so no partial-coverage warning was needed.
+
+**Added (Summer 2027 table):**
+- Draper Laboratory, Systems Engineering Intern (Summer 2027), Cambridge, MA, tagged ≡ƒÄ».
+- Draper Laboratory, Systems Concepts & Design Intern (Summer 2027), Cambridge, MA, tagged ≡ƒÄ».
+- Leidos, Technical Intern, Remote (US).
+- Leidos, Power Generation Intern, Wilmington, NC (+2 other sites).
+- Leidos, Power Delivery Engineering Intern, Durham, NC.
+
+The "Open verified 2027 roles" count is now 1026, and I added one changelog bullet. The Leidos rows were placed after the last Leidos row above the changelog, which may not be inside the same subsection as the other Leidos rows.
+
+**Excluded:**
+- GDIT Security Technical Intern: security, not engineering.
+- Leidos Project Management Intern: non-technical.
+- Leidos Gas Utilities Intern and Gas Consulting Intern: consulting/utilities, non-technical. These two were my call; the Power Generation and Power Delivery rows stayed in because earlier Leidos power rows are already tracked.
+- Northrop Grumman 2027 Network Automation Intern: network-ops flavored.
+
+**Email still owed.** It should go to the two addresses in `scripts/email_recipients.txt`, with the subject "New internships found ΓÇö 5 roles". The body, as plain text:
+
+```
+Systems Engineering / Simulation
+
+- Draper Laboratory ΓÇö Systems Engineering Intern (Summer 2027) ΓÇö Cambridge, MA ΓÇö https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1
+- Draper Laboratory ΓÇö Systems Concepts & Design Intern (Summer 2027) ΓÇö Cambridge, MA ΓÇö https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210
+
+Electrical / Avionics
+
+- Leidos ΓÇö Power Delivery Engineering Intern ΓÇö Durham, NC ΓÇö https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282
+- Leidos ΓÇö Power Generation Intern ΓÇö Wilmington, NC (+2) ΓÇö https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wilmington-NC/Power-Generation-Intern_R-00198355
+
+Manufacturing / Test / Other Technical
+
+- Leidos ΓÇö Technical Intern ΓÇö Remote (US) ΓÇö https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247
+```
+
+Since `scripts/.intern_seen.json` now marks these postings as seen, the next scan won't report them again. The email needs to be sent by hand or from a session that has Gmail.
+[2026-12-03 18:55:05] finished with exit code 0
+[2026-12-03 19:07:02] starting scan run
+The scan found 2 new postings, and I added 1 of them to the tracker.
+
+- **Added:** Northrop Grumman 2027 Test Engineering Intern, Corinne, UT. It went into the Northrop Grumman rows of the README, and the open-roles count is now 1027.
+- **Excluded:** the Booz Allen Summer 27 Enterprise Cybersecurity Data Loss Prevention Intern in McLean, VA. I treated it as enterprise IT-security work rather than engineering, and it was posted 30+ days ago.
+- **Coverage:** full, with no board errors.
+
+The tracker update is committed and pushed to origin/main (commit 541493b). The digest email went to both addresses in `scripts/email_recipients.txt`. The subject reads "New internships found ΓÇö 1 roles" because I used the exact template.
+[2026-12-03 19:07:02] finished with exit code 0
+[2026-12-03 21:07:03] starting scan run
+The scan found one new posting, and I excluded it. Nothing was added to the README, so I made no commit or push and sent no email.
+
+- **Posting:** Leidos, SharePoint & Systems Engineering Intern, Remote (US), req R-00198201.
+- **Why excluded:** It's a near-duplicate of a row already in the README. The same title and location are listed at line 598 under req R-00190982, and the new req ID looks like a re-post of it. It is also mostly SharePoint and Power Platform business-tool work, which is IT-flavored.
+- **Coverage:** The `errors` array was empty, so all boards were fetched and this is a complete scan. No partial-coverage warning was needed.
+[2026-12-03 21:07:03] finished with exit code 0
+[2026-12-03 23:44:53] starting scan run
+The scan did not produce a usable result, and I couldn't send the warning email. I didn't commit or push anything.
+
+- **Scan:** `newFindings` is empty, but all 47 boards errored with `fetch failed` (SpaceX, Anduril, Palantir, Northrop Grumman, Nvidia and the rest). That points to a network or connectivity problem on this machine, not 47 separate board failures. The empty result means nothing, so I did not treat it as "nothing new".
+- **Email:** The instructions call for a "partial coverage warning" email to govindutaran@gmail.com. No Gmail send tool is available in this session. Searching for one found no matching tool. So that email was not sent.
+- **Git:** Nothing was committed or pushed, as instructed for an incomplete scan. The working tree still has the `scripts/.intern_seen.json` and `scripts/cron_run.log` changes that were there at the start.
+
+The next run should be fine once the network is back. If it isn't, the Gmail MCP connector needs checking.
+[2026-12-03 23:44:53] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-04 13:09:54] starting scan run
