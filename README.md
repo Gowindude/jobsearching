@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-03
-Open verified 2027 roles: 1026
+Open verified 2027 roles: 1027
 
 ---
 
@@ -577,6 +577,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Goleta CA | Goleta, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075632640) |
 | Northrop Grumman 🔥 🆕 | 2027 Process Engineering Intern - San Diego CA | San Diego, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673985) |
 | Northrop Grumman 🔥 🆕 | 2027 Test Engineer Intern - Sykesville MD | Sykesville, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673798) |
+| Northrop Grumman 🔥 🆕 | 2027 Test Engineering Intern - Promontory UT | Corinne, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075694120) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -1130,6 +1131,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-02 (third run), scanner cron, 9 roles added. PARTIAL COVERAGE (5 boards errored: Nvidia, Blue Origin, Draper, Leidos, GDIT).** Sierra Space 2027 Summer wave (9): Human Spaceflight, Test Engineering, Manufacturing Engineering (Solar/Subsystems/Ops), Quality Engineering, Industrial Engineering, Flight Support Equipment, Cybersecurity, Solar Operations, Manufacturing (Madison WI). Excluded: Sierra Space Program Finance, Program Management (Power & Precision), Real Estate, Real Estate/Facilities, Supply Chain (non-technical), EHS (safety/compliance), IT (Infrastructure, Analytics, AI) (IT-flavored).
 > **2026-12-03, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Leidos).** Nvidia Hardware Applications Engineering Intern, Physical AI - Summer 2027 (Santa Clara CA, posted 3 days ago). Excluded: Nvidia Sales Operations Intern (Warsaw-primary non-US, non-technical), Nvidia Retail Intelligence Marketing Intern (marketing, non-technical), Northrop 2027 Global Supply Chain Intern (Redondo Beach, non-technical).
 > **2026-12-02 (fourth run), scanner cron, 3 roles added. Full coverage, no errors.** The Aerospace Corporation 2027 Structural Technologies Graduate Intern (El Segundo CA, posted same day); Northrop Grumman 2027 Process Engineering Intern (San Diego CA) and 2027 Test Engineer Intern (Sykesville MD). No exclusions.
+> **2026-12-03 (third run), scanner cron, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineering Intern (Promontory/Corinne UT). Excluded: Booz Allen Summer 27 Enterprise Cybersecurity Data Loss Prevention Intern (McLean VA, enterprise IT-security flavored, posted 30+ days ago).
 > **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
