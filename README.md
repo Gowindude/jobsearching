@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-04
-Open verified 2027 roles: 1028
+Open verified 2027 roles: 1030
 
 ---
 
@@ -101,6 +101,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Impulse Space 🔥 | Tooling/Ground Support Engineering Intern (Summer 2027) | Redondo Beach, CA | 🇺🇸 | 2026-09-17 | [Apply](https://impulsespace.pinpointhq.com/en/postings/3ca4f02c-eede-41ce-8132-da5db3ff2bd2) |
 | Impulse Space 🔥 | Thermal Engineering Intern (Summer 2027) | Redondo Beach, CA | 🇺🇸 | 2026-09-17 | [Apply](https://impulsespace.pinpointhq.com/en/postings/79cd1c7d-c918-4656-9b75-9e6ffe81c08e) |
 | Impulse Space 🔥 | Enterprise Software Engineer Intern (Summer 2027) | Redondo Beach, CA | 🇺🇸 | 2026-10-16 | [Apply](https://impulsespace.pinpointhq.com/en/postings/66981a77-8e79-4050-9818-4ed4209c5579) |
+| Impulse Space 🔥 | Materials Engineering Internship (Summer 2027) | Redondo Beach, CA | 🇺🇸 | Unknown | [Apply](https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700) |
 | Blue Origin ⭐ 🔥 🎯 | Summer 2027 Guidance, Navigation & Controls Internship - Undergraduate | Greater Seattle Area | 🇺🇸 | 2026-09-01 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Guidance--Navigation---Controls-Internship---Undergraduate_R71443) |
 | Blue Origin ⭐ 🔥 🎯 | Summer 2027 Guidance, Navigation & Controls Internship - Graduate | Greater Seattle Area (3 locations) | 🇺🇸 | 2026-09-01 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Guidance--Navigation---Controls-Internship---Graduate_R71442) |
 | Blue Origin ⭐ 🔥 🎯 | Summer 2027 Aerospace Systems Engineering Internship - Undergraduate | Greater Seattle Area (3 locations) | 🇺🇸 | 2026-09-01 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Internship----Undergraduate_R71436) |
@@ -578,6 +579,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Process Engineering Intern - San Diego CA | San Diego, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673985) |
 | Northrop Grumman 🔥 🆕 | 2027 Test Engineer Intern - Sykesville MD | Sykesville, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673798) |
 | Northrop Grumman 🔥 🆕 | 2027 Test Engineering Intern - Promontory UT | Corinne, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075694120) |
+| Northrop Grumman 🔥 🆕 | 2027 Test Engineer Intern - Rolling Meadows IL | Rolling Meadows, IL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075673909) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -1134,6 +1136,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-02 (fourth run), scanner cron, 3 roles added. Full coverage, no errors.** The Aerospace Corporation 2027 Structural Technologies Graduate Intern (El Segundo CA, posted same day); Northrop Grumman 2027 Process Engineering Intern (San Diego CA) and 2027 Test Engineer Intern (Sykesville MD). No exclusions.
 > **2026-12-03 (third run), scanner cron, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineering Intern (Promontory/Corinne UT). Excluded: Booz Allen Summer 27 Enterprise Cybersecurity Data Loss Prevention Intern (McLean VA, enterprise IT-security flavored, posted 30+ days ago).
 > **2026-12-04, scanner cron, 1 role added. Full coverage, no errors.** The Aerospace Corporation 2027 Radio Frequency (RF) Spectrum Engineering Grad Intern (El Segundo CA, posted yesterday). Excluded: Amentum Spring 2027 Intern - Safety Environment and Health (Houston TX, EHS non-technical).
+> **2026-12-04 (second run), scanner cron, 2 roles added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineer Intern (Rolling Meadows IL); Impulse Space Materials Engineering Internship (Summer 2027, Redondo Beach CA). Excluded: Sierra Space 2027 Summer Internship - Finance (Louisville CO, finance non-technical); Draper FP&A Intern (Summer 2027, Cambridge MA, finance non-technical).
 > **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)

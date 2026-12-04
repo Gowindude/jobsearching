@@ -3398,3 +3398,11 @@ The scan did not produce a usable result, and I couldn't send the warning email.
 The next run should be fine once the network is back. If it isn't, the Gmail MCP connector needs checking.
 [2026-12-03 23:44:53] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-04 13:09:54] starting scan run
+The scan found 2 new postings and I added 1 to the README. I committed and pushed the change (`a98ae36`) and emailed the digest. The scan had no errors, so coverage was full.
+
+- **Added:** The Aerospace Corporation, 2027 Radio Frequency (RF) Spectrum Engineering Grad Intern, El Segundo, CA. I put it in the existing Aerospace Corp block with the ≡ƒöÑ and ≡ƒåò tags. I moved the ≡ƒåò tag off the previous Aerospace row.
+- **Excluded:** Amentum Spring 2027 Intern - Safety Environment and Health (Houston, TX). I treated it as non-technical EHS, which matches how the Sierra Space EHS role was handled earlier.
+- **Tracker header:** "Open verified 2027 roles" is now 1028 and "Last updated" is 2026-12-04. I added one changelog bullet.
+- **Email:** I sent the plain-text digest to both addresses in `scripts/email_recipients.txt`. The subject reads "New internships found ΓÇö 1 roles".
+[2026-12-04 13:09:54] finished with exit code 0
+[2026-12-04 15:07:02] starting scan run
