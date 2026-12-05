@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-05
-Open verified 2027 roles: 1032
+Open verified 2027 roles: 1033
 
 ---
 
@@ -625,6 +625,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 | Electrical Hardware Design Engineering Intern (2nd req R-00194798) | Huntsville, AL | 🇺🇸 | 2026-10-19 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electrical-Hardware-Design-Engineering-Intern_R-00194798) |
 | Leidos 🔥 🎯 | Systems Engineering Intern 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-22 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Systems-Engineering-Intern_R-00195148) |
 | Leidos 🔥 🎯 | Missile Systems Engineer Intern 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-22 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265) |
+| Leidos 🔥 🎯 🆕 | Missile Systems Engineer Intern (2nd req R-00198482) | Huntsville, AL | 🇺🇸 | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482) |
 | Leidos 🔥 🎯 | Lunar Terrain Vehicle – Engineering Intern (2nd req R-00195252) 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-23 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Lunar-Terrain-Vehicle---Engineering-Intern_R-00195252) |
 | Leidos 🔥 | Electrical Design Engineering Intern (R-00195400) 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-26 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electrical-Design-Engineering-Intern_R-00195400) |
 | Leidos 🔥 🎯 🆕 | Software Developer Intern (2nd req R-00195829) | Annapolis Junction, MD | 🇺🇸 | 2026-10-29 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00195829) |
@@ -1140,6 +1141,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-04, scanner cron, 1 role added. Full coverage, no errors.** The Aerospace Corporation 2027 Radio Frequency (RF) Spectrum Engineering Grad Intern (El Segundo CA, posted yesterday). Excluded: Amentum Spring 2027 Intern - Safety Environment and Health (Houston TX, EHS non-technical).
 > **2026-12-04 (second run), scanner cron, 2 roles added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineer Intern (Rolling Meadows IL); Impulse Space Materials Engineering Internship (Summer 2027, Redondo Beach CA). Excluded: Sierra Space 2027 Summer Internship - Finance (Louisville CO, finance non-technical); Draper FP&A Intern (Summer 2027, Cambridge MA, finance non-technical).
 > **2026-12-05, scanner cron, 2 roles added. Full coverage, no errors.** Draper Laboratory Machine Intelligence Intern (Summer 2027, Cambridge MA); Nvidia Agentic AI Engineer Intern - Summer 2027 (Santa Clara CA). Nothing excluded.
+> **2026-12-05, scanner cron run 2, 1 role added. Full coverage, no errors.** Leidos Missile Systems Engineer Intern (2nd req R-00198482, Huntsville AL, posted 2026-12-04).
 > **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)

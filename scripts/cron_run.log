@@ -3472,3 +3472,21 @@ The scan found no new postings, but 14 boards failed to fetch, so I'm not treati
 Those 14 boards still need a manual check until the scanner is fixed.
 [2026-12-05 03:07:02] finished with exit code 0
 [2026-12-05 04:37:07] starting scan run
+The scan found 2 new roles. I added both to `README.md`, pushed to origin/main, and emailed the digest. The scan had no errors, so coverage was full.
+
+- **Draper Laboratory:** Machine Intelligence Intern (Summer 2027, Cambridge MA). I put it in the Systems Engineering / Simulation section of the email.
+- **Nvidia:** Agentic AI Engineer Intern - Summer 2027 (Santa Clara CA). It's in the Software Engineering section.
+
+I updated the open-role count (1030 to 1032) and the "Last updated" date, and added a changelog bullet. Nothing was excluded. The email went to both addresses in `scripts/email_recipients.txt`, in plain text.
+[2026-12-05 04:37:07] finished with exit code 0
+[2026-12-05 05:07:04] starting scan run
+The scan came back with no new findings, but 14 boards failed to fetch, so I'm not treating that as a real "nothing new".
+
+- **Failed boards:** Sierra Nevada, Nvidia, Amentum, Sierra Space, Blue Origin, Leidos, Teledyne FLIR, GDIT, Draper, Booz Allen Hamilton, Aerospace Corp, AeroVironment, Boeing and GE Aerospace. Each reported "HTTP all queries failed".
+- **Likely cause:** All 14 failed the same way. That points to a network or rate-limit problem on this machine rather than 14 separate outages. I didn't investigate it.
+- **Email:** I sent the partial-coverage warning to govindutaran@gmail.com only, as instructed.
+- **Repo:** I made no commit or push. The scan's output files were temporary and I deleted them. The only change in the working tree is `scripts/cron_run.log`, which was already modified before I started.
+
+The next scheduled run should retry those boards.
+[2026-12-05 05:07:04] finished with exit code 0
+[2026-12-05 07:07:04] starting scan run
