@@ -3406,3 +3406,69 @@ The scan found 2 new postings and I added 1 to the README. I committed and pushe
 - **Email:** I sent the plain-text digest to both addresses in `scripts/email_recipients.txt`. The subject reads "New internships found ΓÇö 1 roles".
 [2026-12-04 13:09:54] finished with exit code 0
 [2026-12-04 15:07:02] starting scan run
+The scan found 4 new postings. I added 2 to the README, committed, pushed to origin/main, and emailed both recipients.
+
+- **Added:** Northrop Grumman 2027 Test Engineer Intern (Rolling Meadows, IL) and Impulse Space Materials Engineering Internship, Summer 2027 (Redondo Beach, CA).
+- **Excluded:** Sierra Space 2027 Summer Internship ΓÇô Finance and Draper FP&A Intern (Summer 2027), both as non-technical.
+- **README edits:** the open-roles count is now 1030, and I added one changelog bullet. The "Last updated" date was already 2026-12-04.
+- **Coverage:** the `errors` array was empty, so this was a full scan and no partial-coverage warning was needed.
+- **Email:** sent as plain text to both addresses in `scripts/email_recipients.txt`, subject "New internships found ΓÇö 2 roles". I put Impulse Space under Mechanical / Structures and Northrop Grumman under Manufacturing / Test / Other Technical.
+
+I made one judgment call: the Northrop Grumman posting has no posted date, so I added it as year-round/no-date with "Unknown" in the date column.
+[2026-12-04 15:07:02] finished with exit code 0
+[2026-12-04 17:07:04] starting scan run
+The scan came back with no new findings, but 7 boards errored, so I don't trust that result as a real "nothing new."
+
+The boards that failed (each "HTTP all queries failed") were GDIT, Leidos, Sierra Nevada Corporation, AeroVironment, Boeing, The Aerospace Corporation and Draper Laboratory.
+
+I sent the partial-coverage warning email to govindutaran@gmail.com, as the instructions specify for this case. I didn't commit or push anything, and I didn't send a findings digest.
+[2026-12-04 17:07:04] finished with exit code 0
+[2026-12-04 19:07:11] starting scan run
+The scan came back with no new findings, but 11 boards failed with "HTTP all queries failed", so that empty result isn't reliable. I emailed a partial-coverage warning to govindutaran@gmail.com and did not commit or push anything.
+
+The boards that failed were:
+- Teledyne FLIR
+- Leidos
+- GDIT
+- GE Aerospace
+- Draper Laboratory
+- Amentum
+- Blue Origin
+- Sierra Nevada Corporation
+- Nvidia
+- AeroVironment
+- The Aerospace Corporation
+
+So many failing at once suggests a network or rate-limit problem on this machine, so re-running the scan is worth trying.
+[2026-12-04 19:07:11] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-04 21:07:02] starting scan run
+The scan found one new posting, and I excluded it, so nothing was added to the tracker. I made no commit and sent no email. The `errors` array was empty, so coverage was complete.
+
+The posting was GE Aerospace's External Designer Intern (Design) in Queretaro, which is in Mexico. Non-US locations are excluded.
+[2026-12-04 21:07:02] finished with exit code 0
+[2026-12-04 23:07:02] starting scan run
+The scan found no new postings, but 11 boards failed to fetch, so I'm not treating that as a real "nothing new."
+
+- **Failed boards:** Blue Origin, GDIT, Boeing, Amentum, Draper Laboratory, AeroVironment, Teledyne FLIR, Leidos, Sierra Space, GE Aerospace and The Aerospace Corporation. Each returned "HTTP all queries failed."
+- **Warning email:** I sent it to govindutaran@gmail.com, listing the boards that errored.
+- **Repo:** I made no commit and no push. `scripts/.intern_seen.json` and `scripts/cron_run.log` were already modified before this run, and I left them as they were.
+[2026-12-04 23:07:02] finished with exit code 0
+[2026-12-05 01:07:02] starting scan run
+The scan returned no new findings, but 10 boards failed to fetch, so I'm not treating that as a real "nothing new."
+
+- **Failed boards:** Nvidia, AeroVironment, GE Aerospace, Draper Laboratory, Leidos, Amentum, Booz Allen Hamilton, Teledyne FLIR, GDIT and The Aerospace Corporation. Each failed with "HTTP all queries failed".
+- **Email:** I sent the partial-coverage warning to govindutaran@gmail.com only.
+- **Git:** I made no commit and no push.
+
+The next run should retry these boards.
+[2026-12-05 01:07:02] finished with exit code 0
+[2026-12-05 03:07:02] starting scan run
+The scan found no new postings, but 14 boards failed to fetch, so I'm not treating that as a real "nothing new."
+
+- **Errors:** every failure was the same HTML-instead-of-JSON error. The boards were Amentum, Boeing, Sierra Space, Teledyne FLIR, Draper Laboratory, Nvidia, AeroVironment, Booz Allen Hamilton, Leidos, Blue Origin, Sierra Nevada Corporation, GDIT, GE Aerospace, and The Aerospace Corporation.
+- **Email:** I sent the "Intern scanner: partial coverage warning" email to govindutaran@gmail.com only, as the instructions say.
+- **Git:** I didn't commit or push anything.
+
+Those 14 boards still need a manual check until the scanner is fixed.
+[2026-12-05 03:07:02] finished with exit code 0
+[2026-12-05 04:37:07] starting scan run

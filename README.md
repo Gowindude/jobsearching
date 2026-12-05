@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-04
-Open verified 2027 roles: 1030
+Last updated: 2026-12-05
+Open verified 2027 roles: 1032
 
 ---
 
@@ -702,6 +702,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Nvidia 🔥 🆕 | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | 🇺🇸 | 2026-10-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799) |
 | Nvidia 🔥 🆕 | VLSI Timing Methodology Intern - Summer 2027 | Santa Clara, CA | 🇺🇸 | 2026-11-04 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) |
 | Nvidia 🔥 🆕 | Hardware Applications Engineering Intern, Physical AI – Summer 2027 | Santa Clara, CA | | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
+| Nvidia 🔥 🎯 🆕 | Agentic AI Engineer Intern - Summer 2027 | Santa Clara, CA | | Posted Yesterday | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
 | Gulfstream (General Dynamics) 🔥 | Summer 2027 IEF - Advanced Structures & Materials (ASMI) College Associate Intern | Savannah, GA | | Unknown | [Apply](https://careers.gulfstream.com/job/Savannah-Summer-2027-IEF-Advanced-Structures-and-Materials-%28ASMI%29-College-Associate-Intern-GA-31401/1417869000/) |
 | Draper Laboratory 🔥 | Mechanical Engineering & System Packaging Intern | Cambridge, MA | | 2026-08-12 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mechanical-Engineering---System-Packaging-Intern_JR002797) |
 | Draper Laboratory 🔥 🎯 | Embedded Quality & Fielded Systems Intern | Cambridge, MA | | 2026-08-05 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Embedded-Quality---Fielded-Systems-Intern_JR002718) |
@@ -730,6 +731,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Draper Laboratory 🔥 🆕 | Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027) | St. Petersburg, FL | | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563) |
 | Draper Laboratory 🔥 🎯 🆕 | Systems Engineering Intern (Summer 2027) | Cambridge, MA | 🇺🇸 | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
 | Draper Laboratory 🔥 🎯 🆕 | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | 🇺🇸 | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) |
+| Draper Laboratory 🔥 🆕 | Machine Intelligence Intern (Summer 2027) | Cambridge, MA | | Posted Yesterday | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
 | Leidos 🔥 | Manufacturing/Quality Intern | Huntsville, AL | 🇺🇸 | 2026-08-31 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Quality-Intern_R-00190547) |
 | Leidos 🔥 | Electronics Technician Co-Op | Huntsville, AL | 🇺🇸 | 2026-09-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electronics-Technician-Co-Op_R-00191451) |
 | Leidos 🔥 | Civil Engineer Intern | Chicago, IL | 🇺🇸 | 2026-09-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Civil-Engineer-Intern_R-00191578) |
@@ -1137,6 +1139,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-03 (third run), scanner cron, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineering Intern (Promontory/Corinne UT). Excluded: Booz Allen Summer 27 Enterprise Cybersecurity Data Loss Prevention Intern (McLean VA, enterprise IT-security flavored, posted 30+ days ago).
 > **2026-12-04, scanner cron, 1 role added. Full coverage, no errors.** The Aerospace Corporation 2027 Radio Frequency (RF) Spectrum Engineering Grad Intern (El Segundo CA, posted yesterday). Excluded: Amentum Spring 2027 Intern - Safety Environment and Health (Houston TX, EHS non-technical).
 > **2026-12-04 (second run), scanner cron, 2 roles added. Full coverage, no errors.** Northrop Grumman 2027 Test Engineer Intern (Rolling Meadows IL); Impulse Space Materials Engineering Internship (Summer 2027, Redondo Beach CA). Excluded: Sierra Space 2027 Summer Internship - Finance (Louisville CO, finance non-technical); Draper FP&A Intern (Summer 2027, Cambridge MA, finance non-technical).
+> **2026-12-05, scanner cron, 2 roles added. Full coverage, no errors.** Draper Laboratory Machine Intelligence Intern (Summer 2027, Cambridge MA); Nvidia Agentic AI Engineer Intern - Summer 2027 (Santa Clara CA). Nothing excluded.
 > **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
