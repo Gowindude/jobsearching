@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-05
-Open verified 2027 roles: 1033
+Last updated: 2026-12-07
+Open verified 2027 roles: 1034
 
 ---
 
@@ -875,6 +875,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Booz Allen Hamilton 🔥 🎯 | AI Software Developer Intern | San Diego, CA | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/San-Diego-CA/AI-Software-Developer-Intern_R0248115) |
 | Booz Allen Hamilton 🔥 🎯 | University - Summer 2027 Electronic Warfare FPGA Engineering Intern | Beavercreek, OH | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1) |
 | Booz Allen Hamilton 🔥 | University - Summer 2027 Quantum Computing Research Intern | Washington, DC | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0249046) |
+| Booz Allen Hamilton 🔥 🆕 | University - Summer 2027 Quantum Computing Research Intern (req R0254832) | Washington, DC | 🇺🇸 | 2026-12-07 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832) |
 | Booz Allen Hamilton 🔥 🆕 | Test Engineer Intern | Lexington Park, MD | | Posted Today | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-Park-MD/Test-Engineer-Intern_R0253124) |
 | Booz Allen Hamilton 🔥 | Systems Administrator Intern | Annapolis Junction, MD | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Annapolis-Junction-MD/Systems-Administrator-Intern_R0249565) |
 | Booz Allen Hamilton 🔥 | Product Engineering Intern | McLean, VA | 🇺🇸 | 2026-10-01 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Product-Engineering-Intern_R0250655) |
@@ -1143,6 +1144,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-05, scanner cron, 2 roles added. Full coverage, no errors.** Draper Laboratory Machine Intelligence Intern (Summer 2027, Cambridge MA); Nvidia Agentic AI Engineer Intern - Summer 2027 (Santa Clara CA). Nothing excluded.
 > **2026-12-05, scanner cron run 2, 1 role added. Full coverage, no errors.** Leidos Missile Systems Engineer Intern (2nd req R-00198482, Huntsville AL, posted 2026-12-04).
 > **2026-12-03 (second run), scanner cron, 5 roles added. Full coverage, no errors.** 🎯 Draper Systems Engineering Intern (Summer 2027) and Systems Concepts & Design Intern (Summer 2027) (Cambridge MA, posted same day); Leidos Technical Intern (Remote US), Power Generation Intern (Wilmington NC +2), Power Delivery Engineering Intern (Durham NC), all posted same day. Excluded: GDIT Security Technical Intern (security, non-engineering), Leidos Project Management / Gas Utilities / Gas Consulting Interns (non-technical/consulting), Northrop 2027 Network Automation Intern (network-ops flavored).
+> **2026-12-07, scanner cron, 1 role added. PARTIAL COVERAGE (9 boards errored: Amentum, Leidos, Sierra Nevada Corporation, GE Aerospace, GDIT, Boeing, Blue Origin, The Aerospace Corporation, Northrop Grumman).** Booz Allen Summer 2027 Quantum Computing Research Intern (Washington DC, new req R0254832; older req R0249046 now returns 403). Excluded: Varda Supply Chain Internship (non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

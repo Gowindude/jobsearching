@@ -3490,3 +3490,83 @@ The scan came back with no new findings, but 14 boards failed to fetch, so I'm n
 The next scheduled run should retry those boards.
 [2026-12-05 05:07:04] finished with exit code 0
 [2026-12-05 07:07:04] starting scan run
+The scan found one new role, and I added it to the README. I committed and pushed it to `origin/main` as `5fd5734`, and emailed the digest to both addresses in `scripts/email_recipients.txt`. All boards were covered, with no scan errors.
+
+- **Role added:** Leidos Missile Systems Engineer Intern, Huntsville, AL, req R-00198482, posted 2026-12-04. I put it in the Leidos subsection as a "2nd req" row tagged ≡ƒöÑ ≡ƒÄ» ≡ƒåò, directly under the existing req R-00195265 for the same title and location.
+- **Judgment call:** The README already had a Missile Systems Engineer Intern row at the same location under a different req number. I added the new one anyway, because the README already tracks other second reqs this way and this one was posted separately.
+- **README header and changelog:** The open-roles count went from 1032 to 1033, and I added one changelog bullet. "Last updated" was already 2026-12-05 from an earlier run today.
+- **Email:** The subject is "New internships found ΓÇô 1 roles", sent as plain text with one section, Systems Engineering / Simulation, listing that role.
+[2026-12-05 07:07:04] finished with exit code 0
+[2026-12-05 09:07:04] starting scan run
+The scan found no new postings and had no errors, so I made no changes, sent no notifications, and committed nothing.
+[2026-12-05 09:07:04] finished with exit code 0
+[2026-12-05 11:07:04] starting scan run
+The scan found no new postings, but two boards failed to load, so I'm not treating "nothing new" as reliable.
+
+- **Failed boards:** Booz Allen Hamilton and AeroVironment both returned "HTTP all queries failed".
+- **Warning email:** I sent it to govindutaran@gmail.com with the subject "Intern scanner: partial coverage warning".
+- **Not committed or pushed:** I made no commit or push, as the task requires when boards error.
+- **Findings email:** None was sent, because there were no findings.
+[2026-12-05 11:07:04] finished with exit code 0
+[2026-12-05 13:07:04] starting scan run
+The scan found no new postings, but three boards failed to fetch, so I don't count that as a real "nothing new."
+
+- **Failed boards:** Sierra Nevada Corporation, Booz Allen Hamilton and Teledyne FLIR all returned "HTTP all queries failed."
+- **Email:** I sent the partial-coverage warning to govindutaran@gmail.com only, with the subject "Intern scanner: partial coverage warning."
+- **Git:** I made no commit and no push, as the instructions require for an incomplete scan.
+[2026-12-05 13:07:04] finished with exit code 0
+[2026-12-05 18:56:47] starting scan run
+The scan only partly worked. I couldn't send the warning email, and I didn't commit or push anything.
+
+**Scan result.** Ten boards failed with "HTTP all queries failed": Boeing, Blue Origin, AeroVironment, Booz Allen Hamilton, The Aerospace Corporation, Draper Laboratory, Nvidia, GE Aerospace, Sierra Space and Teledyne FLIR. An empty or partial `newFindings` from this run can't be trusted as "nothing new".
+
+**New findings.** There were two, both Northrop Grumman, and I excluded both as IT-flavored:
+- 2027 Computer Systems Analyst Intern, Linthicum Heights MD
+- 2027 PC Network Support Tech Intern, Roy UT
+
+Nothing qualified for the README, so there's no tracker change, no commit, no push and no digest email.
+
+**Warning email not sent.** The instructions say to email govindutaran@gmail.com with the subject "Intern scanner: partial coverage warning". No Gmail send tool is available in this session. A search for one found nothing, and the only connection failures reported were `claude_bridge_code` and `yc`. This message is the only notice of the partial coverage, so someone needs to read it or re-run the scan.
+[2026-12-05 18:56:47] finished with exit code 0
+[2026-12-06 13:00:40] starting scan run
+The scan had partial coverage, so I sent the warning email to govindutaran@gmail.com and did not commit or push anything.
+
+- **Findings:** `newFindings` was empty, so there was nothing to add to the README.
+- **Errors:** three boards failed with "HTTP all queries failed": Sierra Space, Teledyne FLIR and Sierra Nevada Corporation. An empty result isn't a reliable "nothing new" while those boards are unchecked.
+- **Email:** the warning went to govindutaran@gmail.com only, and it names the three boards. Those boards need a manual check or a rerun.
+[2026-12-06 13:00:40] finished with exit code 0
+[2026-12-06 19:07:03] starting scan run
+The scan returned no new findings, but 6 boards failed to fetch, so that result is incomplete. The failed boards were Boeing, AeroVironment, Sierra Space, Teledyne FLIR, Sierra Nevada Corporation and Amentum. Each one reported "HTTP all queries failed".
+
+I sent the partial-coverage warning email to govindutaran@gmail.com, listing the six boards. Since there were no new findings from the other boards, I made no README changes and did not commit or push.
+[2026-12-06 19:07:03] finished with exit code 0
+[2026-12-06 21:10:46] starting scan run
+The scan returned no new findings, but 5 boards failed to fetch, so I treated that result as incomplete. The failed boards were GDIT, Blue Origin, Leidos, Draper Laboratory and GE Aerospace, each with "HTTP all queries failed".
+
+I emailed a partial-coverage warning to govindutaran@gmail.com only. I made no commit or push and no README changes.
+[2026-12-06 21:10:46] finished with exit code 0
+[2026-12-06 23:07:04] starting scan run
+The scan found no new postings, but three boards failed to load, so I can't treat that as a real "nothing new." I emailed govindutaran@gmail.com with the subject "Intern scanner: partial coverage warning."
+
+The failed boards were Teledyne FLIR, Leidos and Booz Allen Hamilton, each with "HTTP all queries failed." The other boards loaded fine.
+
+Because coverage was incomplete, I made no commit or push and sent no findings digest.
+[2026-12-06 23:07:04] finished with exit code 0
+[2026-12-07 01:07:03] starting scan run
+The scan only partly ran, so I can't say there's nothing new. The boards that did respond returned no new postings.
+
+- **Failures:** the first run had 13 boards fail and the retry had 14, each with "HTTP all queries failed". The errors give no status code, so I don't know the cause.
+- **Boards missed on the retry:** Amentum, AeroVironment, Blue Origin, Boeing, Booz Allen Hamilton, Draper, GDIT, GE Aerospace, Leidos, Nvidia, Sierra Nevada, Sierra Space, Teledyne FLIR and The Aerospace Corporation. GDIT was the only one that succeeded on the first run.
+- **Warning email:** I sent it to govindutaran@gmail.com only.
+- **Repository:** I didn't edit the README, commit or push.
+[2026-12-07 01:07:03] finished with exit code 0
+[2026-12-07 03:07:04] starting scan run
+The scan had only partial coverage: 14 boards failed on both runs, so I can't say there's nothing new on them. The boards that loaded had no new postings.
+
+**Failed boards:** Amentum, AeroVironment, Blue Origin, Boeing, Booz Allen Hamilton, Draper, GDIT, GE Aerospace, Leidos, Nvidia, Sierra Nevada, Sierra Space, Teledyne FLIR and The Aerospace Corporation.
+
+I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't change the README, commit or push.
+
+These appear to be the Workday-hosted boards. A Workday outage or blocked requests could explain it, but I haven't confirmed either. If the next run fails the same way, check the Workday fetch in `scripts/intern_scan.mjs:130`.
+[2026-12-07 03:07:04] finished with exit code 0
+[2026-12-07 15:07:02] starting scan run
