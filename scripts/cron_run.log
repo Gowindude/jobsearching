@@ -3648,3 +3648,17 @@ The scan found no new postings, but coverage was partial: Blue Origin failed to 
 I sent the partial coverage warning to govindutaran@gmail.com only. I didn't edit the README, commit or push.
 [2026-12-08 07:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-08 09:07:04] starting scan run
+The scan found one new posting and I added nothing. It was Nvidia's Developer Technology Intern, AI SoC Performance (2027), in W├╝rselen, Germany, which I excluded as non-US.
+
+All boards fetched without errors. I left the README unchanged and sent no email. I committed the updated scan state and run log and pushed to `origin/main` (`7f1d9e2`).
+[2026-12-08 09:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-08 11:47:29] starting scan run
+I added 1 new role, pushed the commit to `main` and emailed the digest to both addresses in `scripts/email_recipients.txt`. The scan had no board errors.
+
+**Added:** [Draper Systems Concepts and Design Intern (Summer 2027), req JR003219](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219), Cambridge, MA, US citizenship required.
+
+It has nearly the same title as an existing row (JR003210), but it isn't a duplicate. The new one is GNC flight-vehicle simulation work, while the older one is general systems engineering. I labelled the new row "GNC Simulation" so you can tell them apart.
+
+The tracker now shows 1045 open roles. Nothing was excluded.
+[2026-12-08 11:47:29] finished with exit code 0
+[2026-12-08 13:07:07] starting scan run
