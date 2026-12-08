@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-08
-Open verified 2027 roles: 1045
+Open verified 2027 roles: 1047
 
 ---
 
@@ -638,7 +638,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🎯 | Junior Software Engineer / Data Scientist Intern | Tucson, AZ | 🇺🇸 | 2026-11-12 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Tucson-AZ/Junior-Software-Engineer---Data-Scientist-Intern_R-00196510) |
 | Leidos 🔥 🎯 🆕 | Systems Engineer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-11-19 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398) |
 | Leidos 🔥 🎯 🆕 | Software Developer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-11-19 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1) |
-| Leidos 🔥 🎯 🆕 | Data Engineer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-11-19 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00196994) |
+| Leidos 🔥 🎯 🆕 | Data Engineer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-12-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704) |
 | Leidos 🔥 🎯 🆕 | FPGA Engineer Intern | Arlington, VA | 🇺🇸 | 2026-11-18 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/FPGA-Engineer-Intern_R-00197304) |
 | Leidos 🔥 🎯 🆕 | Software Engineering Intern | Arlington, VA | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526) |
 | Leidos 🔥 🆕 | Mechanical Analysis Intern | Huntsville, AL | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Analysis-Intern_R-00197567) |
@@ -890,6 +890,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Booz Allen Hamilton 🔥 🆕 | Test Engineer Intern | Lexington Park, MD | | Posted Today | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-Park-MD/Test-Engineer-Intern_R0253124) |
 | Booz Allen Hamilton 🔥 | Systems Administrator Intern | Annapolis Junction, MD | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Annapolis-Junction-MD/Systems-Administrator-Intern_R0249565) |
 | Booz Allen Hamilton 🔥 | Product Engineering Intern | McLean, VA | 🇺🇸 | 2026-10-01 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Product-Engineering-Intern_R0250655) |
+| Booz Allen Hamilton 🔥 🆕 | Corporate Growth AI & Data Intelligence Intern (part-time) | McLean, VA | 🇺🇸 | 2026-12-08 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) |
 | Booz Allen Hamilton 🔥 | University - 2027 Summer Games Cyber Security Intern - Annapolis Junction, MD | Annapolis Junction, MD | 🇺🇸 | 2026-09-08 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Cyber-Security-Intern---Annapolis-Junction--MD_R0248414) |
 | Booz Allen Hamilton 🔥 🎯 | University, Software Engineer Intern | Fayetteville, NC | 🇺🇸 | 2026-10-16 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fayetteville-NC/University--Software-Engineer-Intern_R0251802) |
 | Booz Allen Hamilton 🔥 🎯 | University, Applied AI Software Development Intern | McLean, VA | 🇺🇸 | 2026-10-08 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/University--Applied-AI-Software-Development-Intern_R0251314) |
@@ -919,6 +920,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🆕 | Technical Intern | Remote (US) | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247) |
 | Leidos 🔥 🆕 | Power Generation Intern | Wilmington, NC (+2 other sites) | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wilmington-NC/Power-Generation-Intern_R-00198355) |
 | Leidos 🔥 🆕 | Power Delivery Engineering Intern | Durham, NC | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282) |
+| Leidos 🔥 🆕 | Gas Utilities Intern | Cincinnati, OH | 🇺🇸 | 2026-12-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Cincinnati-OH/Gas-Utilities-Intern_R-00198748-1) |
 | L3Harris 🔥 🎯 | Intern, Systems Engineer | Waco, TX | | Unknown | [Apply](https://careers.l3harris.com/en/job/waco/intern-systems-engineer/4832/99403546960) |
 | L3Harris 🔥 🎯 | Intern, Systems Engineer | Greenville, TX | | Unknown | [Apply](https://careers.l3harris.com/en/search-jobs/intern) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer | Palm Bay, FL | | Unknown | [Apply](https://careers.l3harris.com/en/search-jobs/intern) |
@@ -1160,6 +1162,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-07, scanner cron run 3, 10 roles added. Full coverage, no errors.** 🎯 Draper Systems Integration & Test Intern (Summer 2027); Aerospace Corp Electromagnetic Environmental Effects Undergrad + Space Systems Decision Analysis Grad; Northrop Manufacturing Eng + Industrial Eng (San Diego), Test Engineer (Rolling Meadows, 2nd req) + Manufacturing Process Eng (Rolling Meadows), AI and Data Analyst (Falls Church); 🎯 reposts replacing dead links (not counted again): Amentum Controls and Instrumentation (Detroit, R0177315 for R0169793), Aerospace Cloud/SRE Grad (R017397 for R016715). Nothing excluded.
 > **2026-12-07, scanner cron run 4, 1 role added. PARTIAL COVERAGE (5 boards errored: Blue Origin, GE Aerospace, Nvidia, Draper Laboratory, Leidos).** AeroVironment Data Analytics and GenAI Intern (Summer program, Albuquerque NM). Nothing excluded.
 > **2026-12-08, scanner cron, 1 role added. Full coverage, no errors.** 🎯 Draper Systems Concepts and Design Intern, GNC Simulation (Summer 2027, Cambridge MA, req JR003219; distinct description from JR003210). Nothing excluded.
+> **2026-12-08, scanner cron run 4, 2 roles added. Full coverage, no errors.** Booz Allen Corporate Growth AI & Data Intelligence Intern (McLean, part-time, no term stated); Leidos Gas Utilities Intern (Cincinnati). Repost replacing dead link (not counted again): 🎯 Leidos Data Engineer Intern (Fort Belvoir, R-00198704 for R-00196994). Excluded: Amentum Mechanical Engineering Summer Intern Tullahoma R0177443 (duplicate of tracked R0176231).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
