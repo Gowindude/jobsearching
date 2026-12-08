@@ -3570,3 +3570,27 @@ I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't 
 These appear to be the Workday-hosted boards. A Workday outage or blocked requests could explain it, but I haven't confirmed either. If the next run fails the same way, check the Workday fetch in `scripts/intern_scan.mjs:130`.
 [2026-12-07 03:07:04] finished with exit code 0
 [2026-12-07 15:07:02] starting scan run
+I added one role, committed and pushed it, and sent both emails. Coverage was only partial: 9 boards failed on both scan attempts.
+
+**Added:** Booz Allen Hamilton, Summer 2027 Quantum Computing Research Intern, Washington, DC (req R0254832). The README count is now 1034.
+
+**Excluded:** Varda Supply Chain Internship, because it's non-technical.
+
+**Boards not covered:** Amentum, Leidos, Sierra Nevada Corporation, GE Aerospace, GDIT, Boeing, Blue Origin, The Aerospace Corporation and Northrop Grumman. There may be new postings on these that this run missed.
+
+**Emails:**
+- The new-role digest went to both addresses in `scripts/email_recipients.txt`.
+- The partial-coverage warning went only to govindutaran@gmail.com.
+
+**Old listing to clean up:** the README still has a row for the earlier req of this Booz Allen role (R0249046). Its job page data now returns "permission denied", so it has probably closed. I left the row in place; you may want to remove it.
+[2026-12-07 15:07:02] finished with exit code 0
+[2026-12-07 17:07:02] starting scan run
+The scan found no new postings, but 12 boards failed to fetch, so it doesn't show that nothing new was posted on those.
+
+**Failed boards:** Amentum, Booz Allen Hamilton, GE Aerospace, Sierra Space, AeroVironment, The Aerospace Corporation, Leidos, GDIT, Sierra Nevada Corporation, Boeing, Teledyne FLIR and Northrop Grumman.
+
+I emailed the partial coverage warning to govindutaran@gmail.com only. I didn't change the README, commit or push, and no findings digest went out.
+
+The previous run's commit message also listed partial coverage, with many of the same boards. If this keeps happening, check how the scanner queries those boards.
+[2026-12-07 17:07:02] finished with exit code 0
+[2026-12-07 19:07:05] starting scan run
