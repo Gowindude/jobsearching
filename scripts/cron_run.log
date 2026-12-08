@@ -3594,3 +3594,57 @@ I emailed the partial coverage warning to govindutaran@gmail.com only. I didn't 
 The previous run's commit message also listed partial coverage, with many of the same boards. If this keeps happening, check how the scanner queries those boards.
 [2026-12-07 17:07:02] finished with exit code 0
 [2026-12-07 19:07:05] starting scan run
+I added one new role, committed it and pushed it to `main` (`2bfef92`): The Aerospace Corporation's 2027 Decision Analytics & Acquisition Research Undergraduate Intern (El Segundo, CA or Chantilly, VA). The open-roles count is now 1035.
+
+It was a judgment call: the work leans toward cost estimating, but it sits in the Systems Engineering Division, asks for a STEM degree and includes modeling and simulation. I tagged it ≡ƒöÑ ≡ƒåò without ≡ƒÄ».
+
+**Coverage was partial.** These 10 boards failed to fetch, so new postings there may have been missed: Leidos, AeroVironment, Sierra Space, Amentum, Boeing, Draper, GDIT, Teledyne FLIR, Blue Origin and Northrop Grumman. The earlier run today also had nine failures, several on the same boards, so the scanner's fetching may be worth a look.
+
+I sent the new-role email to both addresses in `scripts/email_recipients.txt`, and the coverage warning to govindutaran@gmail.com only.
+[2026-12-07 19:07:05] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-07 21:07:02] starting scan run
+I've finished the last check: the Draper posting has no ITAR or U.S.-person wording, so its blank citizenship column stays as is. Here's the final report.
+
+The scan covered every board with no errors and found 10 postings, with nothing excluded:
+
+- **README:** I added 8 new rows (open roles went from 1035 to 1043). The other 2 were reposts, Amentum Controls and Instrumentation (Detroit) and Aerospace Corp Cloud/SRE Grad, so I swapped them in for the old links, which now return 403.
+- **Commit:** `5e1de3c` is pushed to `main`.
+- **Email:** the 10-role digest went to both addresses in `scripts/email_recipients.txt`.
+
+I added Northrop's second Test Engineer Intern posting in Rolling Meadows even though it matches one already listed. Both are still live under separate IDs, and earlier runs listed second openings this way.
+[2026-12-07 21:07:02] finished with exit code 0
+[2026-12-07 23:07:04] starting scan run
+I added one new role to the tracker, then committed and pushed it to `main`. The scan was only partial, because five boards failed to fetch: Blue Origin, GE Aerospace, Nvidia, Draper and Leidos. New postings there may have been missed.
+
+**Added:** AeroVironment, Data Analytics and GenAI Intern, Albuquerque, NM. The posting describes a summer internship, so it went in the Summer 2027 table. The open-roles count is now 1044, and nothing was excluded.
+
+**Emails sent:**
+- The new-role digest went to both addresses in the recipients file.
+- The partial-coverage warning went to govindutaran@gmail.com only.
+
+`scripts/cron_run.log` still has uncommitted changes, which I left alone.
+[2026-12-07 23:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-08 01:07:06] starting scan run
+The scan was incomplete: 5 job boards failed to fetch, so I can't say there's nothing new on them.
+
+- **Failed boards:** Boeing, Booz Allen Hamilton, AeroVironment, Amentum and Sierra Nevada Corporation (all queries failed for each).
+- **Findings:** the other boards returned no new postings.
+- **Warning email:** sent to govindutaran@gmail.com only.
+- **Repository:** I didn't change the README, commit or push. `scripts/cron_run.log` still shows as modified, as it did before this run.
+[2026-12-08 01:07:06] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-08 03:07:15] starting scan run
+The scan was incomplete: 10 job boards failed to load with "HTTP all queries failed". The boards that did load returned no new postings, so this doesn't show that nothing new was posted.
+
+The failed boards were AeroVironment, Nvidia, Leidos, Sierra Nevada Corporation, Boeing, The Aerospace Corporation, Booz Allen Hamilton, Sierra Space, Amentum and Teledyne FLIR.
+
+I sent the partial coverage warning to govindutaran@gmail.com only. I didn't edit the README, commit or push. `scripts/cron_run.log` already showed as modified when the session started, and I left it alone.
+[2026-12-08 03:07:15] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-08 05:07:04] starting scan run
+The scan finished with no new postings and no board errors, so I didn't email anyone, commit or push.
+[2026-12-08 05:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-08 07:07:04] starting scan run
+The scan found no new postings, but coverage was partial: Blue Origin failed to fetch ("HTTP all queries failed"). That means "nothing new" isn't confirmed for Blue Origin.
+
+I sent the partial coverage warning to govindutaran@gmail.com only. I didn't edit the README, commit or push.
+[2026-12-08 07:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-08 09:07:04] starting scan run
