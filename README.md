@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-07
-Open verified 2027 roles: 1044
+Last updated: 2026-12-08
+Open verified 2027 roles: 1045
 
 ---
 
@@ -740,6 +740,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Draper Laboratory 🔥 🎯 🆕 | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | 🇺🇸 | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) |
 | Draper Laboratory 🔥 🆕 | Machine Intelligence Intern (Summer 2027) | Cambridge, MA | | Posted Yesterday | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
 | Draper Laboratory 🔥 🎯 🆕 | Systems Integration & Test Intern (Summer 2027) | Cambridge, MA |  | 2026-12-07 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
+| Draper Laboratory 🔥 🎯 🆕 | Systems Concepts and Design Intern (Summer 2027) – GNC Simulation (req JR003219) | Cambridge, MA | 🇺🇸 | 2026-12-08 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219) |
 | Leidos 🔥 | Manufacturing/Quality Intern | Huntsville, AL | 🇺🇸 | 2026-08-31 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Quality-Intern_R-00190547) |
 | Leidos 🔥 | Electronics Technician Co-Op | Huntsville, AL | 🇺🇸 | 2026-09-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electronics-Technician-Co-Op_R-00191451) |
 | Leidos 🔥 | Civil Engineer Intern | Chicago, IL | 🇺🇸 | 2026-09-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Civil-Engineer-Intern_R-00191578) |
@@ -1158,6 +1159,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-07, scanner cron run 2, 1 role added. PARTIAL COVERAGE (10 boards errored: Leidos, AeroVironment, Sierra Space, Amentum, Boeing, Draper Laboratory, GDIT, Teledyne FLIR, Blue Origin, Northrop Grumman).** The Aerospace Corporation 2027 Decision Analytics & Acquisition Research Undergraduate Intern (El Segundo CA / Chantilly VA). Nothing excluded.
 > **2026-12-07, scanner cron run 3, 10 roles added. Full coverage, no errors.** 🎯 Draper Systems Integration & Test Intern (Summer 2027); Aerospace Corp Electromagnetic Environmental Effects Undergrad + Space Systems Decision Analysis Grad; Northrop Manufacturing Eng + Industrial Eng (San Diego), Test Engineer (Rolling Meadows, 2nd req) + Manufacturing Process Eng (Rolling Meadows), AI and Data Analyst (Falls Church); 🎯 reposts replacing dead links (not counted again): Amentum Controls and Instrumentation (Detroit, R0177315 for R0169793), Aerospace Cloud/SRE Grad (R017397 for R016715). Nothing excluded.
 > **2026-12-07, scanner cron run 4, 1 role added. PARTIAL COVERAGE (5 boards errored: Blue Origin, GE Aerospace, Nvidia, Draper Laboratory, Leidos).** AeroVironment Data Analytics and GenAI Intern (Summer program, Albuquerque NM). Nothing excluded.
+> **2026-12-08, scanner cron, 1 role added. Full coverage, no errors.** 🎯 Draper Systems Concepts and Design Intern, GNC Simulation (Summer 2027, Cambridge MA, req JR003219; distinct description from JR003210). Nothing excluded.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
