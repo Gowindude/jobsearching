@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-08
-Open verified 2027 roles: 1049
+Open verified 2027 roles: 1052
 
 ---
 
@@ -874,6 +874,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🆕 | 2027 Decision Analytics & Acquisition Research Undergraduate Intern | El Segundo, CA (+1 other site) | 🇺🇸 | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Electromagnetic Environmental Effects Undergrad Intern | El Segundo, CA | 🇺🇸 | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Electromagnetic-Environmental-Effects-Undergrad-Intern_R017417) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Space Systems Decision Analysis & Acquisition Research Graduate Intern | El Segundo, CA (+1 other site) | 🇺🇸 | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Space-Systems-Decision-Analysis---Acquisition-Research-Graduate-Intern_R017412) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Data Engineer Undergrad Intern | Chantilly, VA (+1 other site) | 🇺🇸 | 2026-12-08 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
+| The Aerospace Corporation 🔥 🎯 🆕 | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | 🇺🇸 | 2026-12-08 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern | McLean, VA (11 locations) | 🇺🇸 | 2026-09-04 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Systems-Engineer-Intern---McLean--VA_R0248361) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA (10 locations) | 🇺🇸 | 2026-09-15 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern (Lexington, MA req R0252273) 🆕 | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Systems-Engineer-Intern---Lexington--MA_R0252273) |
@@ -1166,6 +1168,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-08, scanner cron, 1 role added. Full coverage, no errors.** 🎯 Draper Systems Concepts and Design Intern, GNC Simulation (Summer 2027, Cambridge MA, req JR003219; distinct description from JR003210). Nothing excluded.
 > **2026-12-08, scanner cron run 4, 2 roles added. Full coverage, no errors.** Booz Allen Corporate Growth AI & Data Intelligence Intern (McLean, part-time, no term stated); Leidos Gas Utilities Intern (Cincinnati). Repost replacing dead link (not counted again): 🎯 Leidos Data Engineer Intern (Fort Belvoir, R-00198704 for R-00196994). Excluded: Amentum Mechanical Engineering Summer Intern Tullahoma R0177443 (duplicate of tracked R0176231).
 > **2026-12-08, scanner cron run 5, 2 roles added. PARTIAL COVERAGE (5 boards errored: Booz Allen Hamilton, Amentum, Sierra Nevada Corporation, AeroVironment, Teledyne FLIR).** 🎯 Planet Labs Spacecraft Systems Engineer Intern (hybrid) and Spacecraft Systems Engineering Intern (in-office), both Summer 2027, San Francisco; distinct reqs. Excluded: Planet Labs Inventory and Procurement Operations Intern (supply chain), Leidos Finance and Business Operations Intern (non-technical).
+> **2026-12-08, scanner cron run 6, 3 roles added. Full coverage, no errors.** Aerospace Corp Data Engineer Undergrad Intern (Chantilly +1) and 🎯 Computer Science/Data Engineering Grad Intern (El Segundo); Amentum Digital & Logic Design Engineer Spring Intern (Huntsville). Repost replacing dead link (not counted again): Varda Structures Engineering Internship Spring 2027 (8227114003 for 7824817003). Excluded: Northrop Grumman 2027 Intern Industrial Security (non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1219,7 +1222,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Varda Space Industries 🔥 | Mechanisms & Payload Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824821003) |
 | Varda Space Industries 🔥 | Propulsion Engineering Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824765003) |
 | Varda Space Industries 🔥 | Site Reliability Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824814003) |
-| Varda Space Industries 🔥 | Structures Engineering Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824817003) |
+| Varda Space Industries 🔥 | Structures Engineering Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8227114003) |
 | Varda Space Industries 🔥 | Vehicle Integration & Test Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824772003) |
 | Xona Space Systems 🔥 | Mechanical Engineering Co-op (Spring 2027) | Burlingame, CA | | 2026-07-17 | [Apply](https://jobs.ashbyhq.com/xona-space/f418fdfc-f439-444a-bb0a-15ec09b39b8e) |
 | Xona Space Systems 🔥 | Mechanical Engineering Co-op (6-month, no season stated) | Burlingame, CA | | 2026-10-16 | [Apply](https://jobs.ashbyhq.com/xona-space/4bf79312-d4c4-4ae2-bdfc-85c9e63937ad) |
@@ -1348,6 +1351,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🆕 | Blast and Debris Spring Intern | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Blast-and-Debris-Spring-Intern_R0176475) |
 | Amentum 🔥 🆕 | Spring 2027 Intern - Thermal Protection Systems (TPS) | Houston, TX | 🇺🇸 | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Intern---Thermal-Protection-Systems--TPS-_R0176159) |
 | Amentum 🔥 🆕 | Spring 2027 Internship - Cybersecurity | Houston, TX | 🇺🇸 | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150) |
+| Amentum 🔥 🆕 | Intern - Digital & Logic Design Engineer Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-08 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459) |
 | Northrop Grumman 🔥 🎯 | 2027 Spring Co-op Cyber Software Engineer Intern - Cincinnati OH | Cincinnati, OH | 🇺🇸 | 2026-09-13 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074236827) |
 | GE Aerospace 🔥 | Technical Coop – 2 Year Technical Associates Degree programs – Spring 2027 | Evendale, OH (+1 other site) | 🇺🇸 | 2026-09-11 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Technical-Coop---2-Year-Technical-Associates-Degree-programs---Spring-2027_R5036325-2) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer (Spring 2027) | Greenville, TX | 🇺🇸 | Unknown | [Apply](https://careers.l3harris.com/en/job/greenville/intern-software-engineer-spring-2027/4832/99372978528) |
