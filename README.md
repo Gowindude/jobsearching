@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-09
-Open verified 2027 roles: 1053
+Open verified 2027 roles: 1055
 
 ---
 
@@ -510,6 +510,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 AI/ML Engineering Intern - Morrisville NC | Morrisville, NC | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075424045) |
 | Northrop Grumman 🔥 🆕 | 2027 Mechanical Engineer Intern- Gilbert AZ | Gilbert, AZ | 🇺🇸 | 2026-11-06 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075030334) |
 | Northrop Grumman 🔥 🆕 | 2027 Mechanical Engineer Intern- Redondo Beach CA | Redondo Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075273682) |
+| Northrop Grumman 🔥 🆕 | 2027 Material Process Engineer Intern- Redondo Beach CA | Redondo Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075769665) |
 | Northrop Grumman 🔥 | 2027 Engineering Intern - Huntsville AL | Huntsville, AL | 🇺🇸 | 2026-09-10 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074242619) |
 | Northrop Grumman 🔥 | 2027 Systems Security Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | 2026-09-13 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074212960) |
 | Northrop Grumman 🔥 🎯 | 2027 Intern Software Engineer | San Diego, CA (+3 other CA sites) | 🇺🇸 | 2026-09-14 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074283170) |
@@ -888,6 +889,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Booz Allen Hamilton 🔥 🎯 🆕 | University - 2027 Summer Games Systems Engineer Intern (Dayton, OH req R0252342) | Dayton, OH | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dayton-OH/University---2027-Summer-Games--Systems-Engineer-Intern---Dayton--OH_R0252342) |
 | Booz Allen Hamilton 🔥 🎯 🆕 | University - 2027 Summer Games Systems Engineer Intern (Royal Oaks, MI req R0252341) | Detroit, MI | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Detroit-MI/University---2027-Summer-Games--Systems-Engineer-Intern---Royal-Oaks--MI_R0252341) |
 | Booz Allen Hamilton 🔥 🎯 🆕 | University - 2027 Summer Games Software Developer Intern (Royal Oaks, MI req R0252340) | Detroit, MI | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Detroit-MI/University---2027-Summer-Games-Software-Developer-Intern---Royal-Oaks--MI_R0252340) |
+| Booz Allen Hamilton 🔥 🎯 🆕 | University - 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach, FL req R0254672) | Fort Walton Beach, FL | 🇺🇸 | 2026-12-09 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672) |
 | Booz Allen Hamilton 🔥 🎯 | AI Software Developer Intern | San Diego, CA | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/San-Diego-CA/AI-Software-Developer-Intern_R0248115) |
 | Booz Allen Hamilton 🔥 🎯 | University - Summer 2027 Electronic Warfare FPGA Engineering Intern | Beavercreek, OH | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1) |
 | Booz Allen Hamilton 🔥 | University - Summer 2027 Quantum Computing Research Intern | Washington, DC | 🇺🇸 | Unknown | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0249046) |
@@ -1171,6 +1173,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-08, scanner cron run 5, 2 roles added. PARTIAL COVERAGE (5 boards errored: Booz Allen Hamilton, Amentum, Sierra Nevada Corporation, AeroVironment, Teledyne FLIR).** 🎯 Planet Labs Spacecraft Systems Engineer Intern (hybrid) and Spacecraft Systems Engineering Intern (in-office), both Summer 2027, San Francisco; distinct reqs. Excluded: Planet Labs Inventory and Procurement Operations Intern (supply chain), Leidos Finance and Business Operations Intern (non-technical).
 > **2026-12-08, scanner cron run 6, 3 roles added. Full coverage, no errors.** Aerospace Corp Data Engineer Undergrad Intern (Chantilly +1) and 🎯 Computer Science/Data Engineering Grad Intern (El Segundo); Amentum Digital & Logic Design Engineer Spring Intern (Huntsville). Repost replacing dead link (not counted again): Varda Structures Engineering Internship Spring 2027 (8227114003 for 7824817003). Excluded: Northrop Grumman 2027 Intern Industrial Security (non-technical).
 > **2026-12-09, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Booz Allen Hamilton).** 🎯 Leidos Software Engineering Intern (Lawton OK, C-UAS modeling/sim + AI, summer, year unstated, posted same day, R-00198836). Excluded: 6 Nvidia 2027 interns (DLA/CPU/PVA/Display Arch + Design Verification, Shanghai; Research Intern Robotics, Singapore) as non-US.
+> **2026-12-09, scanner cron run 2, 2 roles added. Full coverage, no errors.** 🎯 Booz Allen University 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0254672, posted same day); Northrop Grumman 2027 Material Process Engineer Intern (Redondo Beach CA). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
