@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-08
-Open verified 2027 roles: 1052
+Last updated: 2026-12-09
+Open verified 2027 roles: 1053
 
 ---
 
@@ -649,6 +649,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🆕 | Cybersecurity Intern | Fort Belvoir, VA | 🇺🇸 | 2026-11-16 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Cybersecurity-Intern_R-00197087) |
 | Leidos 🔥 🎯 🆕 | Aerospace M&S Engineer Intern | Huntsville, AL | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Aerospace-M-S-Engineer-Intern_R-00197493) |
 | Leidos 🔥 🎯 🆕 | Signal Processing Intern | Arlington, VA | 🇺🇸 | Posted 5 Days Ago | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Signal-Processing-Intern_R-00197554) |
+| Leidos 🔥 🎯 🆕 | Software Engineering Intern | Lawton, OK | 🇺🇸 | 2026-12-09 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836) |
 | GE Aerospace 🔥 🎯 | Applied AI Engineer Intern – Summer 2027 (May/June Start) | Evendale, OH (53 locations) | | 2026-08-31 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Applied-AI-Engineer-Intern---Summer-2027--May-June-Start-_R5039302-1) |
 | GE Aerospace 🔥 | Unison Engineering Part-time Intern - US - Summer 2027 | Saint George, UT | 🇺🇸 | 2026-09-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Saint-George-UT-US-1/Unison-Engineering-Part-time-Intern---US---Summer-2027_R5040163-1) |
 | GE Aerospace 🔥 | Product Definition Engineering Intern - Lynn, MA - Summer 2027 | Lynn, MA | | 2026-08-31 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Lynn/Product-Definition-Engineering-Intern---Lynn--MA---Summer-2027_R5039185-1) |
@@ -1169,6 +1170,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-08, scanner cron run 4, 2 roles added. Full coverage, no errors.** Booz Allen Corporate Growth AI & Data Intelligence Intern (McLean, part-time, no term stated); Leidos Gas Utilities Intern (Cincinnati). Repost replacing dead link (not counted again): 🎯 Leidos Data Engineer Intern (Fort Belvoir, R-00198704 for R-00196994). Excluded: Amentum Mechanical Engineering Summer Intern Tullahoma R0177443 (duplicate of tracked R0176231).
 > **2026-12-08, scanner cron run 5, 2 roles added. PARTIAL COVERAGE (5 boards errored: Booz Allen Hamilton, Amentum, Sierra Nevada Corporation, AeroVironment, Teledyne FLIR).** 🎯 Planet Labs Spacecraft Systems Engineer Intern (hybrid) and Spacecraft Systems Engineering Intern (in-office), both Summer 2027, San Francisco; distinct reqs. Excluded: Planet Labs Inventory and Procurement Operations Intern (supply chain), Leidos Finance and Business Operations Intern (non-technical).
 > **2026-12-08, scanner cron run 6, 3 roles added. Full coverage, no errors.** Aerospace Corp Data Engineer Undergrad Intern (Chantilly +1) and 🎯 Computer Science/Data Engineering Grad Intern (El Segundo); Amentum Digital & Logic Design Engineer Spring Intern (Huntsville). Repost replacing dead link (not counted again): Varda Structures Engineering Internship Spring 2027 (8227114003 for 7824817003). Excluded: Northrop Grumman 2027 Intern Industrial Security (non-technical).
+> **2026-12-09, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Booz Allen Hamilton).** 🎯 Leidos Software Engineering Intern (Lawton OK, C-UAS modeling/sim + AI, summer, year unstated, posted same day, R-00198836). Excluded: 6 Nvidia 2027 interns (DLA/CPU/PVA/Display Arch + Design Verification, Shanghai; Research Intern Robotics, Singapore) as non-US.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
