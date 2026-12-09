@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-08
-Open verified 2027 roles: 1047
+Open verified 2027 roles: 1049
 
 ---
 
@@ -262,6 +262,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Sierra Space 🔥 🆕 | 2027 Summer Internship - Cybersecurity | Louisville, CO | 🇺🇸 | 2026-12-02 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Cybersecurity_R26617-1) |
 | Sierra Space 🔥 🆕 | 2027 Summer Internship - Solar Operations | Broomfield, CO | 🇺🇸 | 2026-12-02 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Solar-Operations_R26632-1) |
 | Sierra Space 🔥 🆕 | 2027 Summer Internship - Manufacturing | Madison, WI | 🇺🇸 | 2026-12-02 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Madison-WI/XMLNAME-2027-Summer-Internship---Manufacturing_R26630-1) |
+| Planet Labs 🔥 🎯 🆕 | Intern, Spacecraft Systems Engineer (Summer 2027, hybrid) | San Francisco, CA | 🇺🇸 | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) |
+| Planet Labs 🔥 🎯 🆕 | Intern, Spacecraft Systems Engineering (Summer 2027, in-office) | San Francisco, CA | 🇺🇸 | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) |
 
 > Astranis (SF, priority target) posted a full Spring/Summer/Winter 2027 intern wave 2026-08-14 for Mechanical and CAD Engineer/Librarian tracks — sourced 2026-08-16 via jobs.spacecrew.com and jobs.spacecapital.com. Not 🎯 (mechanical/CAD, not GNC/sim/SWE) but added per the "verified-open target company" rule. Checked the full Greenhouse board directly: every other Astranis intern req (Flight Software, Avionics, Embedded Software, PCB Layout, Radiation Effects, etc.) is Fall 2026 only — no Spring/Summer 2027 counterpart yet, so those are skipped per the term filter.
 > **Blue Origin (priority target) — 2026-09-01: full Summer 2027 intern wave**, 20 technical roles across Undergraduate and Graduate tracks, all posted same day (the exact "September 1" drop the user was watching for). Direct **Guidance, Navigation & Controls Internship** (both levels) is the strongest 🎯 hit; also tagged Aerospace Systems Engineering, Software Developer, and Avionics Software (both levels each). The prior Spring 2027 wave with matching titles closed back on 2026-08-07 — these are new Summer 2027 req IDs, not reopenings. Skipped as non-technical: Corporate Development Intern, Corporate Strategy Intern, Education Programs and Outreach Intern, Finance Intern (x2 levels). Skipped Return Internship (Undergraduate/Graduate) — restricted to students who already completed a prior Blue Origin internship, not open to new applicants.
@@ -1163,6 +1165,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-07, scanner cron run 4, 1 role added. PARTIAL COVERAGE (5 boards errored: Blue Origin, GE Aerospace, Nvidia, Draper Laboratory, Leidos).** AeroVironment Data Analytics and GenAI Intern (Summer program, Albuquerque NM). Nothing excluded.
 > **2026-12-08, scanner cron, 1 role added. Full coverage, no errors.** 🎯 Draper Systems Concepts and Design Intern, GNC Simulation (Summer 2027, Cambridge MA, req JR003219; distinct description from JR003210). Nothing excluded.
 > **2026-12-08, scanner cron run 4, 2 roles added. Full coverage, no errors.** Booz Allen Corporate Growth AI & Data Intelligence Intern (McLean, part-time, no term stated); Leidos Gas Utilities Intern (Cincinnati). Repost replacing dead link (not counted again): 🎯 Leidos Data Engineer Intern (Fort Belvoir, R-00198704 for R-00196994). Excluded: Amentum Mechanical Engineering Summer Intern Tullahoma R0177443 (duplicate of tracked R0176231).
+> **2026-12-08, scanner cron run 5, 2 roles added. PARTIAL COVERAGE (5 boards errored: Booz Allen Hamilton, Amentum, Sierra Nevada Corporation, AeroVironment, Teledyne FLIR).** 🎯 Planet Labs Spacecraft Systems Engineer Intern (hybrid) and Spacecraft Systems Engineering Intern (in-office), both Summer 2027, San Francisco; distinct reqs. Excluded: Planet Labs Inventory and Procurement Operations Intern (supply chain), Leidos Finance and Business Operations Intern (non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
