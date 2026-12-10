@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-09
-Open verified 2027 roles: 1060
+Last updated: 2026-12-10
+Open verified 2027 roles: 1061
 
 ---
 
@@ -645,7 +645,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🎯 🆕 | Systems Engineer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-11-19 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398) |
 | Leidos 🔥 🎯 🆕 | Software Developer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-11-19 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1) |
 | Leidos 🔥 🎯 🆕 | Data Engineer Intern | Fort Belvoir, VA | 🇺🇸 | 2026-12-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704) |
-| Leidos 🔥 🎯 🆕 | FPGA Engineer Intern | Arlington, VA | 🇺🇸 | 2026-11-18 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/FPGA-Engineer-Intern_R-00197304) |
+| Leidos 🔥 🎯 🆕 | FPGA Engineer Intern | Arlington, VA | 🇺🇸 | 2026-12-10 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/FGPA-Engineer-Intern_R-00198750) |
 | Leidos 🔥 🎯 🆕 | Software Engineering Intern | Arlington, VA | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526) |
 | Leidos 🔥 🆕 | Mechanical Analysis Intern | Huntsville, AL | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Analysis-Intern_R-00197567) |
 | Leidos 🔥 🆕 | Mechanical Design Intern | Huntsville, AL | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Design-Intern_R-00197572) |
@@ -748,6 +748,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Draper Laboratory 🔥 🆕 | Machine Intelligence Intern (Summer 2027) | Cambridge, MA | | Posted Yesterday | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
 | Draper Laboratory 🔥 🎯 🆕 | Systems Integration & Test Intern (Summer 2027) | Cambridge, MA |  | 2026-12-07 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | Draper Laboratory 🔥 🎯 🆕 | Systems Concepts and Design Intern (Summer 2027) – GNC Simulation (req JR003219) | Cambridge, MA | 🇺🇸 | 2026-12-08 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219) |
+| Draper Laboratory 🔥 🎯 🆕 | Software Engineering Intern (Summer 2027) | Cambridge, MA | | 2026-12-10 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
 | Leidos 🔥 | Manufacturing/Quality Intern | Huntsville, AL | 🇺🇸 | 2026-08-31 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Quality-Intern_R-00190547) |
 | Leidos 🔥 | Electronics Technician Co-Op | Huntsville, AL | 🇺🇸 | 2026-09-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electronics-Technician-Co-Op_R-00191451) |
 | Leidos 🔥 | Civil Engineer Intern | Chicago, IL | 🇺🇸 | 2026-09-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Civil-Engineer-Intern_R-00191578) |
@@ -1183,6 +1184,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-09, scanner cron run 4, 1 role added. PARTIAL COVERAGE (10 boards errored: Amentum, Draper Laboratory, AeroVironment, Booz Allen Hamilton, Sierra Space, Blue Origin, GE Aerospace, Boeing, Sierra Nevada Corporation, Teledyne FLIR).** Northrop Grumman 2027 Quality Engineering Intern (Apopka FL). No exclusions.
 > **2026-12-09, scanner cron run 5, 1 role added. PARTIAL COVERAGE (3 boards errored: Boeing, Sierra Space, AeroVironment).** 🎯 Northrop Grumman 2027 Systems Engineering Intern (Apopka FL). Booz Allen 2027 Summer Games Software Developer Intern (McLean VA) repost link updated (R0248029 no longer listed, now R0255033). No exclusions.
 > **2026-12-09, scanner cron run 6, 2 roles added. Full coverage, no errors.** AeroVironment Data Analytics and GenAI Intern (Simi Valley CA, req 9513, summer program; separate req from Albuquerque 9515); The Aerospace Corporation 2027 Surface Decontamination Research Undergraduate Intern (El Segundo CA). No exclusions.
+> **2026-12-10, scanner cron run 2, 1 role added. PARTIAL COVERAGE (5 boards errored: Amentum, Teledyne FLIR, Blue Origin, Nvidia, The Aerospace Corporation).** 🎯 Draper Software Engineering Intern (Summer 2027) (Cambridge MA, real-time embedded, JR003218). Leidos FPGA Engineer Intern (Arlington VA) repost link updated (R-00197304 no longer listed, now R-00198750, titled "FGPA"; description says "Summer 2026", apparent typo). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

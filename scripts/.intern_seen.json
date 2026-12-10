@@ -8566,5 +8566,13 @@
   "wd:pae.wd1:/job/US-OH-Clayton/Mechanical-Maintenance-Technician-II---Intern_R0177602": {
     "title": "Mechanical Maintenance Technician II - Intern",
     "seenAt": "2026-12-10"
+  },
+  "wd:draper.wd5:/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1": {
+    "title": "Software Engineering Intern (Summer 2027)",
+    "seenAt": "2026-12-10"
+  },
+  "wd:leidos.wd5:/job/Arlington-VA/FGPA-Engineer-Intern_R-00198750": {
+    "title": "FGPA Engineer Intern",
+    "seenAt": "2026-12-10"
   }
 }
