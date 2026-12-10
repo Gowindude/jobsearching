@@ -8574,5 +8574,21 @@
   "wd:leidos.wd5:/job/Arlington-VA/FGPA-Engineer-Intern_R-00198750": {
     "title": "FGPA Engineer Intern",
     "seenAt": "2026-12-10"
+  },
+  "lever:hermeus:838b116b-4a15-4a9f-9f08-50f5d4d02246": {
+    "title": "Avionics Manufacturing Engineering Intern - Spring 2027",
+    "seenAt": "2026-12-10"
+  },
+  "wd:snc.wd1:/job/Sparks-NV/Project-Management-Intern_R0031102": {
+    "title": "Project Management Intern",
+    "seenAt": "2026-12-10"
+  },
+  "wd:pae.wd1:/job/US-AL-Huntsville/Intern---Electrical-Imagery-Test---Design-Engineer-Spring-Intern_R0176177": {
+    "title": "Intern - Electrical/Imagery Test & Design Engineer Spring Intern",
+    "seenAt": "2026-12-10"
+  },
+  "wd:pae.wd1:/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692": {
+    "title": "Software Programmer Intern",
+    "seenAt": "2026-12-10"
   }
 }
