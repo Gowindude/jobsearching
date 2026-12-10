@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-09
-Open verified 2027 roles: 1056
+Open verified 2027 roles: 1057
 
 ---
 
@@ -589,6 +589,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Test Engineer Intern - Rolling Meadows IL | Rolling Meadows, IL | 🇺🇸 | 2026-12-07 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075746804) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Process Engineering Intern - Rolling Meadows IL | Rolling Meadows, IL | 🇺🇸 | 2026-12-07 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075743870) |
 | Northrop Grumman 🔥 🆕 | 2027 AI and Data Analyst Intern - Falls Church VA | Falls Church, VA | 🇺🇸 | 2026-12-07 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075745782) |
+| Northrop Grumman 🔥 🆕 | 2027 Quality Engineering Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075796801) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -1176,6 +1177,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-09, scanner cron, 1 role added. PARTIAL COVERAGE (1 board errored: Booz Allen Hamilton).** 🎯 Leidos Software Engineering Intern (Lawton OK, C-UAS modeling/sim + AI, summer, year unstated, posted same day, R-00198836). Excluded: 6 Nvidia 2027 interns (DLA/CPU/PVA/Display Arch + Design Verification, Shanghai; Research Intern Robotics, Singapore) as non-US.
 > **2026-12-09, scanner cron run 2, 2 roles added. Full coverage, no errors.** 🎯 Booz Allen University 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0254672, posted same day); Northrop Grumman 2027 Material Process Engineer Intern (Redondo Beach CA). No exclusions.
 > **2026-12-09, scanner cron run 3, 1 role added. PARTIAL COVERAGE (6 boards errored: Boeing, GE Aerospace, Nvidia, The Aerospace Corporation, Blue Origin, Booz Allen Hamilton).** Leidos Power Delivery Engineering Intern (Richmond VA, R-00198293, no term stated, posted same day). No exclusions.
+> **2026-12-09, scanner cron run 4, 1 role added. PARTIAL COVERAGE (10 boards errored: Amentum, Draper Laboratory, AeroVironment, Booz Allen Hamilton, Sierra Space, Blue Origin, GE Aerospace, Boeing, Sierra Nevada Corporation, Teledyne FLIR).** Northrop Grumman 2027 Quality Engineering Intern (Apopka FL). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
