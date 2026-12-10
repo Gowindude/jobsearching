@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-09
-Open verified 2027 roles: 1058
+Open verified 2027 roles: 1060
 
 ---
 
@@ -394,6 +394,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | AeroVironment 🔥 🆕 | Electrical Engineering Intern - Space Technologies | Albuquerque, NM | 🇺🇸 | 2026-10-27 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Electrical-Engineering-Intern---Space-Technologies_9256) |
 | AeroVironment 🔥 🆕 | Product Engineering Intern | Simi Valley, CA | 🇺🇸 | 2026-11-23 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815) |
 | AeroVironment 🔥 🆕 | Data Analytics and GenAI Intern | Albuquerque, NM | 🇺🇸 | 2026-12-07 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
+| AeroVironment 🔥 🆕 | Data Analytics and GenAI Intern | Simi Valley, CA | 🇺🇸 | 2026-12-07 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
 | Hermeus 🔥 | Subsystem Test Engineering Intern - Spring/Summer 2027 | Atlanta, GA | 🇺🇸 | 2026-09-01 | [Apply](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) |
 | Hermeus 🔥 🎯 | Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027 | Los Angeles, CA | 🇺🇸 | 2026-09-01 | [Apply](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936) |
 | Hermeus 🔥 🎯 | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | 🇺🇸 | 2026-09-01 | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) |
@@ -880,6 +881,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🆕 | 2027 Space Systems Decision Analysis & Acquisition Research Graduate Intern | El Segundo, CA (+1 other site) | 🇺🇸 | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Space-Systems-Decision-Analysis---Acquisition-Research-Graduate-Intern_R017412) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Data Engineer Undergrad Intern | Chantilly, VA (+1 other site) | 🇺🇸 | 2026-12-08 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
 | The Aerospace Corporation 🔥 🎯 🆕 | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | 🇺🇸 | 2026-12-08 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
+| The Aerospace Corporation 🔥 🆕 | 2027 Surface Decontamination Research Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-12-09 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Surface-Decontamination-Research-Undergraduate-Intern_R017451) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern | McLean, VA (11 locations) | 🇺🇸 | 2026-09-04 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Systems-Engineer-Intern---McLean--VA_R0248361) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA | 🇺🇸 | 2026-12-09 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern (Lexington, MA req R0252273) 🆕 | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Systems-Engineer-Intern---Lexington--MA_R0252273) |
@@ -1180,6 +1182,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-09, scanner cron run 3, 1 role added. PARTIAL COVERAGE (6 boards errored: Boeing, GE Aerospace, Nvidia, The Aerospace Corporation, Blue Origin, Booz Allen Hamilton).** Leidos Power Delivery Engineering Intern (Richmond VA, R-00198293, no term stated, posted same day). No exclusions.
 > **2026-12-09, scanner cron run 4, 1 role added. PARTIAL COVERAGE (10 boards errored: Amentum, Draper Laboratory, AeroVironment, Booz Allen Hamilton, Sierra Space, Blue Origin, GE Aerospace, Boeing, Sierra Nevada Corporation, Teledyne FLIR).** Northrop Grumman 2027 Quality Engineering Intern (Apopka FL). No exclusions.
 > **2026-12-09, scanner cron run 5, 1 role added. PARTIAL COVERAGE (3 boards errored: Boeing, Sierra Space, AeroVironment).** 🎯 Northrop Grumman 2027 Systems Engineering Intern (Apopka FL). Booz Allen 2027 Summer Games Software Developer Intern (McLean VA) repost link updated (R0248029 no longer listed, now R0255033). No exclusions.
+> **2026-12-09, scanner cron run 6, 2 roles added. Full coverage, no errors.** AeroVironment Data Analytics and GenAI Intern (Simi Valley CA, req 9513, summer program; separate req from Albuquerque 9515); The Aerospace Corporation 2027 Surface Decontamination Research Undergraduate Intern (El Segundo CA). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
