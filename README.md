@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-09
-Open verified 2027 roles: 1057
+Open verified 2027 roles: 1058
 
 ---
 
@@ -590,6 +590,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Process Engineering Intern - Rolling Meadows IL | Rolling Meadows, IL | 🇺🇸 | 2026-12-07 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075743870) |
 | Northrop Grumman 🔥 🆕 | 2027 AI and Data Analyst Intern - Falls Church VA | Falls Church, VA | 🇺🇸 | 2026-12-07 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075745782) |
 | Northrop Grumman 🔥 🆕 | 2027 Quality Engineering Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075796801) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Systems Engineering Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075740525) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -880,7 +881,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 🆕 | 2027 Data Engineer Undergrad Intern | Chantilly, VA (+1 other site) | 🇺🇸 | 2026-12-08 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
 | The Aerospace Corporation 🔥 🎯 🆕 | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | 🇺🇸 | 2026-12-08 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern | McLean, VA (11 locations) | 🇺🇸 | 2026-09-04 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Systems-Engineer-Intern---McLean--VA_R0248361) |
-| Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA (10 locations) | 🇺🇸 | 2026-09-15 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029) |
+| Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Software Developer Intern | McLean, VA | 🇺🇸 | 2026-12-09 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) |
 | Booz Allen Hamilton 🔥 🎯 | University - 2027 Summer Games Systems Engineer Intern (Lexington, MA req R0252273) 🆕 | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Systems-Engineer-Intern---Lexington--MA_R0252273) |
 | Booz Allen Hamilton 🔥 🎯 🆕 | University - 2027 Summer Games Software Developer Intern (Lexington, MA req R0252274) | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Software-Developer-Intern---Lexington--MA_R0252274) |
 | Booz Allen Hamilton 🔥 🆕 | University - 2027 Summer Games Data Scientist Intern (Lexington, MA req R0252275) | Lexington, MA | 🇺🇸 | 2026-10-26 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Data-Scientist-Intern---Lexington--MA_R0252275) |
@@ -1178,6 +1179,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-09, scanner cron run 2, 2 roles added. Full coverage, no errors.** 🎯 Booz Allen University 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0254672, posted same day); Northrop Grumman 2027 Material Process Engineer Intern (Redondo Beach CA). No exclusions.
 > **2026-12-09, scanner cron run 3, 1 role added. PARTIAL COVERAGE (6 boards errored: Boeing, GE Aerospace, Nvidia, The Aerospace Corporation, Blue Origin, Booz Allen Hamilton).** Leidos Power Delivery Engineering Intern (Richmond VA, R-00198293, no term stated, posted same day). No exclusions.
 > **2026-12-09, scanner cron run 4, 1 role added. PARTIAL COVERAGE (10 boards errored: Amentum, Draper Laboratory, AeroVironment, Booz Allen Hamilton, Sierra Space, Blue Origin, GE Aerospace, Boeing, Sierra Nevada Corporation, Teledyne FLIR).** Northrop Grumman 2027 Quality Engineering Intern (Apopka FL). No exclusions.
+> **2026-12-09, scanner cron run 5, 1 role added. PARTIAL COVERAGE (3 boards errored: Boeing, Sierra Space, AeroVironment).** 🎯 Northrop Grumman 2027 Systems Engineering Intern (Apopka FL). Booz Allen 2027 Summer Games Software Developer Intern (McLean VA) repost link updated (R0248029 no longer listed, now R0255033). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
