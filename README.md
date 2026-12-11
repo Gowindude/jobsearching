@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-11
-Open verified 2027 roles: 1073
+Open verified 2027 roles: 1074
 
 ---
 
@@ -678,6 +678,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | GE Aerospace 🔥 🆕 | Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Test-and-Manufacturing-Operations-Intern---Bohemia--NY---Summer-2027_R5042960-1) |
 | GE Aerospace 🔥 🎯 🆕 | Digital Systems Engineering Intern - Bohemia, NY - Summer 2027 | Bohemia, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1) |
 | GE Aerospace 🔥 🆕 | GE Aerospace Research - 2027 Internship: Electric Machines and Systems | Niskayuna, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1) |
+| GE Aerospace 🔥 🎯 🆕 | GE Aerospace Research - 2027 Internship: Power Controls & Systems | Niskayuna, NY | | Posted Today | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1) |
 | Amentum 🔥 🎯 | Software Engineering Intern (Space Force Range Contract) | Cocoa Beach, FL | 🇺🇸 | 2026-08-31 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-FL-Cocoa-Beach/Software-Engineering-Intern_R0169322) |
 | Amentum 🔥 🎯 | Summer 2027 Intern - Structural Dynamics Engineer | Houston, TX | 🇺🇸 | 2026-08-24 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Summer-2027-Intern---Structural-Dynamics-Engineer_R0168655) |
 | Amentum 🔥 🎯 🆕 | Controls and Instrumentation Engineer Intern | Detroit, MI | 🇺🇸 | 2026-12-07 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-MI-Detroit/Controls-and-Instrumentation-Engineer-Intern_R0177315) |
@@ -1196,6 +1197,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-10, scanner cron run 4, 3 roles added. PARTIAL COVERAGE (11 boards errored: Booz Allen Hamilton, Sierra Space, Boeing, Blue Origin, GDIT, Leidos, The Aerospace Corporation, Nvidia, Amentum, Sierra Nevada Corporation, Draper Laboratory).** 🎯 Planet Labs Intern, Software Engineer - Enterprise AI (Summer 2027, San Francisco); 🎯 AeroVironment Software Quality Assurance Engineering Intern (Melbourne FL, req 9586); AeroVironment Mechanical Engineering Intern, Directed Energy (Albuquerque NM, req 9587). Excluded: Planet Labs Content Marketing, Finance & Accounting, and FP&A interns (non-technical); SpaceX "Summer 2027 Internship/Co-op" (8694573002, near-duplicate of the tracked Engineering Internship/Co-op, which is still live; same template with unfilled season placeholders).
 > **2026-12-10, scanner cron run 5, 5 roles added. Full coverage, no errors.** 🎯 GDIT 2027 Summer Intern - Defense Agencies (AI/ML) (Falls Church VA) and Summer 2027 Cloud Services Internship (Chantilly VA, cloud systems design/development); 🎯 Amentum Operations Systems Engineering, Systems Engineering MBSE Support, and Systems & Digital Engineering Support Spring Interns (Huntsville AL). Excluded: Booz Allen 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0255053) as near-duplicate of tracked R0254672.
 > **2026-12-11, scanner cron run, 2 roles added. PARTIAL COVERAGE (14 boards errored: The Aerospace Corporation, AeroVironment, Draper Laboratory, GE Aerospace, Booz Allen Hamilton, GDIT, Sierra Space, Sierra Nevada Corporation, Boeing, Nvidia, Blue Origin, Leidos, Teledyne FLIR, Amentum).** 🎯 Rocket Lab Flight Software Intern Summer 2027 (Long Beach CA); 🎯 Northrop Grumman 2027 Software Engineer Intern (Chantilly VA). No exclusions.
+> **2026-12-11, scanner cron run 2, 1 role added. Full coverage, no errors.** 🎯 GE Aerospace Research 2027 Internship: Power Controls & Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Algorithm Engineering Intern 2027 (Warsaw, Poland — non-US) and Nvidia Segment Sales Intern, NVIDIA Cloud Partner Summer 2027 (Santa Clara — sales, non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
