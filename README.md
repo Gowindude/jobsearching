@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-10
-Open verified 2027 roles: 1066
+Open verified 2027 roles: 1071
 
 ---
 
@@ -503,6 +503,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Digital Engineer Intern - Manhattan Beach CA | Manhattan Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534418) |
 | Northrop Grumman 🔥 🆕 | 2027 Electromechanical Engineer Intern - Manhattan Beach CA | Manhattan Beach, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534635) |
 | GDIT 🔥 🎯 | Summer 2027 Software Development Internship | Falls Church, VA | 🇺🇸 | 2026-09-15 | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228404) |
+| GDIT 🔥 🎯 🆕 | 2027 Summer Intern - Defense Agencies (AI/ML) | Falls Church, VA | 🇺🇸 | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
+| GDIT 🔥 🎯 🆕 | Summer 2027 Cloud Services Internship | Chantilly, VA | 🇺🇸 | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1) |
 | Northrop Grumman 🔥 | 2027 Industrial Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | 2026-09-15 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074304420) |
 | Northrop Grumman 🔥 | 2027 Electrical Engineering Intern - Chandler AZ | Chandler, AZ | 🇺🇸 | 2026-09-15 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074302382) |
 | Northrop Grumman 🔥 | 2027 Electrical Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | 2026-09-17 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074213868) |
@@ -1190,6 +1192,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-10, scanner cron run 2, 1 role added. PARTIAL COVERAGE (5 boards errored: Amentum, Teledyne FLIR, Blue Origin, Nvidia, The Aerospace Corporation).** 🎯 Draper Software Engineering Intern (Summer 2027) (Cambridge MA, real-time embedded, JR003218). Leidos FPGA Engineer Intern (Arlington VA) repost link updated (R-00197304 no longer listed, now R-00198750, titled "FGPA"; description says "Summer 2026", apparent typo). No exclusions.
 > **2026-12-10, scanner cron run 3, 2 roles added. PARTIAL COVERAGE (5 boards errored: Blue Origin, Nvidia, GE Aerospace, Leidos, GDIT).** Hermeus Avionics Manufacturing Engineering Intern - Spring 2027 (Atlanta GA) and Amentum Electrical/Imagery Test & Design Engineer Spring Intern (Huntsville AL, R0176177). Amentum Software Programmer Intern (Tullahoma TN) repost link updated (R0169775 no longer available, now R0177692). Excluded: Sierra Nevada Project Management Intern (Sparks NV, program/project management).
 > **2026-12-10, scanner cron run 4, 3 roles added. PARTIAL COVERAGE (11 boards errored: Booz Allen Hamilton, Sierra Space, Boeing, Blue Origin, GDIT, Leidos, The Aerospace Corporation, Nvidia, Amentum, Sierra Nevada Corporation, Draper Laboratory).** 🎯 Planet Labs Intern, Software Engineer - Enterprise AI (Summer 2027, San Francisco); 🎯 AeroVironment Software Quality Assurance Engineering Intern (Melbourne FL, req 9586); AeroVironment Mechanical Engineering Intern, Directed Energy (Albuquerque NM, req 9587). Excluded: Planet Labs Content Marketing, Finance & Accounting, and FP&A interns (non-technical); SpaceX "Summer 2027 Internship/Co-op" (8694573002, near-duplicate of the tracked Engineering Internship/Co-op, which is still live; same template with unfilled season placeholders).
+> **2026-12-10, scanner cron run 5, 5 roles added. Full coverage, no errors.** 🎯 GDIT 2027 Summer Intern - Defense Agencies (AI/ML) (Falls Church VA) and Summer 2027 Cloud Services Internship (Chantilly VA, cloud systems design/development); 🎯 Amentum Operations Systems Engineering, Systems Engineering MBSE Support, and Systems & Digital Engineering Support Spring Interns (Huntsville AL). Excluded: Booz Allen 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0255053) as near-duplicate of tracked R0254672.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1375,6 +1378,9 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🆕 | Spring 2027 Internship - Cybersecurity | Houston, TX | 🇺🇸 | 2026-12-01 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150) |
 | Amentum 🔥 🆕 | Intern - Digital & Logic Design Engineer Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-08 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459) |
 | Amentum 🔥 🆕 | Intern - Electrical/Imagery Test & Design Engineer Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Electrical-Imagery-Test---Design-Engineer-Spring-Intern_R0176177) |
+| Amentum 🔥 🎯 🆕 | Intern - Operations Systems Engineering Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Operations-Systems-Engineering-Spring-Intern_R0177659) |
+| Amentum 🔥 🎯 🆕 | Intern - Systems Engineering MBSE Support Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Systems-Engineering-MBSE-Support-Spring-Intern_R0177653) |
+| Amentum 🔥 🎯 🆕 | Systems & Digital Engineering Support Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Systems---Digital-Engineering-Support-Spring-Intern_R0177638) |
 | Northrop Grumman 🔥 🎯 | 2027 Spring Co-op Cyber Software Engineer Intern - Cincinnati OH | Cincinnati, OH | 🇺🇸 | 2026-09-13 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074236827) |
 | GE Aerospace 🔥 | Technical Coop – 2 Year Technical Associates Degree programs – Spring 2027 | Evendale, OH (+1 other site) | 🇺🇸 | 2026-09-11 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Technical-Coop---2-Year-Technical-Associates-Degree-programs---Spring-2027_R5036325-2) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer (Spring 2027) | Greenville, TX | 🇺🇸 | Unknown | [Apply](https://careers.l3harris.com/en/job/greenville/intern-software-engineer-spring-2027/4832/99372978528) |
