@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-10
-Open verified 2027 roles: 1071
+Last updated: 2026-12-11
+Open verified 2027 roles: 1073
 
 ---
 
@@ -183,6 +183,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Rocket Lab 🔥 🎯 | Avionics Engineering Intern Summer 2027 | Long Beach, CA | 🇺🇸 | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7989733003) |
 | Rocket Lab 🔥 🎯 | HITL Engineering Intern Summer 2027 | Long Beach, CA | 🇺🇸 | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990268003) |
 | Rocket Lab 🔥 🎯 | Test Engineering Intern - Avionics Summer 2027 | Long Beach, CA | 🇺🇸 | 2026-09-10 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987159003) |
+| Rocket Lab 🔥 🎯 🆕 | Flight Software Intern Summer 2027 | Long Beach, CA | 🇺🇸 | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | Rocket Lab 🔥 | Electrical Engineering Intern Summer 2027 | Long Beach, CA | 🇺🇸 | 2026-09-10 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
 | Rocket Lab 🔥 | Electrical Engineering Intern Summer 2027 | Pasadena, CA | 🇺🇸 | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
 | Rocket Lab 🔥 🎯 | Systems Engineering Intern Summer 2027 | Chantilly, VA | 🇺🇸 | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
@@ -445,6 +446,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🎯 | 2027 Guidance Navigation and Control Intern | Dulles, VA | 🇺🇸 | 2026-08-18 | [Apply](https://jobs.northropgrumman.com/careers/job/1340073702822) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Systems Engineering Intern - Graduate Level - Plymouth MN | Plymouth, MN | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075294625) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineering Intern - Colorado Springs CO | Colorado Springs, CO | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075526485) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineer Intern - Chantilly VA | Chantilly, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075838261) |
 | Northrop Grumman 🔥 🆕 | 2027 Intern - Human Factors Engineering | Melbourne, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075371195) |
 | Northrop Grumman 🔥 🆕 | 2027 Engineering Intern - Warner Robins GA | Warner Robins, GA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075354773) |
 | Northrop Grumman 🔥 🆕 | 2027 Engineering Intern - Radford VA | Radford, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075651422) |
@@ -1193,6 +1195,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-10, scanner cron run 3, 2 roles added. PARTIAL COVERAGE (5 boards errored: Blue Origin, Nvidia, GE Aerospace, Leidos, GDIT).** Hermeus Avionics Manufacturing Engineering Intern - Spring 2027 (Atlanta GA) and Amentum Electrical/Imagery Test & Design Engineer Spring Intern (Huntsville AL, R0176177). Amentum Software Programmer Intern (Tullahoma TN) repost link updated (R0169775 no longer available, now R0177692). Excluded: Sierra Nevada Project Management Intern (Sparks NV, program/project management).
 > **2026-12-10, scanner cron run 4, 3 roles added. PARTIAL COVERAGE (11 boards errored: Booz Allen Hamilton, Sierra Space, Boeing, Blue Origin, GDIT, Leidos, The Aerospace Corporation, Nvidia, Amentum, Sierra Nevada Corporation, Draper Laboratory).** 🎯 Planet Labs Intern, Software Engineer - Enterprise AI (Summer 2027, San Francisco); 🎯 AeroVironment Software Quality Assurance Engineering Intern (Melbourne FL, req 9586); AeroVironment Mechanical Engineering Intern, Directed Energy (Albuquerque NM, req 9587). Excluded: Planet Labs Content Marketing, Finance & Accounting, and FP&A interns (non-technical); SpaceX "Summer 2027 Internship/Co-op" (8694573002, near-duplicate of the tracked Engineering Internship/Co-op, which is still live; same template with unfilled season placeholders).
 > **2026-12-10, scanner cron run 5, 5 roles added. Full coverage, no errors.** 🎯 GDIT 2027 Summer Intern - Defense Agencies (AI/ML) (Falls Church VA) and Summer 2027 Cloud Services Internship (Chantilly VA, cloud systems design/development); 🎯 Amentum Operations Systems Engineering, Systems Engineering MBSE Support, and Systems & Digital Engineering Support Spring Interns (Huntsville AL). Excluded: Booz Allen 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0255053) as near-duplicate of tracked R0254672.
+> **2026-12-11, scanner cron run, 2 roles added. PARTIAL COVERAGE (14 boards errored: The Aerospace Corporation, AeroVironment, Draper Laboratory, GE Aerospace, Booz Allen Hamilton, GDIT, Sierra Space, Sierra Nevada Corporation, Boeing, Nvidia, Blue Origin, Leidos, Teledyne FLIR, Amentum).** 🎯 Rocket Lab Flight Software Intern Summer 2027 (Long Beach CA); 🎯 Northrop Grumman 2027 Software Engineer Intern (Chantilly VA). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

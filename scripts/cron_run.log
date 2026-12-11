@@ -3810,3 +3810,138 @@ The scan was incomplete: 7 job boards failed to fetch, and the boards that respo
 All seven returned "HTTP all queries failed". I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't change the tracker, commit or push.
 [2026-12-09 23:07:02] finished with exit code 0
 [2026-12-10 01:07:02] starting scan run
+The scan is finished: I excluded the one new posting, then committed and pushed the scanner state (`156efb2`). No email was needed.
+[2026-12-10 01:07:02] finished with exit code 0
+[2026-12-10 03:07:02] starting scan run
+**The partial-coverage warning email to govindutaran@gmail.com could not be confirmed as sent.** Both attempts failed with a dropped connection (`ECONNRESET`). I couldn't check Sent mail because that search needs an approval that isn't available in this unattended run. Check your inbox or Sent folder: there could be zero, one or two copies. I didn't try a third time.
+
+**Scan result (2026-12-10, 08:07 UTC):**
+- **New findings:** none from the boards that responded.
+- **Failed boards (4):** Boeing, Sierra Space, Sierra Nevada Corporation and Amentum (all queries failed). This run doesn't show whether they have new postings.
+- **Changes:** I didn't edit the README, commit or push, and I sent no findings digest.
+[2026-12-10 03:07:02] finished with exit code 0
+[2026-12-10 05:07:01] starting scan run
+The scan found no new postings, but coverage was partial: every Blue Origin query failed, so I can't say whether Blue Origin has anything new.
+
+I emailed the partial coverage warning to govindutaran@gmail.com only. I didn't change the README, commit or push.
+[2026-12-10 05:07:01] finished with exit code 0
+[2026-12-10 10:30:41] starting scan run
+The scan found no new postings, but coverage was only partial: 10 boards failed with "HTTP all queries failed". That means new roles on those boards could have been missed.
+
+**Failed boards:** Nvidia, Boeing, Blue Origin, Amentum, Teledyne FLIR, Leidos, Sierra Space, The Aerospace Corporation, Sierra Nevada Corporation and GDIT.
+
+I sent the partial-coverage warning email to govindutaran@gmail.com only. I didn't change the README, commit or push. `scripts/cron_run.log` already showed as modified when the session started, and I left it alone.
+[2026-12-10 10:30:41] finished with exit code 0
+[2026-12-10 11:07:02] starting scan run
+I added 1 role, but coverage was partial: Amentum, Teledyne FLIR, Blue Origin, Nvidia and The Aerospace Corporation all failed to fetch.
+
+- **Added:** Draper Software Engineering Intern (Summer 2027), Cambridge, MA. The open-role count is now 1061.
+- **Link updated, not counted as new:** the Leidos FPGA Engineer Intern in Arlington was reposted as R-00198750. The new posting says "Summer 2026", which looks like a typo, so check the term before applying.
+- **Commit:** `7690683`, pushed to `origin/main`.
+- **Emails:** the digest went to both addresses in `scripts/email_recipients.txt`, and the coverage warning went only to govindutaran@gmail.com.
+[2026-12-10 11:07:02] finished with exit code 0
+[2026-12-10 13:16:55] starting scan run
+I added 2 Spring 2027 roles to the tracker, but the scan was incomplete because 5 job boards failed to fetch: **Blue Origin, Nvidia, GE Aerospace, Leidos and GDIT**.
+
+**Added:**
+- Hermeus: Avionics Manufacturing Engineering Intern, Spring 2027 (Atlanta, GA)
+- Amentum: Electrical/Imagery Test & Design Engineer Spring Intern (Huntsville, AL)
+
+**Other changes:**
+- **Updated link:** Amentum reposted its Software Programmer Intern in Tullahoma under a new req (R0177692), and the old one is no longer available. I didn't count it as a new role.
+- **Excluded:** Sierra Nevada's Project Management Intern, as program/project management.
+
+The open-role count is now 1063. I committed and pushed to main (`cbe26ad`). The 2-role digest went to both addresses on the recipient list, and the partial-coverage warning went only to govindutaran@gmail.com.
+[2026-12-10 13:16:55] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-10 21:47:26] starting scan run
+**Neither email was sent.** No Gmail send tool was available in this session, so the digest and the coverage warning are below for you to send by hand. These roles are now marked as seen, so later runs won't announce them again. Check that the Gmail connector is connected before the next run.
+
+I added 3 roles, then committed and pushed to `main` (`1e59b03`). The open-role count is now 1066.
+
+**Added**
+- Planet Labs: Software Engineer Intern, Enterprise AI (San Francisco)
+- AeroVironment: Software Quality Assurance Engineering Intern (Melbourne, FL)
+- AeroVironment: Mechanical Engineering Intern, Directed Energy (Albuquerque, NM)
+
+**Excluded**
+- **Planet Labs:** the content marketing, finance and accounting, and financial planning internships are non-technical.
+- **SpaceX "Summer 2027 Internship/Co-op":** it repeats the engineering internship already listed, which is still live. The new posting still has unfilled `[SEASON YEAR]` placeholders.
+
+**Coverage was partial:** 11 boards failed, more than the 3 to 5 in the other partial runs I looked at today and yesterday, so there may be new roles this scan missed.
+
+---
+
+**Email 1**
+
+To: govindutaran@gmail.com, kiarasaldanha23@gmail.com
+Subject: New internships found ΓÇö 3 roles
+
+```
+Software Engineering
+
+- Planet Labs ΓÇö Intern, Software Engineer - Enterprise AI ΓÇö San Francisco, CA ΓÇö https://job-boards.greenhouse.io/planetlabs/jobs/8448489
+- AeroVironment ΓÇö Software Quality Assurance Engineering Intern ΓÇö Melbourne, FL ΓÇö https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586
+
+Mechanical / Structures
+
+- AeroVironment ΓÇö Mechanical Engineering Intern, Directed Energy ΓÇö Albuquerque, NM ΓÇö https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern_9587
+
+Note: coverage was partial on this run (11 job boards failed to load), so this list may be incomplete.
+```
+
+**Email 2**
+
+To: govindutaran@gmail.com only
+Subject: Intern scanner: partial coverage warning
+
+```
+11 job boards failed to load on the latest scan (every query failed):
+
+- Booz Allen Hamilton
+- Sierra Space
+- Boeing
+- Blue Origin
+- GDIT
+- Leidos
+- The Aerospace Corporation
+- Nvidia
+- Amentum
+- Sierra Nevada Corporation
+- Draper Laboratory
+
+New postings on these boards may have been missed. The 3 roles found on other boards were added to the tracker, committed and pushed.
+```
+[2026-12-10 21:47:26] finished with exit code 0
+[2026-12-10 23:07:02] starting scan run
+I added 5 new roles to the tracker, pushed the commit to `main` and emailed the digest to both addresses in the recipients file. All job boards responded to the scan, and the open-role count is now 1071.
+
+**Added**
+- **Amentum, Huntsville AL (Spring):**
+  - Operations Systems Engineering Intern
+  - Systems Engineering MBSE Support Intern
+  - Systems & Digital Engineering Support Intern
+- **GDIT (Summer 2027):**
+  - Defense Agencies AI/ML Intern, Falls Church VA
+  - Cloud Services Internship, Chantilly VA
+
+**Excluded**
+- **Booz Allen Summer Games Systems Engineer Intern, Ft. Walton Beach (R0255053):** it has the same title and location as the req added on 2026-12-09 (R0254672). I couldn't check whether the older one is still open, so its link is unchanged. If that link is dead, R0255053 is the replacement.
+
+Some job-detail requests were rate-limited, so I added the Operations Systems Engineering and AI/ML roles based on their titles and listing data, without reading the full descriptions.
+[2026-12-10 23:07:02] finished with exit code 0
+[2026-12-11 01:07:01] starting scan run
+The scan was only partial: 7 job boards failed to fetch. The boards that did load had no new postings.
+
+**Failed boards:** Booz Allen Hamilton, Boeing, Sierra Space, AeroVironment, Teledyne FLIR, Sierra Nevada Corporation and Amentum.
+
+I emailed the partial-coverage warning to govindutaran@gmail.com. I didn't change the README, commit or push, and sent no findings digest. There may still be new postings on the failed boards.
+[2026-12-11 01:07:01] finished with exit code 0
+[2026-12-11 03:07:04] starting scan run
+The scan added no roles, and 7 job boards failed, so it doesn't count as a reliable "nothing new" for those boards.
+
+- **Failed boards:** GDIT, Leidos, The Aerospace Corporation, Draper Laboratory, Blue Origin, Nvidia and GE Aerospace.
+- **Only new posting:** Booz Allen's Summer 2027 Quantum Computing Research Intern in Washington, DC (R0254831). I left it out because it duplicates R0254832, which is already in `README.md` and still open.
+- **Email:** I sent the partial-coverage warning to govindutaran@gmail.com only. No findings digest went out.
+- **Git:** nothing was committed or pushed. `scripts/.intern_seen.json` and `scripts/cron_run.log` are still modified locally.
+[2026-12-11 03:07:04] finished with exit code 0
+[2026-12-11 12:59:22] starting scan run
