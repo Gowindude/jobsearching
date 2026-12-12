@@ -3945,3 +3945,27 @@ The scan added no roles, and 7 job boards failed, so it doesn't count as a relia
 - **Git:** nothing was committed or pushed. `scripts/.intern_seen.json` and `scripts/cron_run.log` are still modified locally.
 [2026-12-11 03:07:04] finished with exit code 0
 [2026-12-11 12:59:22] starting scan run
+The scan found 2 new roles, and I added both to the README. Coverage was partial: 14 boards failed to fetch, so other new postings may be missing.
+
+- **Added:**
+  - Rocket Lab Flight Software Intern Summer 2027, Long Beach, CA.
+  - Northrop Grumman 2027 Software Engineer Intern, Chantilly, VA.
+- **README:** The "Open verified 2027 roles" count is now 1073 and "Last updated" is 2026-12-11. I also added a changelog bullet.
+- **Pushed:** The commit (`2c5b399`) is on origin/main. Its message and the changelog both note the partial coverage.
+- **Findings email:** Sent to both addresses in `scripts/email_recipients.txt`, as plain text with no HTML tags.
+- **Warning email:** Sent to govindutaran@gmail.com only. It lists the failed boards: Aerospace Corp, AeroVironment, Draper, GE Aerospace, Booz Allen, GDIT, Sierra Space, Sierra Nevada, Boeing, Nvidia, Blue Origin, Leidos, Teledyne FLIR and Amentum.
+
+I excluded nothing this run.
+[2026-12-11 12:59:22] finished with exit code 0
+[2026-12-11 13:07:02] starting scan run
+The scan found three new postings, and I added one to the tracker: GE Aerospace Research's 2027 Internship: Power Controls & Systems in Niskayuna, NY. I pushed the commit to origin/main and emailed the role to govindutaran@gmail.com and kiarasaldanha23@gmail.com. The scan had full coverage with no errors.
+
+I left out the other two:
+- **Nvidia Deep Learning Algorithm Engineering Intern 2027:** the listing is in Warsaw, Poland, so it's non-US.
+- **Nvidia Segment Sales Intern, NVIDIA Cloud Partner Summer 2027:** a sales role, so non-technical.
+
+In `README.md` I updated the open-roles count (1073 to 1074) and added a changelog bullet. The new row has the ≡ƒÄ» tag, since I counted a controls and systems role as a systems-engineering fit. Its date column reads "Posted Today", matching the neighbouring GE Niskayuna rows.
+
+The email subject reads "New internships found ΓÇö 1 roles" because the template doesn't handle the singular. `scripts/cron_run.log` is still modified and uncommitted.
+[2026-12-11 13:07:02] finished with exit code 0
+[2026-12-11 15:10:36] starting scan run
