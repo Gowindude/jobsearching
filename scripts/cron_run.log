@@ -3969,3 +3969,39 @@ In `README.md` I updated the open-roles count (1073 to 1074) and added a changel
 The email subject reads "New internships found ΓÇö 1 roles" because the template doesn't handle the singular. `scripts/cron_run.log` is still modified and uncommitted.
 [2026-12-11 13:07:02] finished with exit code 0
 [2026-12-11 15:10:36] starting scan run
+The scan found 3 qualifying roles. I added them to the README and pushed the commit, but I couldn't send either email because no Gmail send tool is available in this session.
+
+**Added** (the README count is now 1077):
+- **Planet Labs:** Intern, Space Operations - Collection Planning, San Francisco, CA. This is a Summer 2027 role.
+- **Leidos:** Software Engineering Intern, Huntsville, AL. This is a Summer 2027 counter-UAS role.
+- **Northrop Grumman:** 2027 Intern Software Engineer, Melbourne, FL. It's a new requisition, separate from the existing Melbourne row.
+
+**Excluded:**
+- Planet Labs Finance & Accounting Intern, as non-technical.
+- Four Leidos Business Systems AI Interns, as business/IT roles.
+- Nvidia AI Engineering Intern in Ho Chi Minh City, as non-US.
+
+**Partial coverage:** five boards failed to fetch: Draper, AeroVironment, Amentum, Boeing and Sierra Nevada. I committed the new findings anyway, as the instructions allow, and noted the failures in the commit message and changelog. The commit is `ac243ee`, pushed to origin/main.
+
+**Emails not sent:**
+- **Digest:** it should go to the two addresses in `scripts/email_recipients.txt` (govindutaran@gmail.com and kiarasaldanha23@gmail.com), subject "New internships found ΓÇô 3 roles".
+- **Partial-coverage warning:** it should go to govindutaran@gmail.com only.
+
+Nobody has been notified yet. Gmail needs to be connected in this unattended environment for the emails to go out.
+[2026-12-11 15:10:36] finished with exit code 0
+[2026-12-11 19:25:09] starting scan run
+The scan found no new postings, but the Sierra Nevada Corporation board failed ("HTTP all queries failed"), so I don't trust the empty result.
+
+I emailed the partial-coverage warning to govindutaran@gmail.com. I made no commit or push, and I sent no findings digest because there were no findings to report.
+[2026-12-11 19:25:09] finished with exit code 0
+[2026-12-11 21:47:55] starting scan run
+The scan had partial coverage, so I sent the warning email to govindutaran@gmail.com and did not commit or push anything.
+
+- **Failed boards:** 10 boards errored with "HTTP all queries failed": Booz Allen, Boeing, AeroVironment, GE Aerospace, Draper, Teledyne FLIR, Amentum, GDIT, Sierra Space and Sierra Nevada. The warning email lists all of them. I made a typo in the email: it spells AeroVironment as "AeroVillronment".
+- **New finding:** Northrop Grumman's 2027 Contract Administration Intern in Oklahoma City, OK. I excluded it as non-technical (business ops), so the README is unchanged.
+- **Findings email:** No findings email went out, because no roles were added.
+[2026-12-11 21:47:55] finished with exit code 0
+[2026-12-11 23:07:03] starting scan run
+The scan found nothing new. `newFindings` and `errors` are both empty, so I made no changes, commits or emails.
+[2026-12-11 23:07:03] finished with exit code 0
+[2026-12-12 01:07:07] starting scan run
