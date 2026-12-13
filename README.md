@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-11
-Open verified 2027 roles: 1077
+Last updated: 2026-12-13
+Open verified 2027 roles: 1078
 
 ---
 
@@ -455,6 +455,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Salt Lake City UT | Salt Lake City, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075352744) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Baltimore MD | Baltimore, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367729) |
 | Northrop Grumman 🔥 🆕 | 2027 Industrial Engineer Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367951) |
+| Northrop Grumman 🔥 🆕 | 2027 H/W Mechanical Engineering Intern – Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075739124) |
 | Northrop Grumman 🔥 🆕 | 2027 Intern Test & Evaluation Oklahoma City (Part-Time) | Oklahoma City, OK | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075522150) |
 | Northrop Grumman 🔥 🆕 | 2027 Thermal Engineer Intern - Azusa CA | Azusa, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075399057) |
 | Northrop Grumman 🔥 🆕 | 2027 Software Test Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075453615) |
@@ -1201,6 +1202,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-10, scanner cron run 5, 5 roles added. Full coverage, no errors.** 🎯 GDIT 2027 Summer Intern - Defense Agencies (AI/ML) (Falls Church VA) and Summer 2027 Cloud Services Internship (Chantilly VA, cloud systems design/development); 🎯 Amentum Operations Systems Engineering, Systems Engineering MBSE Support, and Systems & Digital Engineering Support Spring Interns (Huntsville AL). Excluded: Booz Allen 2027 Summer Games Systems Engineer Intern (Ft. Walton Beach FL, R0255053) as near-duplicate of tracked R0254672.
 > **2026-12-11, scanner cron run, 2 roles added. PARTIAL COVERAGE (14 boards errored: The Aerospace Corporation, AeroVironment, Draper Laboratory, GE Aerospace, Booz Allen Hamilton, GDIT, Sierra Space, Sierra Nevada Corporation, Boeing, Nvidia, Blue Origin, Leidos, Teledyne FLIR, Amentum).** 🎯 Rocket Lab Flight Software Intern Summer 2027 (Long Beach CA); 🎯 Northrop Grumman 2027 Software Engineer Intern (Chantilly VA). No exclusions.
 > **2026-12-11, scanner cron run 2, 1 role added. Full coverage, no errors.** 🎯 GE Aerospace Research 2027 Internship: Power Controls & Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Algorithm Engineering Intern 2027 (Warsaw, Poland — non-US) and Nvidia Segment Sales Intern, NVIDIA Cloud Partner Summer 2027 (Santa Clara — sales, non-technical).
+> **2026-12-13, scanner cron run, 1 role added. PARTIAL COVERAGE (4 boards errored: Nvidia, Draper Laboratory, The Aerospace Corporation, GE Aerospace).** Northrop Grumman 2027 H/W Mechanical Engineering Intern (Apopka FL). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
