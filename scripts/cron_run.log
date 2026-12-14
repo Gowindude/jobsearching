@@ -4192,3 +4192,31 @@ I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't 
 All seven also appear in at least one partial-coverage note in the Dec 11 commit messages. If they keep failing, the scanner's queries for those boards are worth checking.
 [2026-12-13 17:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-13 19:07:08] starting scan run
+I added one new role, pushed it to `origin/main` (commit `7d7e706`), and emailed govindutaran@gmail.com and kiarasaldanha23@gmail.com.
+
+- **Role added:** Northrop Grumman, [2027 H/W Electronics Engineering Intern, Apopka FL](https://jobs.northropgrumman.com/careers/job/1340075740344). It's in the README next to the matching H/W Mechanical role, and the open-role count is now 1079.
+- **Coverage:** all boards fetched without errors, so no partial-coverage warning was needed.
+- **Exclusions:** none.
+[2026-12-13 19:07:08] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 21:07:04] starting scan run
+[2026-12-13 21:07:04] finished with exit code 1
+[2026-12-13 23:07:03] starting scan run
+[2026-12-13 23:07:03] finished with exit code 1
+[2026-12-14 01:07:03] starting scan run
+The scan found no roles to add, and coverage was partial because four boards failed: AeroVironment, Boeing, Sierra Nevada Corporation and Booz Allen Hamilton.
+
+The only new posting was GE Aerospace's "Internship - Facilities Management" in Subang. I excluded it because it is outside the US and isn't a technical role.
+
+I sent the partial-coverage warning to govindutaran@gmail.com only. I didn't change the README, commit or push.
+[2026-12-14 01:07:03] finished with exit code 0
+[2026-12-14 03:07:05] starting scan run
+The scan found no new postings, but coverage was incomplete, so that result isn't reliable. I emailed the partial-coverage warning to govindutaran@gmail.com only, and didn't commit or push anything.
+
+| Run | Boards that failed |
+|---|---|
+| First | AeroVironment, Sierra Nevada Corporation, Teledyne FLIR, Sierra Space |
+| Immediate retry | Those four, plus Blue Origin, Amentum, Nvidia, GE Aerospace, Booz Allen Hamilton, GDIT, The Aerospace Corporation, Draper Laboratory and Boeing |
+
+The first four failed both times. The extra failures on the retry may be rate limiting from running the scan twice in a row, but the script only reports "all queries failed", so I couldn't confirm that.
+[2026-12-14 03:07:05] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-14 05:07:06] starting scan run

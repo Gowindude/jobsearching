@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-13
-Open verified 2027 roles: 1079
+Last updated: 2026-12-14
+Open verified 2027 roles: 1080
 
 ---
 
@@ -457,6 +457,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Industrial Engineer Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367951) |
 | Northrop Grumman 🔥 🆕 | 2027 H/W Mechanical Engineering Intern – Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075739124) |
 | Northrop Grumman 🔥 🆕 | 2027 H/W Electronics Engineering Intern – Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075740344) |
+| Northrop Grumman 🔥 🆕 | 2027 Facilities Industrial Engineer Intern - Baltimore MD | Baltimore, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075745369) |
 | Northrop Grumman 🔥 🆕 | 2027 Intern Test & Evaluation Oklahoma City (Part-Time) | Oklahoma City, OK | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075522150) |
 | Northrop Grumman 🔥 🆕 | 2027 Thermal Engineer Intern - Azusa CA | Azusa, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075399057) |
 | Northrop Grumman 🔥 🆕 | 2027 Software Test Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075453615) |
@@ -1205,6 +1206,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-11, scanner cron run 2, 1 role added. Full coverage, no errors.** 🎯 GE Aerospace Research 2027 Internship: Power Controls & Systems (Niskayuna NY, posted same day). Excluded: Nvidia Deep Learning Algorithm Engineering Intern 2027 (Warsaw, Poland — non-US) and Nvidia Segment Sales Intern, NVIDIA Cloud Partner Summer 2027 (Santa Clara — sales, non-technical).
 > **2026-12-13, scanner cron run, 1 role added. PARTIAL COVERAGE (4 boards errored: Nvidia, Draper Laboratory, The Aerospace Corporation, GE Aerospace).** Northrop Grumman 2027 H/W Mechanical Engineering Intern (Apopka FL). No exclusions.
 > **2026-12-13, scanner cron run 2, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 H/W Electronics Engineering Intern (Apopka FL). No exclusions.
+> **2026-12-14, scanner cron run, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Facilities Industrial Engineer Intern (Baltimore MD). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
