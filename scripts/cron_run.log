@@ -4122,3 +4122,73 @@ Recent commit messages show many of these boards also failing on 2026-12-11, so 
 `scripts/cron_run.log` shows as modified, as it did before the scan, and I left it uncommitted.
 [2026-12-13 01:07:06] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-13 03:52:02] starting scan run
+I added 1 role this run, committed it (`31a825e`) and pushed it to `main`. The scan was only partial: Nvidia, Draper Laboratory, The Aerospace Corporation and GE Aerospace all failed to fetch, so new postings there may have been missed.
+
+**Added:** Northrop Grumman, 2027 H/W Mechanical Engineering Intern, Apopka, FL ([apply](https://jobs.northropgrumman.com/careers/job/1340075739124)). It's in the Summer 2027 Primes & OEMs table. I also updated the open-role count to 1078, the date and the changelog. Nothing was excluded.
+
+**Emails sent:**
+- The new-role digest went to both addresses in `scripts/email_recipients.txt`.
+- The partial-coverage warning went to govindutaran@gmail.com only.
+[2026-12-13 03:52:02] finished with exit code 0
+[2026-12-13 05:07:06] starting scan run
+The scan found no new postings and no boards failed (checked 2026-12-13 10:07 UTC), so I made no README changes, commit, push or emails.
+[2026-12-13 05:07:06] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 07:07:07] starting scan run
+The scan found no new postings, but six job boards failed with "HTTP all queries failed", so that result is incomplete:
+
+- Sierra Space
+- Boeing
+- Booz Allen Hamilton
+- Sierra Nevada Corporation
+- Amentum
+- Teledyne FLIR
+
+I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't commit or push anything, and left the existing change to `scripts/cron_run.log` as it was.
+[2026-12-13 07:07:07] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 09:07:05] starting scan run
+No roles were added this run, and coverage was partial, so I didn't commit or push.
+
+- **New postings:** there was one, Nvidia's [Technical Program Management Intern, Tools Automation and Agentic Workflows (Summer 2027, Santa Clara)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055). I left it out because program management counts as non-technical under the tracker's rules.
+- **Failed boards:** GDIT, Blue Origin, GE Aerospace, Sierra Space, Amentum, AeroVironment, Sierra Nevada and Teledyne FLIR failed on every query, and Northrop Grumman returned HTTP 429 (rate limited). Nothing can be concluded about new postings on these nine.
+- **Warning email:** I sent it to govindutaran@gmail.com only.
+
+I also didn't check the Desktop bridge for pending plans, since this was a scheduled scanner run rather than a bridge launch.
+[2026-12-13 09:07:05] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 11:07:05] starting scan run
+The scan found no new postings, but coverage was incomplete, so this isn't a confirmed "nothing new" result.
+
+7 boards failed with "HTTP all queries failed":
+- AeroVironment
+- Booz Allen Hamilton
+- Boeing
+- Teledyne FLIR
+- Sierra Space
+- Sierra Nevada Corporation
+- Amentum
+
+I sent the partial-coverage warning to govindutaran@gmail.com only. I didn't edit the README, commit or push. `scripts/.intern_seen.json` and `scripts/cron_run.log` still show uncommitted changes, as they did when the session started.
+[2026-12-13 11:07:05] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 13:07:07] starting scan run
+The scan found no new postings and no board errors, so I didn't change the README, send any email, or commit anything.
+[2026-12-13 13:07:07] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 15:07:06] starting scan run
+The scan found no new postings, and all boards fetched without errors, so I didn't send any email or commit anything.
+
+`scripts/.intern_seen.json` and `scripts/cron_run.log` show as modified in the working tree. They were already modified when this session started, and I left them as they are.
+[2026-12-13 15:07:06] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 17:07:04] starting scan run
+The scan found no new postings, but 7 boards failed with "HTTP all queries failed", so I can't say there's nothing new at these companies:
+
+- Sierra Nevada Corporation
+- Boeing
+- Booz Allen Hamilton
+- Sierra Space
+- AeroVironment
+- Teledyne FLIR
+- Amentum
+
+I emailed the partial-coverage warning to govindutaran@gmail.com only. I didn't edit the README, commit or push.
+
+All seven also appear in at least one partial-coverage note in the Dec 11 commit messages. If they keep failing, the scanner's queries for those boards are worth checking.
+[2026-12-13 17:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-13 19:07:08] starting scan run
