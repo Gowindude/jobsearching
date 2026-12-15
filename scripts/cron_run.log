@@ -4321,3 +4321,12 @@ I also updated the open-roles count to 1087, set "Last updated" to 2026-12-15, a
 - **Warning:** to govindutaran@gmail.com only, subject "Intern scanner: partial coverage warning", naming the four failed boards.
 [2026-12-15 10:35:17] finished with exit code 0
 [2026-12-15 11:07:03] starting scan run
+The scan found two new postings, and I added one to the README. I committed and pushed that change (`1c95c9d`) and emailed the digest.
+
+- **Added:** Northrop Grumman 2027 Mechanical or Facilities Engineering Intern in Commerce, CA. It's in the Northrop section of the README tables, and the open-roles count went from 1087 to 1088.
+- **Excluded:** GE Aerospace Sr Industrial Cooperation and Offset Director, APAC, in Seoul. It's non-US, non-technical, and not an internship.
+- **Coverage:** every board was fetched, so the `errors` array was empty and no partial-coverage warning was needed.
+- **Changelog:** I added one bullet to the README changelog in the usual terse style.
+- **Email:** the digest went to `govindutaran@gmail.com` and `kiarasaldanha23@gmail.com` as plain text, under a single "Mechanical / Structures" section. The subject line reads "1 roles" because the template is "<N> roles".
+[2026-12-15 11:07:03] finished with exit code 0
+[2026-12-15 13:07:03] starting scan run
