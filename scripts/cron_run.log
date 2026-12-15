@@ -4272,3 +4272,18 @@ I added 3 new internships to `README.md` (count is now 1083), pushed to `main` a
 - **Warning:** sent to govindutaran@gmail.com only.
 [2026-12-14 19:32:28] finished with exit code 0
 [2026-12-14 21:44:08] starting scan run
+The scan found 2 new Leidos roles, and I added both to the README, pushed the commit (`da8a67d`) and emailed them out. Coverage was partial because all queries for Nvidia and GDIT failed, so new postings there may have been missed.
+
+**Added (none excluded):**
+- **Missile Systems Engineer Intern**, Huntsville, AL: Summer 2027, tagged ≡ƒÄ», US citizenship required.
+- **Technician Intern** (design and drafting), Remote US: starts January 2027, so it's in the Spring table.
+
+The open-role count is now 1085.
+
+**Emails:**
+- The new-roles digest went to both addresses in `scripts/email_recipients.txt`.
+- The partial-coverage warning went to govindutaran@gmail.com only.
+
+**Dead links:** the two earlier Missile Systems Engineer reqs (R-00195265 and R-00198482) now return 404. I left their rows in the README and noted this in the changelog, so you may want to move them to Closed.
+[2026-12-14 21:44:08] finished with exit code 0
+[2026-12-14 23:07:04] starting scan run
