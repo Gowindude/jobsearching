@@ -4294,3 +4294,13 @@ The scan turned up one new posting, a GE Aerospace Human Resources (HR) Intern i
 - **Commit:** I committed the scanner state and run log as `50c6f4c`, following earlier zero-role runs, and pushed it to `origin/main`.
 [2026-12-14 23:07:04] finished with exit code 0
 [2026-12-15 01:07:03] starting scan run
+The scan found one new posting, and I excluded it, so no roles were added to the README. The posting was AeroVironment's Finance Intern in Simi Valley, CA, which is non-technical.
+
+The scan had no errors, so coverage was full. I committed the updated `scripts/.intern_seen.json` and `scripts/cron_run.log` and pushed to origin/main as `0ced179`. I didn't send an email, since no roles were added.
+[2026-12-15 01:07:03] finished with exit code 0
+[2026-12-15 03:07:03] starting scan run
+The scan returned no new findings, but 6 boards failed to fetch, so I can't treat that as a real "nothing new". The failed boards were Teledyne FLIR, Booz Allen Hamilton, Amentum, Sierra Nevada Corporation, AeroVironment and Sierra Space. Each reported "HTTP all queries failed".
+
+I emailed the partial-coverage warning to govindutaran@gmail.com only, listing those boards. I didn't commit or push anything, and I didn't send a findings digest.
+[2026-12-15 03:07:03] finished with exit code 0
+[2026-12-15 10:35:17] starting scan run

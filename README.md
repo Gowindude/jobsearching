@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-14
-Open verified 2027 roles: 1085
+Last updated: 2026-12-15
+Open verified 2027 roles: 1087
 
 ---
 
@@ -445,6 +445,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | RTX/Raytheon 🔥 🎯 | Systems Engineering Test Equipment Intern (Summer 2027) | El Segundo, CA | | Unknown | [Apply](https://careers.rtx.com/global/en/job/01867450/Systems-Engineering-Test-Equipment-Intern-Summer-2027) |
 | GD-OTS (General Dynamics) 🔥 | Intern, Technical Support | Springboro, OH | 🇺🇸 | 2026-07-28 | [Apply](https://careers-gd-ots.icims.com/jobs/36724/intern%2c-technical-support/job) |
 | Northrop Grumman 🔥 🎯 | 2027 Guidance Navigation and Control Intern | Dulles, VA | 🇺🇸 | 2026-08-18 | [Apply](https://jobs.northropgrumman.com/careers/job/1340073702822) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ | Gilbert, AZ | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075883399) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Systems Engineering Intern - Graduate Level - Plymouth MN | Plymouth, MN | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075294625) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineering Intern - Colorado Springs CO | Colorado Springs, CO | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075526485) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineer Intern - Chantilly VA | Chantilly, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075838261) |
@@ -469,6 +470,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Cybersecurity Intern - Linthicum MD | Linthicum Heights, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075531399) |
 | Northrop Grumman 🔥 🆕 | 2027 Electronics Engineer Intern - Azusa CA | Azusa, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534307) |
 | Northrop Grumman 🔥 🆕 | 2027 Electrical Engineer Intern - Gilbert AZ | Gilbert, AZ | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075534360) |
+| Northrop Grumman 🔥 🆕 | 2027 Electrical Engineer Intern - McClellan CA | McClellan Park, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074651919) |
 | Northrop Grumman 🔥 | 2027 Spring/Summer Chemistry Co-Op | Redondo Beach, CA | | 2026-08-19 | [Apply](https://jobs.northropgrumman.com/careers/job/1340073708103) |
 | Northrop Grumman 🔥 | 2027 Intern Software Engineer | Melbourne, FL | | Unknown | [Apply](https://jobs.northropgrumman.com/careers?domain=ngc.com&pid=1340073325729) |
 | Northrop Grumman 🔥 🎯 | 2027 Intern - Systems Engineering | Melbourne, FL | | 2026-08-24 | [Apply](https://jobs.northropgrumman.com/careers/job/1340073907032) |
@@ -1212,6 +1214,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-14, scanner cron run, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Facilities Industrial Engineer Intern (Baltimore MD). No exclusions.
 > **2026-12-14, scanner cron run 2, 3 roles added. PARTIAL COVERAGE (9 boards errored: Sierra Space, Teledyne FLIR, Amentum, SNC, Booz Allen Hamilton, Boeing, Blue Origin, AeroVironment, Leidos).** 🎯 Northrop Grumman 2027 Software Engineer Intern (Baltimore MD) and 2027 Cyber Systems Engineer Intern (Tampa FL); Pivotal Internship, Quality (Spring 2027, Palo Alto). Excluded: Anduril 2027 Operational Support Specialist Intern (Quincy MA; business/logistics degree, supply-chain work).
 > **2026-12-14, scanner cron run 3, 2 roles added. PARTIAL COVERAGE (2 boards errored: Nvidia, GDIT).** 🎯 Leidos Missile Systems Engineer Intern (Huntsville AL, 3rd req R-00199060, Summer 2027; the two earlier reqs R-00195265 and R-00198482 now return 404) and Leidos Technician Intern (Remote US, design/drafting, starts 2027-01-04). No exclusions.
+> **2026-12-15, scanner cron run, 2 roles added. PARTIAL COVERAGE (4 boards errored: Nvidia, GDIT, Leidos, GE Aerospace).** 🎯 Northrop Grumman 2027 Guidance Navigation Control Engineer Intern (Gilbert AZ) and 2027 Electrical Engineer Intern (McClellan CA). Excluded: Teledyne FLIR Industrial Engineer Intern REQ36803 (Grenoble, France) as non-US and non-technical-adjacent.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
