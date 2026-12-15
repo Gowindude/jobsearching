@@ -4287,3 +4287,10 @@ The open-role count is now 1085.
 **Dead links:** the two earlier Missile Systems Engineer reqs (R-00195265 and R-00198482) now return 404. I left their rows in the README and noted this in the changelog, so you may want to move them to Closed.
 [2026-12-14 21:44:08] finished with exit code 0
 [2026-12-14 23:07:04] starting scan run
+The scan turned up one new posting, a GE Aerospace Human Resources (HR) Intern in Subang. I left it out because it's both non-US and non-technical. No job boards returned errors, so coverage was complete.
+
+- **README:** unchanged, since no roles were added.
+- **Email:** none sent, since there was nothing to announce.
+- **Commit:** I committed the scanner state and run log as `50c6f4c`, following earlier zero-role runs, and pushed it to `origin/main`.
+[2026-12-14 23:07:04] finished with exit code 0
+[2026-12-15 01:07:03] starting scan run
