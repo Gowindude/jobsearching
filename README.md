@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-14
-Open verified 2027 roles: 1080
+Open verified 2027 roles: 1083
 
 ---
 
@@ -449,6 +449,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineering Intern - Colorado Springs CO | Colorado Springs, CO | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075526485) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineer Intern - Chantilly VA | Chantilly, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075838261) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Intern Software Engineer | Melbourne, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075847061) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Software Engineer Intern - Baltimore MD | Linthicum Heights, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075875693) |
 | Northrop Grumman 🔥 🆕 | 2027 Intern - Human Factors Engineering | Melbourne, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075371195) |
 | Northrop Grumman 🔥 🆕 | 2027 Engineering Intern - Warner Robins GA | Warner Robins, GA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075354773) |
 | Northrop Grumman 🔥 🆕 | 2027 Engineering Intern - Radford VA | Radford, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075651422) |
@@ -462,6 +463,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Thermal Engineer Intern - Azusa CA | Azusa, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075399057) |
 | Northrop Grumman 🔥 🆕 | 2027 Software Test Engineering Intern - Roy UT | Roy, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075453615) |
 | Northrop Grumman 🔥 🆕 | 2027 Cyber Systems Engineer Intern - Roy UT | Roy, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074169547) |
+| Northrop Grumman 🔥 🆕 | 2027 Cyber Systems Engineer Intern - Tampa FL | Tampa, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340074155387) |
 | Northrop Grumman 🔥 🆕 | 2027 Computer Systems Intern - Linthicum MD | Linthicum Heights, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075531373) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Computer Systems Intern | Falls Church, VA (+2 other sites) | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075548407) |
 | Northrop Grumman 🔥 🆕 | 2027 Cybersecurity Intern - Linthicum MD | Linthicum Heights, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075531399) |
@@ -1207,6 +1209,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-13, scanner cron run, 1 role added. PARTIAL COVERAGE (4 boards errored: Nvidia, Draper Laboratory, The Aerospace Corporation, GE Aerospace).** Northrop Grumman 2027 H/W Mechanical Engineering Intern (Apopka FL). No exclusions.
 > **2026-12-13, scanner cron run 2, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 H/W Electronics Engineering Intern (Apopka FL). No exclusions.
 > **2026-12-14, scanner cron run, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Facilities Industrial Engineer Intern (Baltimore MD). No exclusions.
+> **2026-12-14, scanner cron run 2, 3 roles added. PARTIAL COVERAGE (9 boards errored: Sierra Space, Teledyne FLIR, Amentum, SNC, Booz Allen Hamilton, Boeing, Blue Origin, AeroVironment, Leidos).** 🎯 Northrop Grumman 2027 Software Engineer Intern (Baltimore MD) and 2027 Cyber Systems Engineer Intern (Tampa FL); Pivotal Internship, Quality (Spring 2027, Palo Alto). Excluded: Anduril 2027 Operational Support Specialist Intern (Quincy MA; business/logistics degree, supply-chain work).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1419,6 +1422,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Freeform 🔥 | Process Engineering Intern (Spring 2027) | Los Angeles, CA | | 2026-10-05 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8013424003) |
 | 1X Technologies 🔥 | Internship - Manufacturing Engineering (starting January 2027) | San Carlos, CA | 🇺🇸 | 2026-09-14 | [Apply](https://jobs.ashbyhq.com/1x/d687b375-8136-4e6f-baa6-369b89366050) |
 | 1X Technologies 🔥 | Internship - CNC Machine Park | Hayward, CA | 🇺🇸 | 2026-09-18 | [Apply](https://jobs.ashbyhq.com/1x/ebc45d87-58d7-40d8-9e3d-5f3c8aa5eb48) |
+| Pivotal 🔥 🆕 | Internship, Quality (Spring 2027) | Palo Alto, CA | | 2026-12-14 | [Apply](https://jobs.lever.co/pivotal/29781cde-7907-45fa-91d2-5e48518ebfdd) |
 
 > Tesla postings title their term "Winter/Spring 2027" rather than a clean "Spring 2027" — treated as in-scope since Spring 2027 is an explicit option within that combined term, but flag this if a stricter reading is wanted later. Found 2026-08-16/20 via Google site-search + Claude in Chrome (direct site browse is Cloudflare-protected, needs `region=5` param or it redirects to Italy). The Optimus and Systems Architecture roles are 🎯 GNC/robotics-adjacent. Note the Powertrain role has a near-identical **Fall 2026** posting at the same Sparks, NV location under a different req — don't confuse the two. A "Vehicle Manufacturing Engineering" and a "Technical Program Manager, Vehicle" internship were reported by an earlier sweep but still couldn't be re-located with a confirmed URL — not added. Also spotted but unverified: Internship, Hardware Validation Engineer, Optimus (Winter/Spring 2027, Palo Alto).
 

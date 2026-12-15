@@ -4220,3 +4220,39 @@ The scan found no new postings, but coverage was incomplete, so that result isn'
 The first four failed both times. The extra failures on the retry may be rate limiting from running the scan twice in a row, but the script only reports "all queries failed", so I couldn't confirm that.
 [2026-12-14 03:07:05] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-14 05:07:06] starting scan run
+I added one new posting to the tracker, pushed it to main (commit `f181ff6`) and emailed the digest.
+
+- **Added:** Northrop Grumman, [2027 Facilities Industrial Engineer Intern, Baltimore MD](https://jobs.northropgrumman.com/careers/job/1340075745369). It's in the Summer 2027 Primes table without a ≡ƒÄ», and the posting date is unknown.
+- **Excluded:** nothing.
+- **Coverage:** the scan returned no board errors, so I sent no partial-coverage warning.
+- **Tracker:** the open-role count is now 1080.
+- **Email:** sent to both addresses in `scripts/email_recipients.txt`, with the subject "New internships found ΓÇö 1 roles".
+[2026-12-14 05:07:06] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-14 07:07:04] starting scan run
+The scan found no new postings, but coverage was partial, so that isn't a reliable "nothing new". I emailed the warning to govindutaran@gmail.com.
+
+I ran the scan twice. The retry still had 13 boards failing every query:
+
+- Sierra Nevada Corporation
+- AeroVironment
+- Booz Allen Hamilton
+- Draper Laboratory
+- Boeing
+- Teledyne FLIR
+- Amentum
+- Sierra Space
+- GE Aerospace
+- Leidos
+- GDIT
+- Blue Origin
+- The Aerospace Corporation (failed only on the retry)
+
+The script only reports "HTTP all queries failed", so I don't know the cause.
+
+I didn't edit the README, commit, push or send a findings email. `scripts/cron_run.log` was already modified before this run, and I left it as it was.
+[2026-12-14 07:07:04] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-14 09:09:25] starting scan run
+[2026-12-14 09:09:25] finished with exit code 1
+[2026-12-14 11:07:04] starting scan run
+[2026-12-14 11:07:04] finished with exit code 1
+[2026-12-14 19:32:28] starting scan run
