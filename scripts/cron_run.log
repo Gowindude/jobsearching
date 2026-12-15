@@ -4256,3 +4256,19 @@ I didn't edit the README, commit, push or send a findings email. `scripts/cron_r
 [2026-12-14 11:07:04] starting scan run
 [2026-12-14 11:07:04] finished with exit code 1
 [2026-12-14 19:32:28] starting scan run
+I added 3 new internships to `README.md` (count is now 1083), pushed to `main` and sent both emails. Coverage was partial, so there may be postings this run missed.
+
+**Added**
+- Northrop Grumman, 2027 Software Engineer Intern, Linthicum Heights, MD (titled "Baltimore MD")
+- Northrop Grumman, 2027 Cyber Systems Engineer Intern, Tampa, FL
+- Pivotal, Internship, Quality (Spring 2027), Palo Alto, CA
+
+**Excluded:** Anduril's 2027 Operational Support Specialist Intern. It asks for a business or logistics degree, and the work is inventory and supply chain.
+
+**Boards that failed:** Sierra Space, Teledyne FLIR, Amentum, Sierra Nevada Corporation, Booz Allen Hamilton, Boeing, Blue Origin, AeroVironment and Leidos.
+
+**Emails**
+- **Digest:** sent to both addresses in `scripts/email_recipients.txt`, with a note that coverage was partial.
+- **Warning:** sent to govindutaran@gmail.com only.
+[2026-12-14 19:32:28] finished with exit code 0
+[2026-12-14 21:44:08] starting scan run

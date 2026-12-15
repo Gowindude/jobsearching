@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-14
-Open verified 2027 roles: 1083
+Open verified 2027 roles: 1085
 
 ---
 
@@ -653,6 +653,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🎯 | Systems Engineering Intern 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-22 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Systems-Engineering-Intern_R-00195148) |
 | Leidos 🔥 🎯 | Missile Systems Engineer Intern 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-22 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265) |
 | Leidos 🔥 🎯 🆕 | Missile Systems Engineer Intern (2nd req R-00198482) | Huntsville, AL | 🇺🇸 | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482) |
+| Leidos 🔥 🎯 🆕 | Missile Systems Engineer Intern (3rd req R-00199060) | Huntsville, AL | 🇺🇸 | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199060) |
 | Leidos 🔥 🎯 | Lunar Terrain Vehicle – Engineering Intern (2nd req R-00195252) 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-23 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Lunar-Terrain-Vehicle---Engineering-Intern_R-00195252) |
 | Leidos 🔥 | Electrical Design Engineering Intern (R-00195400) 🆕 | Huntsville, AL | 🇺🇸 | 2026-10-26 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electrical-Design-Engineering-Intern_R-00195400) |
 | Leidos 🔥 🎯 🆕 | Software Developer Intern (2nd req R-00195829) | Annapolis Junction, MD | 🇺🇸 | 2026-10-29 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00195829) |
@@ -1210,6 +1211,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-13, scanner cron run 2, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 H/W Electronics Engineering Intern (Apopka FL). No exclusions.
 > **2026-12-14, scanner cron run, 1 role added. Full coverage, no errors.** Northrop Grumman 2027 Facilities Industrial Engineer Intern (Baltimore MD). No exclusions.
 > **2026-12-14, scanner cron run 2, 3 roles added. PARTIAL COVERAGE (9 boards errored: Sierra Space, Teledyne FLIR, Amentum, SNC, Booz Allen Hamilton, Boeing, Blue Origin, AeroVironment, Leidos).** 🎯 Northrop Grumman 2027 Software Engineer Intern (Baltimore MD) and 2027 Cyber Systems Engineer Intern (Tampa FL); Pivotal Internship, Quality (Spring 2027, Palo Alto). Excluded: Anduril 2027 Operational Support Specialist Intern (Quincy MA; business/logistics degree, supply-chain work).
+> **2026-12-14, scanner cron run 3, 2 roles added. PARTIAL COVERAGE (2 boards errored: Nvidia, GDIT).** 🎯 Leidos Missile Systems Engineer Intern (Huntsville AL, 3rd req R-00199060, Summer 2027; the two earlier reqs R-00195265 and R-00198482 now return 404) and Leidos Technician Intern (Remote US, design/drafting, starts 2027-01-04). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1376,6 +1378,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | GE Aerospace 🔥 | Structures Intern/Co-op – ACSC – Cincinnati, OH – Spring 2027 | Springdale, OH | 🇺🇸 | 2026-09-11 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Springdale/Structures-Intern-Co-op---ACSC---Cincinnati--OH---Spring-2027_R5039588-1) |
 | GDMS (General Dynamics Mission Systems) 🔥 | Infrastructure Engineer Co-op | Pittsfield, MA | 🇺🇸 | Unknown | [Apply](https://careers-gdms.icims.com/jobs/72403/job) |
 | Leidos 🔥 🎯 | Software Engineer Intern (Spring / Fall 2027) | Reston, VA | 🇺🇸 | Unknown | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Software-Engineer-Intern--Spring---Fall-2027-_R-00167584) |
+| Leidos 🔥 🆕 | Technician Intern (design/drafting, starts Jan 2027) | Remote (US) | | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Remote-US/Technician-Intern_R-00199153) |
 | Nvidia 🔥 🎯 | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) |
 | Draper Laboratory 🔥 | Mechanical Engineering & System Packaging Intern | Cambridge, MA | | 2026-08-05 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mechanical-Engineering---System-Packaging-Intern_JR002767) |
 | Draper Laboratory 🔥 🎯 | Digital Engineering – Requirements Engineering Co-Op (Spring 2027) | Lowell, MA (+2 other sites) | 🇺🇸 | Unknown | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Lowell-MA/Digital-Engineering---Requirements-Engineering-Co-Op--Spring-2027-_JR002944) |
