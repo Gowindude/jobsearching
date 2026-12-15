@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-15
-Open verified 2027 roles: 1087
+Open verified 2027 roles: 1088
 
 ---
 
@@ -457,6 +457,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Salt Lake City UT | Salt Lake City, UT | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075352744) |
 | Northrop Grumman 🔥 🆕 | 2027 Manufacturing Engineer Intern - Baltimore MD | Baltimore, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367729) |
 | Northrop Grumman 🔥 🆕 | 2027 Industrial Engineer Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075367951) |
+| Northrop Grumman 🔥 🆕 | 2027 Mechanical or Facilities Engineering Intern- Commerce CA | Commerce, CA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075886560) |
 | Northrop Grumman 🔥 🆕 | 2027 H/W Mechanical Engineering Intern – Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075739124) |
 | Northrop Grumman 🔥 🆕 | 2027 H/W Electronics Engineering Intern – Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075740344) |
 | Northrop Grumman 🔥 🆕 | 2027 Facilities Industrial Engineer Intern - Baltimore MD | Baltimore, MD | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075745369) |
@@ -1215,6 +1216,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-14, scanner cron run 2, 3 roles added. PARTIAL COVERAGE (9 boards errored: Sierra Space, Teledyne FLIR, Amentum, SNC, Booz Allen Hamilton, Boeing, Blue Origin, AeroVironment, Leidos).** 🎯 Northrop Grumman 2027 Software Engineer Intern (Baltimore MD) and 2027 Cyber Systems Engineer Intern (Tampa FL); Pivotal Internship, Quality (Spring 2027, Palo Alto). Excluded: Anduril 2027 Operational Support Specialist Intern (Quincy MA; business/logistics degree, supply-chain work).
 > **2026-12-14, scanner cron run 3, 2 roles added. PARTIAL COVERAGE (2 boards errored: Nvidia, GDIT).** 🎯 Leidos Missile Systems Engineer Intern (Huntsville AL, 3rd req R-00199060, Summer 2027; the two earlier reqs R-00195265 and R-00198482 now return 404) and Leidos Technician Intern (Remote US, design/drafting, starts 2027-01-04). No exclusions.
 > **2026-12-15, scanner cron run, 2 roles added. PARTIAL COVERAGE (4 boards errored: Nvidia, GDIT, Leidos, GE Aerospace).** 🎯 Northrop Grumman 2027 Guidance Navigation Control Engineer Intern (Gilbert AZ) and 2027 Electrical Engineer Intern (McClellan CA). Excluded: Teledyne FLIR Industrial Engineer Intern REQ36803 (Grenoble, France) as non-US and non-technical-adjacent.
+> **2026-12-15, scanner cron run 2, 1 role added. Full coverage.** Northrop Grumman 2027 Mechanical or Facilities Engineering Intern (Commerce CA). Excluded: GE Aerospace Sr Industrial Cooperation and Offset Director - APAC R5044566 (Seoul) as non-US, non-technical, and not an internship.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

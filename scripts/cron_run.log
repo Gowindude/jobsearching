@@ -4304,3 +4304,20 @@ The scan returned no new findings, but 6 boards failed to fetch, so I can't trea
 I emailed the partial-coverage warning to govindutaran@gmail.com only, listing those boards. I didn't commit or push anything, and I didn't send a findings digest.
 [2026-12-15 03:07:03] finished with exit code 0
 [2026-12-15 10:35:17] starting scan run
+The scan found 3 new postings. I added 2 to the README, committed and pushed to origin/main (`d5fd147`). Four boards failed to fetch, so this was a partial scan.
+
+**Added (Northrop Grumman):**
+- ≡ƒÄ» 2027 Guidance Navigation Control Engineer Intern, Gilbert AZ
+- 2027 Electrical Engineer Intern, McClellan CA
+
+**Excluded:** Teledyne FLIR Industrial Engineer Intern (REQ36803), Grenoble, France. It's non-US.
+
+I also updated the open-roles count to 1087, set "Last updated" to 2026-12-15, and added one changelog bullet.
+
+**Failed boards:** Nvidia, GDIT, Leidos and GE Aerospace all returned "HTTP all queries failed". Anything new on those four wasn't checked. The commit message and changelog bullet both flag the partial coverage.
+
+**Emails sent:**
+- **Digest:** to govindutaran@gmail.com and kiarasaldanha23@gmail.com, subject "New internships found ΓÇö 2 roles", plain text, with a GNC / Flight Software section and an Electrical / Avionics section.
+- **Warning:** to govindutaran@gmail.com only, subject "Intern scanner: partial coverage warning", naming the four failed boards.
+[2026-12-15 10:35:17] finished with exit code 0
+[2026-12-15 11:07:03] starting scan run
