@@ -4400,3 +4400,23 @@ I added one new role, pushed the commit (`58da97a`) to `main` and emailed both r
 `scripts/cron_run.log` still shows as modified locally; I left it out of the commit.
 [2026-12-16 11:27:17] finished with exit code 0
 [2026-12-16 13:07:02] starting scan run
+This run found 4 new postings. I added 2 to the README, committed, pushed to `main`, and emailed the digest to both addresses in `scripts/email_recipients.txt`. All job boards fetched without errors.
+
+**Added** (GE Aerospace Research, Niskayuna NY, MayΓÇôAugust 2027):
+- ≡ƒÄ» Ultrasonic Inspection and Signal Processing internship, for PhD students.
+- Inspection Technologies internship, for Master's students. It is restricted to U.S. persons, so it has the ≡ƒç║≡ƒç╕ flag.
+
+**Excluded:** the 2 Blue Origin Summer 2027 Supply Chain internships (undergraduate and graduate), as non-technical.
+
+The open-roles count is now 1094.
+[2026-12-16 13:07:02] finished with exit code 0
+[2026-12-16 15:07:03] starting scan run
+No roles were added, so I didn't commit or push anything. The scan only had partial coverage, so there may be new postings it missed.
+
+- **Failed boards:** Sierra Space, Teledyne FLIR, Sierra Nevada Corporation and Boeing failed on both the first scan and the retry. Booz Allen Hamilton, Northrop Grumman and Amentum each failed once but succeeded on the other run.
+- **One new posting, excluded:** [Anduril 2027 Product Sourcing Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007) (Bellevue, WA / Costa Mesa, CA). It asks for an engineering degree, but the work is mainly supplier selection, procurement and cost management. I treated it as supply chain, as was done for a similar Anduril role on 2026-10-21.
+- **Warning email:** I sent it to govindutaran@gmail.com only, listing the failed boards and the excluded role.
+
+`scripts/.intern_seen.json` and `scripts/cron_run.log` show as modified and are still uncommitted. The Anduril posting is now recorded as seen, so later scans won't raise it again.
+[2026-12-16 15:07:03] finished with exit code 0
+[2026-12-16 17:07:02] starting scan run

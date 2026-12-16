@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-16
-Open verified 2027 roles: 1094
+Open verified 2027 roles: 1095
 
 ---
 
@@ -297,6 +297,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Anduril ⭐ 🔥 | 2027 Low Observables Engineer Intern | Costa Mesa, CA | 🇺🇸 | 2026-10-19 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007) |
 | Anduril ⭐ 🔥 🆕 | 2027 Optical Payload Engineer Intern | Costa Mesa, CA | 🇺🇸 | 2026-11-10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
 | Anduril ⭐ 🔥 🆕 | 2027 Optical Engineer Intern | Boulder, CO / Waltham, MA | 🇺🇸 | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
+| Anduril ⭐ 🔥 🎯 | 2027 Software Engineer Intern - Connected Warfare | Washington, DC | 🇺🇸 | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
 | Palantir ⭐ | Deployment Strategist, Internship – US Government | Honolulu, HI | 🇺🇸 | 2025-12-11 | [Apply](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) |
 | Zipline 🔥 | Quality & Manufacturing Intern (Summer 2027) | South San Francisco, CA | | 2026-08-03 | [Apply](https://www.zipline.com/open-roles?gh_jid=7824316003) |
 | Zipline 🔥 🎯 | Computational Physics Intern (Summer 2027) | South San Francisco, CA | | 2026-08-19 | [Apply](https://www.zipline.com/open-roles?gh_jid=7904720003) |
@@ -1228,6 +1229,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-16, scanner cron run 2, 1 role added. Full coverage.** GE Aerospace Research Mechanical Components and Systems Internship, 2027 (Niskayuna NY). Excluded: Nvidia Marketing Communications Intern - Local AI (Santa Clara) as non-technical marketing.
 >
 > **2026-12-16, scanner cron run 3, 2 roles added. Full coverage.** GE Aerospace Research Advanced Manufacturing Lab 2027 Internships (Niskayuna NY, Summer 2027): 🎯 Ultrasonic Inspection and Signal Processing (PhD) and Inspection Technologies (Master's). Excluded: Blue Origin Summer 2027 Supply Chain Interns, undergraduate and graduate (non-technical).
+>
+> **2026-12-16, scanner cron run 4, 1 role added. Full coverage.** 🎯 Anduril 2027 Software Engineer Intern - Connected Warfare (Washington DC). Excluded: Planet Labs Intern, Communications (non-technical). Leidos, Nvidia, The Aerospace Corporation and GE Aerospace failed on the first scan and succeeded on retry.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
