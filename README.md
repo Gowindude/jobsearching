@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-16
-Open verified 2027 roles: 1092
+Open verified 2027 roles: 1094
 
 ---
 
@@ -625,6 +625,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | GE Aerospace 🔥 🎯 | Systems Engineering Intern - Electrical/Computer Engineering (Electric Power) - US - Summer 2027 | Dayton, OH | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Dayton/Systems-Engineering-Intern---Electrical-Engineering---Computer-Engineering-Science--Electric-Power----US---Summer-2027_R5030137-1) |
 | GE Aerospace 🔥 🎯 | Systems Engineering Intern - Mechanical/Aerospace Engineering (Electric Power) - US - Summer 2027 | Dayton, OH | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Dayton/Systems-Engineering-Intern---Mechanical-Aerospace-Engineering--Electric-Power----US---Summer-2027_R5030140-1) |
 | GE Aerospace 🔥 🆕 | GE Aerospace Research - Mechanical Components and Systems Internship, 2027 | Niskayuna, NY | 🇺🇸 | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2) |
+| GE Aerospace 🔥 🎯 🆕 | GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship (PhD) | Niskayuna, NY | | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Ultrasonic-Inspection-and-Signal-Processing--2027-Internship_R5044766-1) |
+| GE Aerospace 🔥 🆕 | GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship (Master's) | Niskayuna, NY | 🇺🇸 | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1) |
 | Leidos 🔥 🎯 | Data Engineering & Analytics Intern (Summer 2027) | Shiloh, IL (Scott AFB) | 🇺🇸 | 2026-08-27 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Shiloh-IL/Data-Engineering---Analytics-Intern_R-00190672-1) |
 | Leidos 🔥 🎯 | Software Developer Co-op | Bethesda, MD | 🇺🇸 | 2026-08-27 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Software-Developer-Co-op_R-00190766) |
 | Leidos 🔥 🎯 | Computer Engineering Co-op | Bethesda, MD | 🇺🇸 | 2026-08-27 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Computer-Engineering-Co-op_R-00190756) |
@@ -1224,6 +1226,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-15, scanner cron run 5, 2 roles added. Full coverage.** AeroVironment Electrical Engineering Intern (Moorpark CA) and Northrop Grumman 2027 Mechanical Engineer Intern (Woodland Hills CA). Also updated the Amentum Oak Ridge Mechanical Engineering Intern row in place to R0178240 (old req R0174161 no longer live; not counted as new). Excluded: Nvidia AI Acceleration and Optimization Intern and Cosmos Engineering SWE Intern (both Vietnam only) as non-US; Nvidia Global Communications and Global Marketing Interns as non-technical.
 > **2026-12-16, scanner cron, 1 role added. PARTIAL COVERAGE.** The Aerospace Corporation 2027 Sensor Modeling and Simulation Engineer Grad Intern (Chantilly VA). Sierra Space, Sierra Nevada Corporation, AeroVironment, Booz Allen Hamilton, Amentum and Teledyne FLIR failed to fetch on both the scan and its retry, so they were not checked.
 > **2026-12-16, scanner cron run 2, 1 role added. Full coverage.** GE Aerospace Research Mechanical Components and Systems Internship, 2027 (Niskayuna NY). Excluded: Nvidia Marketing Communications Intern - Local AI (Santa Clara) as non-technical marketing.
+>
+> **2026-12-16, scanner cron run 3, 2 roles added. Full coverage.** GE Aerospace Research Advanced Manufacturing Lab 2027 Internships (Niskayuna NY, Summer 2027): 🎯 Ultrasonic Inspection and Signal Processing (PhD) and Inspection Technologies (Master's). Excluded: Blue Origin Summer 2027 Supply Chain Interns, undergraduate and graduate (non-technical).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

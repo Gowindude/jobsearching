@@ -4372,3 +4372,31 @@ I added 2 new internships to the README, committed and pushed to `origin/main`, 
 The scan found no new postings and no boards failed, so I didn't commit or send any email.
 [2026-12-15 23:07:02] finished with exit code 0
 [2026-12-16 01:07:02] starting scan run
+Added 1 new role, then committed and pushed it (`c462f84`). Coverage was only partial.
+
+**Added:** The Aerospace Corporation, 2027 Sensor Modeling and Simulation Engineer Grad Intern, Chantilly, VA. I tagged it ≡ƒÄ» ≡ƒåò, and the README count is now 1,091.
+
+**Not checked this run:** these 6 boards failed on both the scan and the retry, so they may have postings I missed:
+- Sierra Space
+- Sierra Nevada Corporation
+- AeroVironment
+- Booz Allen Hamilton
+- Amentum
+- Teledyne FLIR
+
+**Emails sent:**
+- The one-role digest went to both addresses in `scripts/email_recipients.txt`.
+- The partial coverage warning went only to govindutaran@gmail.com.
+[2026-12-16 01:07:02] finished with exit code 0
+[2026-12-16 03:07:02] starting scan run
+The scan ran cleanly and found no new postings (`newFindings` and `errors` were both empty, checked 2026-12-16 08:07 UTC). I didn't edit the README, commit, push or send any email. The only uncommitted change is `scripts/cron_run.log`, which was already modified before this run.
+[2026-12-16 03:07:02] finished with exit code 0
+[2026-12-16 11:27:17] starting scan run
+I added one new role, pushed the commit (`58da97a`) to `main` and emailed both recipients. The scan had no board errors.
+
+- **Added:** GE Aerospace Research Mechanical Components and Systems Internship, 2027 (Niskayuna, NY). The title gives no season; I put it in the Summer 2027 table because it was posted today. The open-roles count is now 1092.
+- **Excluded:** Nvidia's Marketing Communications Intern (Local AI, Summer 2027), because it isn't a technical role.
+
+`scripts/cron_run.log` still shows as modified locally; I left it out of the commit.
+[2026-12-16 11:27:17] finished with exit code 0
+[2026-12-16 13:07:02] starting scan run
