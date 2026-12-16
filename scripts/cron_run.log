@@ -4330,3 +4330,29 @@ The scan found two new postings, and I added one to the README. I committed and 
 - **Email:** the digest went to `govindutaran@gmail.com` and `kiarasaldanha23@gmail.com` as plain text, under a single "Mechanical / Structures" section. The subject line reads "1 roles" because the template is "<N> roles".
 [2026-12-15 11:07:03] finished with exit code 0
 [2026-12-15 13:07:03] starting scan run
+The scan found one new posting, and I excluded it, so I added no roles and sent no email.
+
+- **Posting:** Anduril, 2027 Program Manager Intern, Honolulu HI. I excluded it as non-technical (program management).
+- **Coverage:** The `errors` array was empty, so all boards were scanned and I didn't send a partial-coverage warning.
+- **Commit:** I committed the seen-state and run log with the exclusion noted, and pushed to origin main as `644b2fe`. The README is unchanged.
+[2026-12-15 13:07:03] finished with exit code 0
+[2026-12-15 19:37:29] starting scan run
+The scan ran, but I couldn't send the warning email, because no Gmail send tool is available in this session. Nothing was committed or pushed.
+
+**Scan result:** 3 new postings, and I added none to the README.
+- **GE Aerospace:** R5041604 Data Science and AI Digital Technology Intern, Quer├⌐taro. It's outside the US.
+- **Draper Laboratory:** Contracts Intern (Summer 2027), Cambridge, MA. It's a non-technical contracts role.
+- **Draper Laboratory:** Contracts Closeout Intern (Summer 2027), Cambridge, MA. Same reason.
+
+**Partial coverage:** 5 boards failed to fetch, so this isn't a trustworthy "nothing new" result.
+- Sierra Space: all queries failed.
+- Booz Allen Hamilton: all queries failed.
+- AeroVironment: all queries failed.
+- Amentum: all queries failed.
+- Northrop Grumman: HTTP 429.
+
+**Email not sent:** The instructions call for a "partial coverage warning" email to govindutaran@gmail.com listing these failed boards. No Gmail MCP tool exists in this session, and a search for one found nothing. That email still needs to go out, or the next run should retry the failed boards.
+
+The scan script has probably already marked the 3 findings above as seen in `scripts/.intern_seen.json`, so they won't come up again. That's fine, since all three are excluded anyway.
+[2026-12-15 19:37:29] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-15 21:07:03] starting scan run
