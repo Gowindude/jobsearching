@@ -4356,3 +4356,19 @@ The scan ran, but I couldn't send the warning email, because no Gmail send tool 
 The scan script has probably already marked the 3 findings above as seen in `scripts/.intern_seen.json`, so they won't come up again. That's fine, since all three are excluded anyway.
 [2026-12-15 19:37:29] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-15 21:07:03] starting scan run
+I added 2 new internships to the README, committed and pushed to `origin/main`, and emailed both addresses on the recipient list. All job boards loaded, so coverage was full.
+
+**Added (the open-role count is now 1090):**
+- AeroVironment, Electrical Engineering Intern, Moorpark, CA
+- Northrop Grumman, 2027 Mechanical Engineer Intern, Woodland Hills, CA
+
+**Updated in place:** Amentum's Mechanical Engineering Intern in Oak Ridge, TN. The old posting is no longer available, and a "Summer 2027" one has appeared under the same location. I treated it as a repost, so I swapped in the new link and date without raising the count or including it in the email.
+
+**Excluded:**
+- Two Nvidia interns (AI Acceleration and Optimization; Software Engineering, Cosmos), both based only in Vietnam
+- Nvidia's Global Communications and Global Marketing interns, which aren't technical roles
+[2026-12-15 21:07:03] finished with exit code 0
+[2026-12-15 23:07:02] starting scan run
+The scan found no new postings and no boards failed, so I didn't commit or send any email.
+[2026-12-15 23:07:02] finished with exit code 0
+[2026-12-16 01:07:02] starting scan run

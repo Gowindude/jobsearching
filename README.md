@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-15
-Open verified 2027 roles: 1090
+Last updated: 2026-12-16
+Open verified 2027 roles: 1091
 
 ---
 
@@ -816,6 +816,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | The Aerospace Corporation 🔥 | 2027 Flight Loads Structural Dynamics Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-10-02 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Graduate-Intern_R016755) |
 | The Aerospace Corporation 🔥 🎯 | 2027 Aerospace Software Engineer Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-09-16 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Aerospace-Software-Engineer-Undergraduate-Intern_R016605) |
 | The Aerospace Corporation 🔥 🎯 | 2027 Enterprise Resiliency Modeling and Simulation Undergraduate Intern | Chantilly, VA | 🇺🇸 | 2026-11-20 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Enterprise-Resiliency-Modeling-and-Simulation-Undergraduate-Intern_R017274) |
+| The Aerospace Corporation 🔥 🎯 🆕 | 2027 Sensor Modeling and Simulation Engineer Grad Intern | Chantilly, VA | 🇺🇸 | 2026-12-16 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Thermostructures Graduate Intern | El Segundo, CA | 🇺🇸 | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Graduate-Intern_R017322) |
 | The Aerospace Corporation 🔥 🆕 | 2027 Thermostructures Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
 | The Aerospace Corporation 🔥 | 2027 Reliability and Statistics Undergraduate Intern | El Segundo, CA | 🇺🇸 | 2026-09-20 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Reliability-and-Statistics-Undergraduate-Intern_R016594) |
@@ -1220,6 +1221,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-15, scanner cron run, 2 roles added. PARTIAL COVERAGE (4 boards errored: Nvidia, GDIT, Leidos, GE Aerospace).** 🎯 Northrop Grumman 2027 Guidance Navigation Control Engineer Intern (Gilbert AZ) and 2027 Electrical Engineer Intern (McClellan CA). Excluded: Teledyne FLIR Industrial Engineer Intern REQ36803 (Grenoble, France) as non-US and non-technical-adjacent.
 > **2026-12-15, scanner cron run 2, 1 role added. Full coverage.** Northrop Grumman 2027 Mechanical or Facilities Engineering Intern (Commerce CA). Excluded: GE Aerospace Sr Industrial Cooperation and Offset Director - APAC R5044566 (Seoul) as non-US, non-technical, and not an internship.
 > **2026-12-15, scanner cron run 5, 2 roles added. Full coverage.** AeroVironment Electrical Engineering Intern (Moorpark CA) and Northrop Grumman 2027 Mechanical Engineer Intern (Woodland Hills CA). Also updated the Amentum Oak Ridge Mechanical Engineering Intern row in place to R0178240 (old req R0174161 no longer live; not counted as new). Excluded: Nvidia AI Acceleration and Optimization Intern and Cosmos Engineering SWE Intern (both Vietnam only) as non-US; Nvidia Global Communications and Global Marketing Interns as non-technical.
+> **2026-12-16, scanner cron, 1 role added. PARTIAL COVERAGE.** The Aerospace Corporation 2027 Sensor Modeling and Simulation Engineer Grad Intern (Chantilly VA). Sierra Space, Sierra Nevada Corporation, AeroVironment, Booz Allen Hamilton, Amentum and Teledyne FLIR failed to fetch on both the scan and its retry, so they were not checked.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
