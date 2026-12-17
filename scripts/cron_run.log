@@ -4427,3 +4427,28 @@ I added one new role to the README, committed and pushed it (`638560d`), and ema
 - **Coverage:** Leidos, Nvidia, The Aerospace Corporation and GE Aerospace failed on the first scan. All four fetched successfully on an immediate retry with nothing new, so coverage was full and I sent no partial-coverage warning.
 [2026-12-16 17:07:02] finished with exit code 0
 [2026-12-16 19:07:02] starting scan run
+I added one new role, Planet Labs' **Intern, Machine Learning & AI** (San Francisco, Summer 2027), but the scan only partly covered the job boards.
+
+- **Role:** it's a PhD-level position working on radar and optical satellite imagery. I tagged it ≡ƒÄ» and added it next to the other Planet Labs rows in the README, which now shows 1096 open roles.
+- **Git:** the change is committed and pushed to `origin/main`.
+- **Emails:** the one-role digest went to both addresses in `scripts/email_recipients.txt`. The partial-coverage warning went only to govindutaran@gmail.com.
+- **Not checked:** AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed on both the scan and the retry, so they may have postings this run missed. Booz Allen Hamilton failed at first but succeeded on the retry.
+[2026-12-16 19:07:02] finished with exit code 0
+[2026-12-16 22:06:15] starting scan run
+The scan found nothing new: `newFindings` is empty and `errors` is empty, so every board was checked. I made no commit, sent no email and changed nothing in the tracker.
+[2026-12-16 22:06:15] finished with exit code 0
+[2026-12-16 23:07:03] starting scan run
+The scan came back with no new findings, but I don't trust that result because 11 boards failed to fetch on both of my two runs. Per your instructions I didn't commit or push anything.
+
+- **Failures:** each run reported "HTTP all queries failed" for 11 boards. Eight failed on both runs: Nvidia, Sierra Nevada, Booz Allen, Blue Origin, GE Aerospace, Amentum, GDIT and Teledyne FLIR.
+- **Warning email:** I sent it to govindutaran@gmail.com only, listing the boards that errored in each run.
+- **Next step:** nothing else is needed. The next scheduled run will retry these boards.
+[2026-12-16 23:07:03] finished with exit code 0
+[2026-12-17 09:16:47] starting scan run
+The scan had partial coverage, so I didn't commit or push anything. I sent the partial-coverage warning email to govindutaran@gmail.com.
+
+- **Findings:** The scan found 4 new postings, all Teledyne FLIR intern roles in Sevilla, Spain (Characterization Engineer, CAD Design Engineer and two Analog Mixed Signal Design roles). They're non-US, so none went into the README, and I sent no findings digest.
+- **Coverage:** The first scan had 31 boards error out and the retry still had 8: Leidos, Blue Origin, Draper Laboratory, Sierra Space, GDIT, AeroVironment, Nvidia and The Aerospace Corporation. The retry found 0 new postings, but with those boards down I don't trust that as a real "nothing new".
+- **Working tree:** `scripts/.intern_seen.json` and `scripts/cron_run.log` are modified and left uncommitted, as the instructions require for an incomplete scan.
+[2026-12-17 09:16:47] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-17 11:33:54] starting scan run

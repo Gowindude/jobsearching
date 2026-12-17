@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-16
-Open verified 2027 roles: 1096
+Last updated: 2026-12-17
+Open verified 2027 roles: 1097
 
 ---
 
@@ -776,6 +776,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Draper Laboratory 🔥 🎯 🆕 | Systems Integration & Test Intern (Summer 2027) | Cambridge, MA |  | 2026-12-07 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | Draper Laboratory 🔥 🎯 🆕 | Systems Concepts and Design Intern (Summer 2027) – GNC Simulation (req JR003219) | Cambridge, MA | 🇺🇸 | 2026-12-08 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219) |
 | Draper Laboratory 🔥 🎯 🆕 | Software Engineering Intern (Summer 2027) | Cambridge, MA | | 2026-12-10 | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
+| Draper Laboratory 🔥 🎯 🆕 | Contested Environment Integration & Test Intern | Cambridge, MA | | Posted Today | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275) |
 | Leidos 🔥 | Manufacturing/Quality Intern | Huntsville, AL | 🇺🇸 | 2026-08-31 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Quality-Intern_R-00190547) |
 | Leidos 🔥 | Electronics Technician Co-Op | Huntsville, AL | 🇺🇸 | 2026-09-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Electronics-Technician-Co-Op_R-00191451) |
 | Leidos 🔥 | Civil Engineer Intern | Chicago, IL | 🇺🇸 | 2026-09-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Civil-Engineer-Intern_R-00191578) |
@@ -1233,6 +1234,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 >
 > **2026-12-16, scanner cron run 4, 1 role added. Full coverage.** 🎯 Anduril 2027 Software Engineer Intern - Connected Warfare (Washington DC). Excluded: Planet Labs Intern, Communications (non-technical). Leidos, Nvidia, The Aerospace Corporation and GE Aerospace failed on the first scan and succeeded on retry.
 
+> **2026-12-17, scanner cron run, 1 role added. PARTIAL COVERAGE.** 🎯 Draper Laboratory Contested Environment Integration & Test Intern (Cambridge MA, posted same day). Booz Allen Hamilton, AeroVironment and Teledyne FLIR failed to fetch, so they were not checked.
 > **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
