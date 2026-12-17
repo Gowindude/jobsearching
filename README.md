@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-16
-Open verified 2027 roles: 1095
+Open verified 2027 roles: 1096
 
 ---
 
@@ -267,6 +267,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Planet Labs 🔥 🎯 🆕 | Intern, Spacecraft Systems Engineering (Summer 2027, in-office) | San Francisco, CA | 🇺🇸 | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) |
 | Planet Labs 🔥 🎯 🆕 | Intern, Software Engineer - Enterprise AI (Summer 2027, hybrid) | San Francisco, CA | 🇺🇸 | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
 | Planet Labs 🔥 🎯 🆕 | Intern, Space Operations - Collection Planning (Summer 2027, hybrid) | San Francisco, CA | 🇺🇸 | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458225) |
+| Planet Labs 🔥 🎯 🆕 | Intern, Machine Learning & AI (Summer 2027, PhD, SAR-optical fusion) | San Francisco, CA | 🇺🇸 | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) |
 
 > Astranis (SF, priority target) posted a full Spring/Summer/Winter 2027 intern wave 2026-08-14 for Mechanical and CAD Engineer/Librarian tracks — sourced 2026-08-16 via jobs.spacecrew.com and jobs.spacecapital.com. Not 🎯 (mechanical/CAD, not GNC/sim/SWE) but added per the "verified-open target company" rule. Checked the full Greenhouse board directly: every other Astranis intern req (Flight Software, Avionics, Embedded Software, PCB Layout, Radiation Effects, etc.) is Fall 2026 only — no Spring/Summer 2027 counterpart yet, so those are skipped per the term filter.
 > **Blue Origin (priority target) — 2026-09-01: full Summer 2027 intern wave**, 20 technical roles across Undergraduate and Graduate tracks, all posted same day (the exact "September 1" drop the user was watching for). Direct **Guidance, Navigation & Controls Internship** (both levels) is the strongest 🎯 hit; also tagged Aerospace Systems Engineering, Software Developer, and Avionics Software (both levels each). The prior Spring 2027 wave with matching titles closed back on 2026-08-07 — these are new Summer 2027 req IDs, not reopenings. Skipped as non-technical: Corporate Development Intern, Corporate Strategy Intern, Education Programs and Outreach Intern, Finance Intern (x2 levels). Skipped Return Internship (Undergraduate/Graduate) — restricted to students who already completed a prior Blue Origin internship, not open to new applicants.
@@ -1231,6 +1232,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-16, scanner cron run 3, 2 roles added. Full coverage.** GE Aerospace Research Advanced Manufacturing Lab 2027 Internships (Niskayuna NY, Summer 2027): 🎯 Ultrasonic Inspection and Signal Processing (PhD) and Inspection Technologies (Master's). Excluded: Blue Origin Summer 2027 Supply Chain Interns, undergraduate and graduate (non-technical).
 >
 > **2026-12-16, scanner cron run 4, 1 role added. Full coverage.** 🎯 Anduril 2027 Software Engineer Intern - Connected Warfare (Washington DC). Excluded: Planet Labs Intern, Communications (non-technical). Leidos, Nvidia, The Aerospace Corporation and GE Aerospace failed on the first scan and succeeded on retry.
+
+> **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

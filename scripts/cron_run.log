@@ -4420,3 +4420,10 @@ No roles were added, so I didn't commit or push anything. The scan only had part
 `scripts/.intern_seen.json` and `scripts/cron_run.log` show as modified and are still uncommitted. The Anduril posting is now recorded as seen, so later scans won't raise it again.
 [2026-12-16 15:07:03] finished with exit code 0
 [2026-12-16 17:07:02] starting scan run
+I added one new role to the README, committed and pushed it (`638560d`), and emailed the digest to both addresses in `email_recipients.txt`.
+
+- **Added:** Anduril, 2027 Software Engineer Intern - Connected Warfare, Washington, DC. It's tagged ≡ƒÄ», and the open-role count is now 1095.
+- **Excluded:** Planet Labs, Intern, Communications, as non-technical.
+- **Coverage:** Leidos, Nvidia, The Aerospace Corporation and GE Aerospace failed on the first scan. All four fetched successfully on an immediate retry with nothing new, so coverage was full and I sent no partial-coverage warning.
+[2026-12-16 17:07:02] finished with exit code 0
+[2026-12-16 19:07:02] starting scan run
