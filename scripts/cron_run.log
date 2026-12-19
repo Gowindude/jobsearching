@@ -4517,3 +4517,40 @@ Because of that, the empty result isn't a reliable "nothing new". As instructed,
 The Gmail send tool isn't available in this session. A search for it returned nothing, and the Gmail connector isn't among the connected servers. The partial-coverage warning to govindutaran@gmail.com would need that tool. Re-authorizing the Gmail connector in claude.ai settings should restore it.
 [2026-12-18 09:07:02] finished with exit code 0
 [2026-12-18 18:33:42] starting scan run
+The scan found one qualifying role, and I committed and pushed it. I couldn't send either email, because no Gmail send tool is available in this session.
+
+**Added to the README:**
+- Planet Labs, Intern, RF Engineer, San Francisco, posted 2026-12-18. This brings the open-roles count to 1105.
+- The commit is `58d4572`, pushed to origin/main.
+
+**Excluded:**
+- Impulse Space Accounting Internship, as non-technical.
+
+**Partial coverage:** 14 boards failed to fetch, so this isn't a trustworthy "nothing else new" result. The failed boards were Amentum, AeroVironment, GDIT, The Aerospace Corporation, Teledyne FLIR, Blue Origin, Booz Allen Hamilton, Sierra Nevada, Draper, Leidos, Sierra Space, Nvidia, GE Aerospace and Boeing.
+
+**Emails not sent:**
+- **New-roles digest:** this should have gone to both addresses in `scripts/email_recipients.txt`. The one role is Electrical / Avionics: Planet Labs, Intern, RF Engineer, San Francisco, CA, https://job-boards.greenhouse.io/planetlabs/jobs/8458221
+- **Partial-coverage warning:** this should have gone to govindutaran@gmail.com, listing the 14 failed boards above.
+[2026-12-18 18:33:42] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-19 09:44:42] starting scan run
+The scan found no new postings, but 14 boards failed to fetch, so I can't treat that as a real "nothing new". I emailed a partial-coverage warning to govindutaran@gmail.com and did not commit or push anything.
+
+The failed boards were Boeing, GE Aerospace, Leidos, Sierra Space, Draper Laboratory, Teledyne FLIR, Amentum, Nvidia, Sierra Nevada Corporation, Booz Allen Hamilton, GDIT, AeroVironment, The Aerospace Corporation and Blue Origin. Each failed with "HTTP all queries failed".
+
+No findings digest went out, since there were no new roles.
+[2026-12-19 09:44:42] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-19 16:08:37] starting scan run
+The scan found no new postings, but 14 boards failed to fetch, so I can't treat that as a real "nothing new."
+
+- **Boards that failed:** Amentum, Boeing, Booz Allen Hamilton, Sierra Space, The Aerospace Corporation, Blue Origin, AeroVironment, Draper Laboratory, Nvidia, Leidos, Teledyne FLIR, Sierra Nevada Corporation, GE Aerospace and GDIT. Each returned "HTTP all queries failed."
+- **Email:** I sent the "Intern scanner: partial coverage warning" email to govindutaran@gmail.com only, listing the 14 boards.
+- **Git:** I did not commit or push. The only local change is the existing `scripts/cron_run.log` edit, which I left alone.
+[2026-12-19 16:08:37] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
+[2026-12-19 17:37:02] starting scan run
+The 2026-12-19 scan found no new postings, but 14 boards failed to fetch, so that isn't a reliable "nothing new."
+
+The failed boards are Boeing, Nvidia, GE Aerospace, Blue Origin, Sierra Space, AeroVironment, Draper Laboratory, Leidos, GDIT, Teledyne FLIR, The Aerospace Corporation, Sierra Nevada Corporation, Amentum and Booz Allen Hamilton. Each reported "HTTP all queries failed."
+
+I emailed a partial-coverage warning to govindutaran@gmail.com with that list. I didn't commit or push anything, and I didn't send a findings digest.
+[2026-12-19 17:37:02] finished with exit code 0
+[2026-12-19 19:37:02] starting scan run

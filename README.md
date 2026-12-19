@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-19
-Open verified 2027 roles: 1105
+Open verified 2027 roles: 1107
 
 ---
 
@@ -638,6 +638,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | GE Aerospace 🔥 🆕 | GE Aerospace Research - Mechanical Components and Systems Internship, 2027 | Niskayuna, NY | 🇺🇸 | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2) |
 | GE Aerospace 🔥 🎯 🆕 | GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship (PhD) | Niskayuna, NY | | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Ultrasonic-Inspection-and-Signal-Processing--2027-Internship_R5044766-1) |
 | GE Aerospace 🔥 🆕 | GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship (Master's) | Niskayuna, NY | 🇺🇸 | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1) |
+| GE Aerospace 🔥 🆕 | GE Aerospace Research - Advanced Manufacturing Lab - Laser Manufacturing, 2027 Internship | Niskayuna, NY | 🇺🇸 | 2026-12-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Laser-Manufacturing--2027-Internship_R5044911-1) |
 | Leidos 🔥 🎯 | Data Engineering & Analytics Intern (Summer 2027) | Shiloh, IL (Scott AFB) | 🇺🇸 | 2026-08-27 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Shiloh-IL/Data-Engineering---Analytics-Intern_R-00190672-1) |
 | Leidos 🔥 🎯 | Software Developer Co-op | Bethesda, MD | 🇺🇸 | 2026-08-27 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Software-Developer-Co-op_R-00190766) |
 | Leidos 🔥 🎯 | Computer Engineering Co-op | Bethesda, MD | 🇺🇸 | 2026-08-27 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Computer-Engineering-Co-op_R-00190756) |
@@ -656,6 +657,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🎯 | Software Developer Intern | Annapolis Junction, MD | 🇺🇸 | 2026-10-02 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193804) |
 | Leidos 🔥 🎯 🆕 | Chief Engineer Intern | Remote (US) | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859) |
 | Leidos 🔥 🎯 | Systems Engineer Intern | Arlington, VA | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Systems-Engineer-Intern_R-00193940) |
+| Leidos 🔥 🎯 🆕 | Systems Engineering Intern | Odenton, MD | 🇺🇸 | 2026-12-18 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531) |
 | Leidos 🔥 🎯 | Controls Engineer Intern | Walled Lake, MI | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Walled-Lake-MI/Controls-Engineer-Intern_R-00193953) |
 | Leidos 🔥 🎯 | Software Engineer Intern | Arlington, VA | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineer-Intern_R-00193933) |
 | Leidos 🔥 🎯 | Data Science Intern | Arlington, VA | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Data-Science-Intern_R-00193937) |
@@ -1246,6 +1248,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-17, scanner cron run, 1 role added. PARTIAL COVERAGE.** 🎯 Draper Laboratory Contested Environment Integration & Test Intern (Cambridge MA, posted same day). Booz Allen Hamilton, AeroVironment and Teledyne FLIR failed to fetch, so they were not checked.
 > **2026-12-18, scanner cron run, 7 roles added. PARTIAL COVERAGE.** 🎯 Planet Labs Edge AI, Electrical Engineer, Geometric Software Engineer and Radiometry Software Engineering interns (San Francisco, posted 2026-12-17); Northrop Grumman 2027 Systems Engineering, S/W Embedded, S/W Digital and H/W Electronics interns (Buffalo NY). Excluded 5 non-technical Planet Labs interns (Employee Experience, GTM Business Systems, HR & Tech Enablement, Talent Management, Total Rewards). 14 boards failed to fetch (Blue Origin, Nvidia, Sierra Space, Teledyne FLIR, Boeing, Leidos, Sierra Nevada, Amentum, The Aerospace Corporation, GDIT, GE Aerospace, Draper, Booz Allen Hamilton, AeroVironment), so they were not checked.
 > **2026-12-19, scanner cron run, 1 role added. PARTIAL COVERAGE.** Planet Labs Intern, RF Engineer (San Francisco, posted 2026-12-18). Excluded: Impulse Space Accounting Internship (non-technical). 14 boards failed to fetch (Amentum, AeroVironment, GDIT, The Aerospace Corporation, Teledyne FLIR, Blue Origin, Booz Allen Hamilton, Sierra Nevada, Draper, Leidos, Sierra Space, Nvidia, GE Aerospace, Boeing), so they were not checked.
+> **2026-12-19, scanner cron run 2, 2 roles added. PARTIAL COVERAGE.** GE Aerospace Research Advanced Manufacturing Lab - Laser Manufacturing 2027 Internship (Niskayuna NY), Leidos Systems Engineering Intern (Odenton MD). Excluded: Leidos Project Management Intern, Migration Project Management Intern, Technical Writing and Knowledge Management Intern (non-technical), Network Orchestration and Analytics Engineering Intern (network-ops flavored), generic Leidos Technical Intern (no discipline). 11 boards failed to fetch (Nvidia, Boeing, Sierra Space, GDIT, Draper, Teledyne FLIR, Booz Allen Hamilton, Sierra Nevada, AeroVironment, Amentum, The Aerospace Corporation).
 > **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
