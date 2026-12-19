@@ -4452,3 +4452,68 @@ The scan had partial coverage, so I didn't commit or push anything. I sent the p
 - **Working tree:** `scripts/.intern_seen.json` and `scripts/cron_run.log` are modified and left uncommitted, as the instructions require for an incomplete scan.
 [2026-12-17 09:16:47] ERROR: SessionEnd hook [C:\Users\quack\documents\projects\claude_desktop_mcp\.venv\Scripts\python.exe C:\Users\quack\documents\projects\claude_desktop_mcp\hooks\bridge_hook.py] failed: Hook cancelled
 [2026-12-17 11:33:54] starting scan run
+The scan found one new role. I added it to the README, then committed and pushed it as `fd7ba23`.
+
+- **Added:** Draper Laboratory, Contested Environment Integration & Test Intern, Cambridge MA, posted today. It's in the Draper subsection with the ≡ƒÄ» and ≡ƒåò tags. I counted it as systems integration and test, and it isn't a duplicate of Draper's existing "Systems Integration & Test Intern".
+- **README header and changelog:** "Last updated" is now 2026-12-17 and the open-roles count is 1097. I added one changelog bullet.
+- **Partial coverage:** Booz Allen Hamilton, AeroVironment and Teledyne FLIR failed to fetch, so they weren't checked. The commit message and the changelog both say so.
+- **Findings email:** I sent it to everyone in `scripts/email_recipients.txt` (govindutaran@gmail.com and kiarasaldanha23@gmail.com), as plain text.
+- **Warning email:** I sent "Intern scanner: partial coverage warning" to govindutaran@gmail.com only, naming the three failed boards.
+
+The findings email's subject reads "New internships found ΓÇö 1 roles". It follows the template's wording, so the count isn't singularized.
+[2026-12-17 11:33:54] finished with exit code 0
+[2026-12-18 02:07:20] starting scan run
+The scan found 13 new postings. I added 7 to the README and pushed them to origin/main as `13008d6`. **Neither email went out**, because no Gmail send tool is available in this session.
+
+**Added (Summer 2027 tables):**
+- **Planet Labs (San Francisco, posted 2026-12-17):**
+  - Intern, Edge AI
+  - Intern, Electrical Engineer
+  - Intern, Geometric Software Engineer
+  - Intern, Radiometry Software Engineering - Calibration & Validation
+- **Northrop Grumman (Buffalo, NY):**
+  - 2027 Systems Engineering Intern
+  - 2027 S/W Embedded Engineering Intern
+  - 2027 S/W Digital Intern
+  - 2027 H/W Electronics Engineering Intern
+
+I also updated the open-roles count (1097 to 1104), the last-updated date and the changelog.
+
+**Excluded:** 5 Planet Labs interns as non-technical: Employee Experience, GTM Business Systems & Automation, Human Resources & Tech Enablement, Talent Management & Career Growth, and Total Rewards.
+
+**Partial coverage:** 14 boards failed to fetch, so they weren't checked:
+- Blue Origin
+- Nvidia
+- Sierra Space
+- Teledyne FLIR
+- Boeing
+- Leidos
+- Sierra Nevada
+- Amentum
+- The Aerospace Corporation
+- GDIT
+- GE Aerospace
+- Draper
+- Booz Allen Hamilton
+- AeroVironment
+
+I put this caveat in the commit message and the changelog.
+
+**Emails still to send:**
+1. The new-roles digest, "New internships found ΓÇô 7 roles", to the two addresses in `scripts/email_recipients.txt`.
+2. The partial-coverage warning to govindutaran@gmail.com only.
+
+The README is current, so the next scheduled run won't re-flag these roles. The digest won't be re-sent automatically, though.
+[2026-12-18 02:07:20] finished with exit code 0
+[2026-12-18 09:07:02] starting scan run
+The scan found no new postings, but I couldn't send the warning email, so nobody has been told about the failed boards.
+
+The scan reported two boards that failed to fetch (HTTP, all queries failed):
+- Booz Allen Hamilton
+- Teledyne FLIR
+
+Because of that, the empty result isn't a reliable "nothing new". As instructed, I made no commit or push.
+
+The Gmail send tool isn't available in this session. A search for it returned nothing, and the Gmail connector isn't among the connected servers. The partial-coverage warning to govindutaran@gmail.com would need that tool. Re-authorizing the Gmail connector in claude.ai settings should restore it.
+[2026-12-18 09:07:02] finished with exit code 0
+[2026-12-18 18:33:42] starting scan run

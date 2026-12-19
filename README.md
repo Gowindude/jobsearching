@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-18
-Open verified 2027 roles: 1104
+Last updated: 2026-12-19
+Open verified 2027 roles: 1105
 
 ---
 
@@ -272,6 +272,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Planet Labs 🔥 🆕 | Intern, Electrical Engineer | San Francisco, CA | 🇺🇸 | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
 | Planet Labs 🔥 🎯 🆕 | Intern, Geometric Software Engineer | San Francisco, CA | 🇺🇸 | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
 | Planet Labs 🔥 🎯 🆕 | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | 🇺🇸 | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
+| Planet Labs 🔥 🆕 | Intern, RF Engineer | San Francisco, CA | 🇺🇸 | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) |
 
 > Astranis (SF, priority target) posted a full Spring/Summer/Winter 2027 intern wave 2026-08-14 for Mechanical and CAD Engineer/Librarian tracks — sourced 2026-08-16 via jobs.spacecrew.com and jobs.spacecapital.com. Not 🎯 (mechanical/CAD, not GNC/sim/SWE) but added per the "verified-open target company" rule. Checked the full Greenhouse board directly: every other Astranis intern req (Flight Software, Avionics, Embedded Software, PCB Layout, Radiation Effects, etc.) is Fall 2026 only — no Spring/Summer 2027 counterpart yet, so those are skipped per the term filter.
 > **Blue Origin (priority target) — 2026-09-01: full Summer 2027 intern wave**, 20 technical roles across Undergraduate and Graduate tracks, all posted same day (the exact "September 1" drop the user was watching for). Direct **Guidance, Navigation & Controls Internship** (both levels) is the strongest 🎯 hit; also tagged Aerospace Systems Engineering, Software Developer, and Avionics Software (both levels each). The prior Spring 2027 wave with matching titles closed back on 2026-08-07 — these are new Summer 2027 req IDs, not reopenings. Skipped as non-technical: Corporate Development Intern, Corporate Strategy Intern, Education Programs and Outreach Intern, Finance Intern (x2 levels). Skipped Return Internship (Undergraduate/Graduate) — restricted to students who already completed a prior Blue Origin internship, not open to new applicants.
@@ -1244,6 +1245,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 
 > **2026-12-17, scanner cron run, 1 role added. PARTIAL COVERAGE.** 🎯 Draper Laboratory Contested Environment Integration & Test Intern (Cambridge MA, posted same day). Booz Allen Hamilton, AeroVironment and Teledyne FLIR failed to fetch, so they were not checked.
 > **2026-12-18, scanner cron run, 7 roles added. PARTIAL COVERAGE.** 🎯 Planet Labs Edge AI, Electrical Engineer, Geometric Software Engineer and Radiometry Software Engineering interns (San Francisco, posted 2026-12-17); Northrop Grumman 2027 Systems Engineering, S/W Embedded, S/W Digital and H/W Electronics interns (Buffalo NY). Excluded 5 non-technical Planet Labs interns (Employee Experience, GTM Business Systems, HR & Tech Enablement, Talent Management, Total Rewards). 14 boards failed to fetch (Blue Origin, Nvidia, Sierra Space, Teledyne FLIR, Boeing, Leidos, Sierra Nevada, Amentum, The Aerospace Corporation, GDIT, GE Aerospace, Draper, Booz Allen Hamilton, AeroVironment), so they were not checked.
+> **2026-12-19, scanner cron run, 1 role added. PARTIAL COVERAGE.** Planet Labs Intern, RF Engineer (San Francisco, posted 2026-12-18). Excluded: Impulse Space Accounting Internship (non-technical). 14 boards failed to fetch (Amentum, AeroVironment, GDIT, The Aerospace Corporation, Teledyne FLIR, Blue Origin, Booz Allen Hamilton, Sierra Nevada, Draper, Leidos, Sierra Space, Nvidia, GE Aerospace, Boeing), so they were not checked.
 > **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
