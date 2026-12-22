@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-22
-Open verified 2027 roles: 1109
+Open verified 2027 roles: 1110
 
 ---
 
@@ -375,6 +375,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | AeroVironment 🔥 🎯 | Summer 2027 Software Engineering Intern | Melbourne, FL | 🇺🇸 | 2026-09-16 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550) |
 | AeroVironment 🔥 | Quality Engineering Intern | Simi Valley, CA (13 locations) | 🇺🇸 | 2026-09-16 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Quality-Engineering-Intern_8618) |
 | AeroVironment 🔥 | Test Product Engineering Intern | Simi Valley, CA | 🇺🇸 | 2026-09-16 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537) |
+| AeroVironment 🔥 🆕 | Electrical Engineering Intern | San Luis Obispo, CA | 🇺🇸 | 2026-12-17 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639) |
 | AeroVironment 🔥 | Aeromechanical Engineering Intern | Huntsville, AL | 🇺🇸 | Unknown | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Huntsville-AL/Aeromechanical-Engineering-Intern_8786) |
 | AeroVironment 🔥 🎯 | Software Engineering Intern | Sunrise, FL | 🇺🇸 | Unknown | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Sunrise-FL/Software-Engineering-Intern_8797) |
 | AeroVironment 🔥 | Cyber Internship | Sunrise, FL | 🇺🇸 | 2026-11-25 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Sunrise-FL/Cyber-Internship_9430) |
@@ -1254,6 +1255,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
 > **2026-12-22, scanner cron run, 1 role added. PARTIAL COVERAGE (10 boards failed to fetch: Booz Allen Hamilton, GDIT, Draper, AeroVironment, Blue Origin, Nvidia, GE Aerospace, Sierra Nevada, Leidos, The Aerospace Corporation).** Amentum Propulsion Structures Summer Intern (Huntsville AL, posted 2026-12-18). No exclusions.
 > **2026-12-22, scanner cron run 2, 1 role added. PARTIAL COVERAGE (9 boards failed to fetch: Boeing, Sierra Space, Teledyne FLIR, Sierra Nevada, AeroVironment, Booz Allen Hamilton, Amentum, GDIT, Nvidia).** Leidos Missile Systems Engineer Intern (Huntsville AL, posted 2026-12-21). Excluded: GE Aerospace Manufacturing Intern (Nozzle), Machining Process Intern, Quality Intern (all Singapore, non-US).
+> **2026-12-22, scanner cron run 3, 1 role added. PARTIAL COVERAGE (8 boards failed to fetch: Leidos, GDIT, Draper, The Aerospace Corporation, GE Aerospace, Nvidia, Blue Origin, Northrop Grumman).** AeroVironment Electrical Engineering Intern (San Luis Obispo CA, posted ~2026-12-17, no explicit term). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
