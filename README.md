@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-19
-Open verified 2027 roles: 1107
+Last updated: 2026-12-22
+Open verified 2027 roles: 1108
 
 ---
 
@@ -727,6 +727,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🆕 | Intern – HLS Visualization | Huntsville, AL | 🇺🇸 | 2026-11-30 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---HLS-Visualization_R0176440) |
 | Amentum 🔥 🆕 | Mechanical Engineering Summer Intern | Tullahoma, TN | 🇺🇸 | 2026-12-02 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TN-Tullahoma/Mechanical-Engineering-Summer-Intern_R0176231) |
 | Amentum 🔥 🆕 | Mechanical Engineering Summer Intern | Detroit, MI | 🇺🇸 | 2026-12-02 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-MI-Detroit/Mechanical-Engineering-Summer-Intern_R0176558) |
+| Amentum 🔥 🆕 | Propulsion Structures Summer Intern | Huntsville, AL | 🇺🇸 | 2026-12-18 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Propulsion-Structures-Summer-Intern_R0178777) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
 | Nvidia 🔥 🎯 🆕 | Software Engineering Intern, Simulation Technology - Summer 2027 | Santa Clara, CA | | Posted 6 Days Ago | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) |
@@ -1250,6 +1251,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-19, scanner cron run, 1 role added. PARTIAL COVERAGE.** Planet Labs Intern, RF Engineer (San Francisco, posted 2026-12-18). Excluded: Impulse Space Accounting Internship (non-technical). 14 boards failed to fetch (Amentum, AeroVironment, GDIT, The Aerospace Corporation, Teledyne FLIR, Blue Origin, Booz Allen Hamilton, Sierra Nevada, Draper, Leidos, Sierra Space, Nvidia, GE Aerospace, Boeing), so they were not checked.
 > **2026-12-19, scanner cron run 2, 2 roles added. PARTIAL COVERAGE.** GE Aerospace Research Advanced Manufacturing Lab - Laser Manufacturing 2027 Internship (Niskayuna NY), Leidos Systems Engineering Intern (Odenton MD). Excluded: Leidos Project Management Intern, Migration Project Management Intern, Technical Writing and Knowledge Management Intern (non-technical), Network Orchestration and Analytics Engineering Intern (network-ops flavored), generic Leidos Technical Intern (no discipline). 11 boards failed to fetch (Nvidia, Boeing, Sierra Space, GDIT, Draper, Teledyne FLIR, Booz Allen Hamilton, Sierra Nevada, AeroVironment, Amentum, The Aerospace Corporation).
 > **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
+> **2026-12-22, scanner cron run, 1 role added. PARTIAL COVERAGE (10 boards failed to fetch: Booz Allen Hamilton, GDIT, Draper, AeroVironment, Blue Origin, Nvidia, GE Aerospace, Sierra Nevada, Leidos, The Aerospace Corporation).** Amentum Propulsion Structures Summer Intern (Huntsville AL, posted 2026-12-18). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
