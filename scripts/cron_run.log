@@ -4666,3 +4666,15 @@ The scan found no new postings, but 10 boards failed to fetch, so I can't treat 
 - **Working tree:** `scripts/.intern_seen.json` and `scripts/cron_run.log` were already modified before this run, and the scan may have changed them further. I left them uncommitted.
 [2026-12-22 03:35:39] finished with exit code 0
 [2026-12-22 06:21:43] starting scan run
+The scan found one new role, and I added it to the tracker, committed and pushed it, and sent both emails.
+
+- **New role:** Amentum Propulsion Structures Summer Intern, Huntsville AL, posted about 2026-12-18. I put it in the Amentum Summer table with the ≡ƒöÑ and ≡ƒåò tags. I didn't give it ≡ƒÄ», because it isn't a GNC, flight-software, simulation or systems-engineering fit. The README now shows 1108 open roles, last updated 2026-12-22, with one new changelog bullet.
+- **Partial coverage:** 10 boards failed to fetch: Booz Allen Hamilton, GDIT, Draper, AeroVironment, Blue Origin, Nvidia, GE Aerospace, Sierra Nevada, Leidos and The Aerospace Corporation. The empty result for those boards isn't a real "nothing new". The commit message and changelog both say so.
+- **Commit:** `b0e5495`, pushed to origin/main.
+- **Emails:**
+  - The new-roles digest (1 role, under "Propulsion") went to both addresses in `scripts/email_recipients.txt`.
+  - The partial-coverage warning went to govindutaran@gmail.com only.
+
+I added no exclusions this run. The posting date came from "Posted 4 Days Ago", so it's an estimate.
+[2026-12-22 06:21:43] finished with exit code 0
+[2026-12-22 14:58:38] starting scan run

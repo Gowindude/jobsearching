@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-22
-Open verified 2027 roles: 1108
+Open verified 2027 roles: 1109
 
 ---
 
@@ -658,6 +658,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Leidos 🔥 🎯 🆕 | Chief Engineer Intern | Remote (US) | 🇺🇸 | Posted Today | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859) |
 | Leidos 🔥 🎯 | Systems Engineer Intern | Arlington, VA | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Systems-Engineer-Intern_R-00193940) |
 | Leidos 🔥 🎯 🆕 | Systems Engineering Intern | Odenton, MD | 🇺🇸 | 2026-12-18 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531) |
+| Leidos 🔥 🎯 🆕 | Missile Systems Engineer Intern | Huntsville, AL | 🇺🇸 | 2026-12-21 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701) |
 | Leidos 🔥 🎯 | Controls Engineer Intern | Walled Lake, MI | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Walled-Lake-MI/Controls-Engineer-Intern_R-00193953) |
 | Leidos 🔥 🎯 | Software Engineer Intern | Arlington, VA | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Software-Engineer-Intern_R-00193933) |
 | Leidos 🔥 🎯 | Data Science Intern | Arlington, VA | 🇺🇸 | 2026-10-06 | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Arlington-VA/Data-Science-Intern_R-00193937) |
@@ -1252,6 +1253,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-19, scanner cron run 2, 2 roles added. PARTIAL COVERAGE.** GE Aerospace Research Advanced Manufacturing Lab - Laser Manufacturing 2027 Internship (Niskayuna NY), Leidos Systems Engineering Intern (Odenton MD). Excluded: Leidos Project Management Intern, Migration Project Management Intern, Technical Writing and Knowledge Management Intern (non-technical), Network Orchestration and Analytics Engineering Intern (network-ops flavored), generic Leidos Technical Intern (no discipline). 11 boards failed to fetch (Nvidia, Boeing, Sierra Space, GDIT, Draper, Teledyne FLIR, Booz Allen Hamilton, Sierra Nevada, AeroVironment, Amentum, The Aerospace Corporation).
 > **2026-12-16, scanner cron run 5, 1 role added. PARTIAL COVERAGE.** 🎯 Planet Labs Intern, Machine Learning & AI (San Francisco, Summer 2027, PhD). AeroVironment, Amentum, Teledyne FLIR, Sierra Nevada Corporation and Sierra Space failed to fetch on both the scan and its retry, so they were not checked.
 > **2026-12-22, scanner cron run, 1 role added. PARTIAL COVERAGE (10 boards failed to fetch: Booz Allen Hamilton, GDIT, Draper, AeroVironment, Blue Origin, Nvidia, GE Aerospace, Sierra Nevada, Leidos, The Aerospace Corporation).** Amentum Propulsion Structures Summer Intern (Huntsville AL, posted 2026-12-18). No exclusions.
+> **2026-12-22, scanner cron run 2, 1 role added. PARTIAL COVERAGE (9 boards failed to fetch: Boeing, Sierra Space, Teledyne FLIR, Sierra Nevada, AeroVironment, Booz Allen Hamilton, Amentum, GDIT, Nvidia).** Leidos Missile Systems Engineer Intern (Huntsville AL, posted 2026-12-21). Excluded: GE Aerospace Manufacturing Intern (Nozzle), Machining Process Intern, Quality Intern (all Singapore, non-US).
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
