@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-23
-Open verified 2027 roles: 1113
+Open verified 2027 roles: 1116
 
 ---
 
@@ -732,6 +732,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🆕 | Mechanical Engineering Summer Intern | Tullahoma, TN | 🇺🇸 | 2026-12-02 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-TN-Tullahoma/Mechanical-Engineering-Summer-Intern_R0176231) |
 | Amentum 🔥 🆕 | Mechanical Engineering Summer Intern | Detroit, MI | 🇺🇸 | 2026-12-02 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-MI-Detroit/Mechanical-Engineering-Summer-Intern_R0176558) |
 | Amentum 🔥 🆕 | Propulsion Structures Summer Intern | Huntsville, AL | 🇺🇸 | 2026-12-18 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Propulsion-Structures-Summer-Intern_R0178777) |
+| Amentum 🔥 🎯 🆕 | Intern - Software Engineer Summer Intern | Huntsville, AL | 🇺🇸 | 2026-12-23 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
 | Nvidia 🔥 🎯 | NVIDIA 2027 Internships: Systems Software Engineering | Santa Clara, CA | | 2026-08-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
 | Nvidia 🔥 🎯 🆕 | Software Engineering Intern, Simulation Technology - Summer 2027 | Santa Clara, CA | | Posted 6 Days Ago | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) |
@@ -1046,6 +1047,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Sierra Nevada Corporation 🔥 🆕 | Functional Structural Engineer Intern (Summer 2027) | Lone Tree, CO | 🇺🇸 | Posted Today | [Apply](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/Functional-Structural-Engineer-Intern--Summer-2027-_R0031371-1) |
 | Sierra Nevada Corporation 🔥 | Test Engineer Intern (Summer 2027) | Sparks, NV | 🇺🇸 | 2026-11-19 | [Apply](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Sparks-NV/Test-Engineer-Intern--Summer-2027-_R0031236) |
 | Sierra Nevada Corporation 🔥 🆕 | Digital Engineer Intern (Summer 2027) | Wichita, KS | 🇺🇸 | 2026-11-16 | [Apply](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Wichita-KS/Digital-Engineering-Intern_R0031381) |
+| Sierra Nevada Corporation 🔥 🆕 | AI Intern (Summer 2027) | Lone Tree, CO | 🇺🇸 | 2026-12-23 | [Apply](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
 
 > **2026-09-04: Sierra Nevada Corporation's full Summer 2027 intern wave dropped** (spacecraft/satellite systems & defense electronics — distinct from Sierra Space), first-ever roles tracked for this company. 35 postings found across Hagerstown MD, Lone Tree CO, Plano TX, Dayton OH, Sparks NV, Southern Pines NC, Folsom CA; added the 29 technical ones above. Skipped as non-technical: 4x Project Coordinator Intern (Sparks NV, Hagerstown MD, Plano TX, Lone Tree CO) and IT Support Technician Intern (Lone Tree CO, Summer 2027). Also skipped IT Support Technician Intern (Sparks NV) — wrong term (Summer 2026). 🎯-tagged: all 6 Software Engineering Intern reqs and all 4 Systems Engineering/Systems Engineer Intern reqs.
 
@@ -1259,6 +1261,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-22, scanner cron run 2, 1 role added. PARTIAL COVERAGE (9 boards failed to fetch: Boeing, Sierra Space, Teledyne FLIR, Sierra Nevada, AeroVironment, Booz Allen Hamilton, Amentum, GDIT, Nvidia).** Leidos Missile Systems Engineer Intern (Huntsville AL, posted 2026-12-21). Excluded: GE Aerospace Manufacturing Intern (Nozzle), Machining Process Intern, Quality Intern (all Singapore, non-US).
 > **2026-12-22, scanner cron run 3, 1 role added. PARTIAL COVERAGE (8 boards failed to fetch: Leidos, GDIT, Draper, The Aerospace Corporation, GE Aerospace, Nvidia, Blue Origin, Northrop Grumman).** AeroVironment Electrical Engineering Intern (San Luis Obispo CA, posted ~2026-12-17, no explicit term). No exclusions.
 > **2026-12-23, scanner cron run, 3 roles added. PARTIAL COVERAGE (12 boards failed on both the scan and its retry: AeroVironment, Amentum, Blue Origin, Boeing, Booz Allen Hamilton, Draper, GDIT, GE Aerospace, Leidos, Nvidia, Sierra Nevada, The Aerospace Corporation).** Astranis Avionics Intern (Spring 2027, San Francisco); Northrop Grumman 🎯 2027 Systems Engineering Intern (Charlottesville VA) and 2027 Quality Engineering Intern (Rolling Meadows IL). No exclusions.
+> **2026-12-23, scanner cron run 2, 3 roles added. PARTIAL COVERAGE (9 boards failed on both the scan and its retry: AeroVironment, Blue Origin, Boeing, Draper, GDIT, GE Aerospace, Leidos, Nvidia, The Aerospace Corporation).** Amentum 🎯 Software Engineer Summer Intern and 🎯 Systems & Digital Engineering Support Graduate Spring Intern (both Huntsville AL); Sierra Nevada AI Intern (Summer 2027, Lone Tree CO). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1449,6 +1452,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Amentum 🔥 🎯 🆕 | Intern - Operations Systems Engineering Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Operations-Systems-Engineering-Spring-Intern_R0177659) |
 | Amentum 🔥 🎯 🆕 | Intern - Systems Engineering MBSE Support Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Systems-Engineering-MBSE-Support-Spring-Intern_R0177653) |
 | Amentum 🔥 🎯 🆕 | Systems & Digital Engineering Support Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-10 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Systems---Digital-Engineering-Support-Spring-Intern_R0177638) |
+| Amentum 🔥 🎯 🆕 | Intern - Systems & Digital Engineering Support Graduate Spring Intern | Huntsville, AL | 🇺🇸 | 2026-12-23 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/Amentum_Careers/job/US-AL-Huntsville/Intern---Systems---Digital-Engineering-Support-Graduate-Spring-Intern_R0179124) |
 | Northrop Grumman 🔥 🎯 | 2027 Spring Co-op Cyber Software Engineer Intern - Cincinnati OH | Cincinnati, OH | 🇺🇸 | 2026-09-13 | [Apply](https://jobs.northropgrumman.com/careers/job/1340074236827) |
 | GE Aerospace 🔥 | Technical Coop – 2 Year Technical Associates Degree programs – Spring 2027 | Evendale, OH (+1 other site) | 🇺🇸 | 2026-09-11 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Technical-Coop---2-Year-Technical-Associates-Degree-programs---Spring-2027_R5036325-2) |
 | L3Harris 🔥 🎯 | Intern, Software Engineer (Spring 2027) | Greenville, TX | 🇺🇸 | Unknown | [Apply](https://careers.l3harris.com/en/job/greenville/intern-software-engineer-spring-2027/4832/99372978528) |

@@ -4735,3 +4735,17 @@ The failed boards were Nvidia, Blue Origin, Leidos, GDIT, Boeing, Amentum, AeroV
 The earlier runs today also had boards failing (8 to 10 each), so this is a recurring problem.
 [2026-12-22 21:37:03] finished with exit code 0
 [2026-12-23 07:34:56] starting scan run
+I added 3 new roles to the README, pushed the commit to `origin/main` and emailed the digest to both recipients. The scan was only partial.
+
+**Added (count is now 1113):**
+- **Astranis:** Avionics Intern (Spring 2027), San Francisco
+- **Northrop Grumman:** 2027 Systems Engineering Intern, Charlottesville VA (≡ƒÄ»)
+- **Northrop Grumman:** 2027 Quality Engineering Intern, Rolling Meadows IL
+
+I excluded nothing this run.
+
+**Partial coverage:** 12 boards failed on both the scan and a retry, so they weren't checked: AeroVironment, Amentum, Blue Origin, Boeing, Booz Allen Hamilton, Draper, GDIT, GE Aerospace, Leidos, Nvidia, Sierra Nevada and The Aerospace Corporation. I sent the warning email to govindutaran@gmail.com only.
+
+Many of the same boards have failed in recent runs, so the scanner's requests to them need a look. The script reports only "HTTP all queries failed", with no status code, so I don't know the cause.
+[2026-12-23 07:34:56] finished with exit code 0
+[2026-12-23 10:55:35] starting scan run
