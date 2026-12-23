@@ -1,3 +1,6 @@
+# DISABLED 2026-12-23 at user request: no scans, no emails. Delete the next line to re-enable.
+exit 0
+
 $ErrorActionPreference = 'Stop'
 
 $repoDir = 'C:\Users\quack\documents\projects\jobsearching'
