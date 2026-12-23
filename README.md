@@ -2,8 +2,8 @@
 
 Personal tracker. Links verified on last update. US-based roles only.
 
-Last updated: 2026-12-22
-Open verified 2027 roles: 1110
+Last updated: 2026-12-23
+Open verified 2027 roles: 1113
 
 ---
 
@@ -623,6 +623,8 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Northrop Grumman 🔥 🆕 | 2027 AI and Data Analyst Intern - Falls Church VA | Falls Church, VA | 🇺🇸 | 2026-12-07 | [Apply](https://jobs.northropgrumman.com/careers/job/1340075745782) |
 | Northrop Grumman 🔥 🆕 | 2027 Quality Engineering Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075796801) |
 | Northrop Grumman 🔥 🎯 🆕 | 2027 Systems Engineering Intern - Apopka FL | Apopka, FL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340075740525) |
+| Northrop Grumman 🔥 🆕 | 2027 Quality Engineering Intern - Rolling Meadows IL | Rolling Meadows, IL | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340076014031) |
+| Northrop Grumman 🔥 🎯 🆕 | 2027 Systems Engineering Intern - Charlottesville VA | Charlottesville, VA | 🇺🇸 | Unknown | [Apply](https://jobs.northropgrumman.com/careers/job/1340076117809) |
 | GE Aerospace 🔥 | Unison Engineering Intern (Summer 2027) | Jacksonville, FL / Norwich, NY / Dayton, OH / St. George, UT | | 2026-08-18 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Jacksonville/Unison-Engineering-Intern---Summer-2027_R5037097) |
 | GE Aerospace 🔥 🎯 | Engines Engineering Intern – Computer or Software Engineering – US – Summer 2027 | Evendale, OH | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Engines-Engineering-Intern---Computer-or-Software-Engineering---US---Summer-2027_R5029622-1) |
 | GE Aerospace 🔥 | Digital Technology Intern – US – Atlanta, GA – Summer 2027 | Atlanta, GA | | 2026-08-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Atlanta/Digital-Technology-Intern---US---Atlanta--GA----Summer-2027_R5038078) |
@@ -1256,6 +1258,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-22, scanner cron run, 1 role added. PARTIAL COVERAGE (10 boards failed to fetch: Booz Allen Hamilton, GDIT, Draper, AeroVironment, Blue Origin, Nvidia, GE Aerospace, Sierra Nevada, Leidos, The Aerospace Corporation).** Amentum Propulsion Structures Summer Intern (Huntsville AL, posted 2026-12-18). No exclusions.
 > **2026-12-22, scanner cron run 2, 1 role added. PARTIAL COVERAGE (9 boards failed to fetch: Boeing, Sierra Space, Teledyne FLIR, Sierra Nevada, AeroVironment, Booz Allen Hamilton, Amentum, GDIT, Nvidia).** Leidos Missile Systems Engineer Intern (Huntsville AL, posted 2026-12-21). Excluded: GE Aerospace Manufacturing Intern (Nozzle), Machining Process Intern, Quality Intern (all Singapore, non-US).
 > **2026-12-22, scanner cron run 3, 1 role added. PARTIAL COVERAGE (8 boards failed to fetch: Leidos, GDIT, Draper, The Aerospace Corporation, GE Aerospace, Nvidia, Blue Origin, Northrop Grumman).** AeroVironment Electrical Engineering Intern (San Luis Obispo CA, posted ~2026-12-17, no explicit term). No exclusions.
+> **2026-12-23, scanner cron run, 3 roles added. PARTIAL COVERAGE (12 boards failed on both the scan and its retry: AeroVironment, Amentum, Blue Origin, Boeing, Booz Allen Hamilton, Draper, GDIT, GE Aerospace, Leidos, Nvidia, Sierra Nevada, The Aerospace Corporation).** Astranis Avionics Intern (Spring 2027, San Francisco); Northrop Grumman 🎯 2027 Systems Engineering Intern (Charlottesville VA) and 2027 Quality Engineering Intern (Rolling Meadows IL). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.
@@ -1300,6 +1303,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | Impulse Space 🔥 | RF Engineering Intern (Spring 2027) | Redondo Beach, CA | 🇺🇸 | 2026-09-16 | [Apply](https://impulsespace.pinpointhq.com/en/postings/a8ff912f-2281-4221-a0f9-d8b0c5cf70ef) |
 | Impulse Space 🔥 | Manufacturing Engineering Intern (Spring 2027) | Redondo Beach, CA | 🇺🇸 | Unknown | [Apply](https://impulsespace.pinpointhq.com/en/postings/d466f97d-0d4a-479d-b764-acf687745208) |
 | Astranis ⭐ 🔥 | CAD Engineer/Librarian Intern (Spring 2027) | San Francisco, CA | | 2026-08-14 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704740006) |
+| Astranis ⭐ 🔥 🆕 | Avionics Intern (Spring 2027) | San Francisco, CA | 🇺🇸 | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4706026006) |
 | Varda Space Industries 🔥 🎯 | Guidance, Navigation & Controls (GNC) Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824781003) |
 | Varda Space Industries 🔥 🎯 | Flight Software Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824815003) |
 | Varda Space Industries 🔥 | Applications Engineering Internship - Spring 2027 | El Segundo, CA | | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7824822003) |

@@ -4711,3 +4711,27 @@ The scan finished with no new findings, but 14 boards failed to fetch, so I trea
 - **State file:** The scan may already have updated `scripts/.intern_seen.json`. If so, it only marks postings from boards that succeeded. Nothing was lost, because no findings were returned.
 [2026-12-22 18:03:22] finished with exit code 0
 [2026-12-22 21:29:38] starting scan run
+The scan is committed and pushed, but I couldn't send either email because no Gmail send tool is available in this session.
+
+**The new role.** The scanner returned one new posting: AeroVironment, Electrical Engineering Intern, San Luis Obispo, CA, posted about 5 days ago with no explicit term. It's US-based, technical and not a duplicate, so I added it to the AeroVironment rows of the README table. I dated it 2026-12-17 and tagged it ≡ƒöÑ ≡ƒåò. The open-roles count went from 1109 to 1110, and I added a changelog bullet. The commit is `620685a` on `origin/main`, with a message that notes the partial coverage.
+
+**Emails not sent.** I searched the deferred tools and found no Gmail tool, only YC, bridge and SendMessage tools. Two emails are still owed:
+- **Findings digest:** to govindutaran@gmail.com and kiarasaldanha23@gmail.com, subject "New internships found ΓÇô 1 roles". Under "Electrical / Avionics", the single line would be: "- AeroVironment ΓÇô Electrical Engineering Intern ΓÇô San Luis Obispo, CA ΓÇô https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639"
+- **Partial-coverage warning:** to govindutaran@gmail.com only, subject "Intern scanner: partial coverage warning". It would say 8 boards failed to fetch: Leidos, GDIT, Draper Laboratory, The Aerospace Corporation, GE Aerospace, Nvidia, Blue Origin and Northrop Grumman.
+
+If the Gmail connector is reconnected, these can be sent as written.
+
+**Partial coverage.** Because 8 boards failed, this scan is incomplete. Those boards may hold postings the scanner never saw.
+
+**Decisions I made.** The task says not to commit or push after an incomplete scan, but also to commit findings from the boards that did succeed. I committed because there was a genuine new finding, and I flagged the partial coverage in the commit message and the changelog. I also committed the modified state and log files (`scripts/.intern_seen.json`, `scripts/cron_run.log`) with it.
+[2026-12-22 21:29:38] finished with exit code 0
+[2026-12-22 21:37:03] starting scan run
+The scan found no new postings, but 12 boards failed to fetch, so I can't treat that as a real "nothing new" result.
+
+I emailed a partial-coverage warning to govindutaran@gmail.com only, listing the failed boards. I didn't commit or push anything.
+
+The failed boards were Nvidia, Blue Origin, Leidos, GDIT, Boeing, Amentum, AeroVironment, Draper Laboratory, Teledyne FLIR, GE Aerospace, Booz Allen Hamilton and The Aerospace Corporation. All queries to each failed, and the script reported "HTTP all queries failed" for every one.
+
+The earlier runs today also had boards failing (8 to 10 each), so this is a recurring problem.
+[2026-12-22 21:37:03] finished with exit code 0
+[2026-12-23 07:34:56] starting scan run
