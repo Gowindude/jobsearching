@@ -3,7 +3,7 @@
 Personal tracker. Links verified on last update. US-based roles only.
 
 Last updated: 2026-12-23
-Open verified 2027 roles: 1116
+Open verified 2027 roles: 1117
 
 ---
 
@@ -409,6 +409,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 | AeroVironment 🔥 🎯 🆕 | Software Quality Assurance Engineering Intern | Melbourne, FL | 🇺🇸 | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 | AeroVironment 🔥 🆕 | Mechanical Engineering Intern - Directed Energy | Albuquerque, NM | 🇺🇸 | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern_9587) |
 | AeroVironment 🔥 🆕 | Electrical Engineering Intern | Moorpark, CA | 🇺🇸 | 2026-12-15 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Electrical-Engineering-Intern_9633) |
+| AeroVironment 🔥 🎯 🆕 | Software Engineering Intern - Underwater Robotics | Pottstown, PA | 🇺🇸 | 2026-12-22 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
 | Hermeus 🔥 | Subsystem Test Engineering Intern - Spring/Summer 2027 | Atlanta, GA | 🇺🇸 | 2026-09-01 | [Apply](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) |
 | Hermeus 🔥 🎯 | Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027 | Los Angeles, CA | 🇺🇸 | 2026-09-01 | [Apply](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936) |
 | Hermeus 🔥 🎯 | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | 🇺🇸 | 2026-09-01 | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) |
@@ -1262,6 +1263,7 @@ Other technical roles (EE, ME, avionics hardware, propulsion, manufacturing, str
 > **2026-12-22, scanner cron run 3, 1 role added. PARTIAL COVERAGE (8 boards failed to fetch: Leidos, GDIT, Draper, The Aerospace Corporation, GE Aerospace, Nvidia, Blue Origin, Northrop Grumman).** AeroVironment Electrical Engineering Intern (San Luis Obispo CA, posted ~2026-12-17, no explicit term). No exclusions.
 > **2026-12-23, scanner cron run, 3 roles added. PARTIAL COVERAGE (12 boards failed on both the scan and its retry: AeroVironment, Amentum, Blue Origin, Boeing, Booz Allen Hamilton, Draper, GDIT, GE Aerospace, Leidos, Nvidia, Sierra Nevada, The Aerospace Corporation).** Astranis Avionics Intern (Spring 2027, San Francisco); Northrop Grumman 🎯 2027 Systems Engineering Intern (Charlottesville VA) and 2027 Quality Engineering Intern (Rolling Meadows IL). No exclusions.
 > **2026-12-23, scanner cron run 2, 3 roles added. PARTIAL COVERAGE (9 boards failed on both the scan and its retry: AeroVironment, Blue Origin, Boeing, Draper, GDIT, GE Aerospace, Leidos, Nvidia, The Aerospace Corporation).** Amentum 🎯 Software Engineer Summer Intern and 🎯 Systems & Digital Engineering Support Graduate Spring Intern (both Huntsville AL); Sierra Nevada AI Intern (Summer 2027, Lone Tree CO). No exclusions.
+> **2026-12-23, scanner cron run 3, 1 role added. PARTIAL COVERAGE (9 boards failed to fetch: Nvidia, Boeing, Leidos, Draper, GE Aerospace, Blue Origin, Teledyne FLIR, GDIT, The Aerospace Corporation).** AeroVironment 🎯 Software Engineering Intern - Underwater Robotics (Pottstown PA, summer program). No exclusions.
 
 ### Robotics, Controls & Manufacturing Tech (GNC-adjacent)
 > Per 2026-08-16 user direction: target-company preference is relaxed — any company is fair game as long as the role itself is GNC, systems engineering, or simulation/modeling (or close). This subsection is for non-aerospace-named companies whose actual engineering work (real-time controls, embedded systems, robotics) is GNC-adjacent. Sourced from jobs.spacecapital.com.

@@ -4749,3 +4749,26 @@ I excluded nothing this run.
 Many of the same boards have failed in recent runs, so the scanner's requests to them need a look. The script reports only "HTTP all queries failed", with no status code, so I don't know the cause.
 [2026-12-23 07:34:56] finished with exit code 0
 [2026-12-23 10:55:35] starting scan run
+I added 3 roles to the README, pushed the commit to `origin/main` (`be465b6`) and sent both emails. **Coverage was partial**, so there may be new roles this run missed.
+
+**Added (the open-roles count is now 1116):**
+- **Summer:** Amentum, Intern - Software Engineer Summer Intern, Huntsville AL
+- **Spring 2027:** Amentum, Systems & Digital Engineering Support Graduate Spring Intern, Huntsville AL
+- **Summer 2027:** Sierra Nevada Corporation, AI Intern, Lone Tree CO
+
+Nothing was excluded.
+
+**Emails:**
+- The 3-role digest went to both addresses in `scripts/email_recipients.txt`.
+- The partial-coverage warning went to govindutaran@gmail.com only.
+
+**Boards that failed on both the scan and a retry:** AeroVironment, Blue Origin, Boeing, Draper, GDIT, GE Aerospace, Leidos, Nvidia and The Aerospace Corporation.
+
+**Please check on the new rows:** Workday rate-limited the job detail pages (HTTP 429), so I couldn't read the descriptions.
+- **Posted date:** I entered 2026-12-23. The scanner showed all three as "Posted Today".
+- **US-only flag:** the ≡ƒç║≡ƒç╕ mark follows the other rows for these companies and isn't confirmed for these postings.
+- **AI Intern tag:** I left off ≡ƒÄ» because I couldn't tell whether the role involves real software development.
+
+I also committed `scripts/.intern_seen.json` and `scripts/cron_run.log`, as earlier scanner commits did.
+[2026-12-23 10:55:35] finished with exit code 0
+[2026-12-23 11:37:02] starting scan run
